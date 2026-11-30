@@ -1,0 +1,2186 @@
+{
+ "week": "2026-W49",
+ "start": "2026-11-30",
+ "end": "2026-12-06",
+ "partial": true,
+ "generated_at": "2026-11-30T20:18:21+00:00",
+ "stats": {
+  "posts": 1047,
+  "comments": 1113,
+  "subreddits": {
+   "Bluesky": 667,
+   "MakeupAddiction": 258,
+   "30PlusSkinCare": 237,
+   "SkincareAddiction": 236,
+   "Sephora": 230,
+   "SkincareAddicts": 208,
+   "Ulta": 176,
+   "AsianBeauty": 67,
+   "drugstoreMUA": 51,
+   "BeautyGuruChatter": 23,
+   "MakeupRehab": 7
+  },
+  "sources": {
+   "reddit_archive": 1493,
+   "reddit": 0,
+   "bluesky": 694
+  },
+  "products_found": 31,
+  "compared_weeks": [
+   "2026-W45",
+   "2026-W46",
+   "2026-W47",
+   "2026-W48"
+  ],
+  "days_covered": 1.0
+ },
+ "skincare": [
+  {
+   "rank": 1,
+   "key": "cerave|moisturizer cream",
+   "name": "CeraVe Moisturizer Cream",
+   "brand": "CeraVe",
+   "category": "skincare",
+   "score": 3.62,
+   "trend_score": 6.24,
+   "mentions": 3,
+   "threads": 3,
+   "upvotes": 4,
+   "baseline": 0.0,
+   "change_pct": null,
+   "is_new": true,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W42",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W43",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W44",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W45",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W46",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W47",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W48",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W49",
+     "score": 3.62
+    }
+   ],
+   "keywords": {
+    "recommended_for": [
+     {
+      "label": "sun protection",
+      "count": 2,
+      "share": 0.667
+     }
+    ],
+    "people_like": [
+     {
+      "label": "results / it works",
+      "count": 2,
+      "share": 0.667
+     }
+    ],
+    "complaints": [],
+    "trending_alongside": [
+     {
+      "term": "wisdom trader",
+      "count": 2,
+      "lift": 480.2
+     },
+     {
+      "term": "vitamin azealic",
+      "count": 2,
+      "lift": 480.2
+     },
+     {
+      "term": "triple peptide",
+      "count": 2,
+      "lift": 480.2
+     },
+     {
+      "term": "trader joe",
+      "count": 2,
+      "lift": 480.2
+     },
+     {
+      "term": "recovery spf",
+      "count": 2,
+      "lift": 480.2
+     },
+     {
+      "term": "melab gel",
+      "count": 2,
+      "lift": 480.2
+     },
+     {
+      "term": "joe vitamin",
+      "count": 2,
+      "lift": 480.2
+     },
+     {
+      "term": "ideas plz",
+      "count": 2,
+      "lift": 480.2
+     },
+     {
+      "term": "friendly wisdom",
+      "count": 2,
+      "lift": 480.2
+     },
+     {
+      "term": "cleanser started",
+      "count": 2,
+      "lift": 480.2
+     }
+    ],
+    "search_terms": [
+     "cerave moisturizer cream for face",
+     "cerave moisturizer cream vs lotion",
+     "cerave moisturizer cream ingredients",
+     "cerave moisturizer cream for eczema",
+     "cerave moisturizer cream reddit",
+     "cerave moisturizer cream benefits",
+     "cerave moisturizer cream price in pakistan",
+     "cerave moisturizer cream for dry skin",
+     "cerave moisturizer cream price",
+     "cerave moisturizer cream for oily skin",
+     "cerave moisturizer cream for dry skin with ceramides & hyaluronic acid for barrier repair",
+     "cerave moisturizer cream for combination skin"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.667,
+    "neutral": 0.333,
+    "negative": 0.0,
+    "n": 3
+   },
+   "quotes": [
+    {
+     "text": "Brittle skin I am 37 male (obviously), I use daily a CeraVe moisturiser and sunscreen (2 in one), I feel I have aged a lot in the last 3 years and want to know if I should start retinol as my skin is very brittle, very dry and started showing age. What would b…",
+     "url": "https://www.reddit.com/r/30PlusSkinCare/comments/1y960v0/brittle_skin/",
+     "score": 2,
+     "sub": "30PlusSkinCare",
+     "kind": "post"
+    },
+    {
+     "text": "…iendly wisdom🫶 AM: Trader Joe’s vitamin c, azealic acid 15% (from derm), cerave moisturizer cream, elta md UV skin recovery spf 50 PM: La roche posay melab3 gel cleanser (started using this a month ago and think I really like it!), altreno (from derm), cerave…",
+     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1y9e17e/hormonal_acne_scarring_antiagingdullness/",
+     "score": 1,
+     "sub": "SkincareAddicts",
+     "kind": "post"
+    },
+    {
+     "text": "…iendly wisdom🫶 AM: Trader Joe’s vitamin c, azealic acid 15% (from derm), cerave moisturizer cream, elta md UV skin recovery spf 50 PM: La roche posay melab3 gel cleanser (started using this a month ago and think I really like it!), altreno (from derm), cerave…",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y9e54f/anti_aging_hormonal_acne_scarring/",
+     "score": 1,
+     "sub": "SkincareAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "SkincareAddicts": 1,
+    "30PlusSkinCare": 1,
+    "SkincareAddiction": 1
+   }
+  },
+  {
+   "rank": 2,
+   "key": "neutrogena|hydroboost gel cream",
+   "name": "Neutrogena Hydroboost Gel Cream",
+   "brand": "Neutrogena",
+   "category": "skincare",
+   "score": 3.52,
+   "trend_score": 6.0,
+   "mentions": 3,
+   "threads": 3,
+   "upvotes": 3,
+   "baseline": 0.0,
+   "change_pct": null,
+   "is_new": true,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W42",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W43",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W44",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W45",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W46",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W47",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W48",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W49",
+     "score": 3.52
+    }
+   ],
+   "keywords": {
+    "recommended_for": [
+     {
+      "label": "cold weather",
+      "count": 1,
+      "share": 0.333
+     }
+    ],
+    "people_like": [
+     {
+      "label": "fragrance-free",
+      "count": 1,
+      "share": 0.333
+     }
+    ],
+    "complaints": [],
+    "trending_alongside": [],
+    "search_terms": [
+     "neutrogena hydroboost gel cream vs water cream",
+     "neutrogena hydroboost gel cream ingredients",
+     "neutrogena hydroboost gel cream review",
+     "neutrogena hydro boost gel cream fragrance free",
+     "neutrogena hydro boost gel cream extra dry",
+     "neutrogena hydro boost gel cream extra dry skin",
+     "neutrogena hydro boost gel cream 50ml",
+     "neutrogena hydro boost gel cream oil free",
+     "neutrogena hydro boost gel cream reddit",
+     "neutrogena hydro boost gel cream for extra dry skin",
+     "neutrogena hydro boost gel cream for oily skin",
+     "neutrogena hydro boost gel cream for dry skin"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.0,
+    "neutral": 1.0,
+    "negative": 0.0,
+    "n": 3
+   },
+   "quotes": [
+    {
+     "text": "…ore moisture for winter If you want a new moisturizer suggestion try Neutrogena hydroboost body gel cream or Naturie hatomugi skin conditioning milk",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y7tq6p/product_request_help_me_find_a_moisturizer/19tf4qriw8t2b/",
+     "score": 1,
+     "sub": "SkincareAddiction",
+     "kind": "comment"
+    },
+    {
+     "text": "Neutrogena Hydroboost gel cream Has anyone used the neutrogena hydroboost gel cream fragrance free??? i use tretinoin PM and azaleic AM and use this after both. I honestly feel like it helps with dryness but i am not sure if its breaking me out. also i struggl…",
+     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1y9ho25/neutrogena_hydroboost_gel_cream/",
+     "score": 1,
+     "sub": "SkincareAddicts",
+     "kind": "post"
+    },
+    {
+     "text": "Neutrogena Hydroboost Gel cream [removed]",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y9hmlg/neutrogena_hydroboost_gel_cream/",
+     "score": 1,
+     "sub": "SkincareAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "SkincareAddiction": 2,
+    "SkincareAddicts": 1
+   }
+  },
+  {
+   "rank": 3,
+   "key": "cetaphil|gentle",
+   "name": "Cetaphil Gentle",
+   "brand": "Cetaphil",
+   "category": "skincare",
+   "score": 3.69,
+   "trend_score": 5.67,
+   "mentions": 3,
+   "threads": 3,
+   "upvotes": 5,
+   "baseline": 0.66,
+   "change_pct": 461,
+   "is_new": false,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 4.52
+    },
+    {
+     "week": "2026-W42",
+     "score": 7.04
+    },
+    {
+     "week": "2026-W43",
+     "score": 7.49
+    },
+    {
+     "week": "2026-W44",
+     "score": 6.27
+    },
+    {
+     "week": "2026-W45",
+     "score": 4.68
+    },
+    {
+     "week": "2026-W46",
+     "score": 3.52
+    },
+    {
+     "week": "2026-W47",
+     "score": 7.49
+    },
+    {
+     "week": "2026-W48",
+     "score": 2.72
+    },
+    {
+     "week": "2026-W49",
+     "score": 3.69
+    }
+   ],
+   "keywords": {
+    "recommended_for": [
+     {
+      "label": "sensitive skin",
+      "count": 1,
+      "share": 0.333
+     }
+    ],
+    "people_like": [
+     {
+      "label": "hydrating",
+      "count": 2,
+      "share": 0.667
+     }
+    ],
+    "complaints": [],
+    "trending_alongside": [
+     {
+      "term": "cleanser",
+      "count": 3,
+      "lift": 40.8
+     },
+     {
+      "term": "wash",
+      "count": 2,
+      "lift": 34.3
+     }
+    ],
+    "search_terms": [
+     "cetaphil gentle skin cleanser",
+     "cetaphil gentle skin cleanser how to use",
+     "cetaphil gentle exfoliating sa cleanser",
+     "cetaphil gentle skin cleanser vs daily facial cleanser",
+     "cetaphil gentle cleanser",
+     "cetaphil gentle exfoliating sa cleanser vs cerave renewing sa cleanser",
+     "cetaphil gentle cleansing bar",
+     "cetaphil gentle foaming cleanser",
+     "cetaphil gentle skin cleanser vs cerave hydrating cleanser",
+     "cetaphil gentle clear mattifying acne moisturizer",
+     "cetaphil gentle foaming cleanser vs gentle skin cleanser",
+     "cetaphil gentle foaming cleanser pump not working"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.0,
+    "neutral": 1.0,
+    "negative": 0.0,
+    "n": 3
+   },
+   "quotes": [
+    {
+     "text": "…ture of my cheek so you can see what I'm dealing with. I use Cleanser: Cetaphil Gentle Cleanser. Moisturizer: POND'S Super Light Gel. I don't currently use any other skincare products. I drink approximately 4 litres of water every day. I wash my face 3 times d…",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y96n6i/routine_help_need_advice_for_oily_acne_mark_skin/",
+     "score": 3,
+     "sub": "SkincareAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "Cetaphil Gentle Skin Hydrating Face Wash 236ml, Paraben Free, Sulphate-Free Gentle Skin Hydrating Cleanser with Niacinamide, Vitamin B5 for Dry to Normal, Sensitive Skin [removed]",
+     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1y9amwj/cetaphil_gentle_skin_hydrating_face_wash_236ml/",
+     "score": 1,
+     "sub": "SkincareAddicts",
+     "kind": "post"
+    },
+    {
+     "text": "…r * Moisturize with Cetaphil Moisturizing Lotion, recently switched to Cetaphil gentle exfoliating SA lotion Night: * If wearing making wash with same cleansers * Moisturize with the same moisturizers * Adapalena and Benzoyl Peroxide Topical Gel 0.1% / 2.5% w/…",
+     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1y9hady/redness_dry_skin_irritation/",
+     "score": 1,
+     "sub": "SkincareAddicts",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "SkincareAddicts": 2,
+    "SkincareAddiction": 1
+   }
+  },
+  {
+   "rank": 4,
+   "key": "eltamd|uv skin recovery spf 50",
+   "name": "EltaMD UV Skin Recovery SPF 50",
+   "brand": "EltaMD",
+   "category": "skincare",
+   "score": 2.35,
+   "trend_score": 3.45,
+   "mentions": 2,
+   "threads": 2,
+   "upvotes": 2,
+   "baseline": 0.0,
+   "change_pct": null,
+   "is_new": true,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W42",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W43",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W44",
+     "score": 2.58
+    },
+    {
+     "week": "2026-W45",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W46",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W47",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W48",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W49",
+     "score": 2.35
+    }
+   ],
+   "keywords": {
+    "recommended_for": [],
+    "people_like": [],
+    "complaints": [],
+    "trending_alongside": [
+     {
+      "term": "wisdom trader",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "vitamin azealic",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "trader joe",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "melab gel",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "joe vitamin",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "ideas plz",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "friendly wisdom",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "cleanser started",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "altreno",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "moisturizer cream",
+      "count": 2,
+      "lift": 540.2
+     }
+    ],
+    "search_terms": [
+     "eltamd uv skin recovery spf 50 (green tint)",
+     "eltamd uv skin recovery spf 50 reviews",
+     "elta md uv skin recovery spf 50 red color correcting",
+     "eltamd uv skin recovery spf 50 canada",
+     "eltamd uv skin recovery spf 50 mineral",
+     "eltamd uv skin recovery spf 50 tinted",
+     "eltamd uv skin recovery spf 50 untinted",
+     "eltamd uv skin recovery spf 50 near me",
+     "eltamd uv skin recovery spf 50 ingredients",
+     "eltamd uv skin recovery spf 50 green tint"
+    ]
+   },
+   "sentiment": {
+    "positive": 1.0,
+    "neutral": 0.0,
+    "negative": 0.0,
+    "n": 2
+   },
+   "quotes": [
+    {
+     "text": "…oe’s vitamin c, azealic acid 15% (from derm), cerave moisturizer cream, elta md UV skin recovery spf 50 PM: La roche posay melab3 gel cleanser (started using this a month ago and think I really like it!), altreno (from derm), cerave moisturizer cream (In the p…",
+     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1y9e17e/hormonal_acne_scarring_antiagingdullness/",
+     "score": 1,
+     "sub": "SkincareAddicts",
+     "kind": "post"
+    },
+    {
+     "text": "…oe’s vitamin c, azealic acid 15% (from derm), cerave moisturizer cream, elta md UV skin recovery spf 50 PM: La roche posay melab3 gel cleanser (started using this a month ago and think I really like it!), altreno (from derm), cerave moisturizer cream (In the p…",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y9e54f/anti_aging_hormonal_acne_scarring/",
+     "score": 1,
+     "sub": "SkincareAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "SkincareAddicts": 1,
+    "SkincareAddiction": 1
+   }
+  },
+  {
+   "rank": 5,
+   "key": "la roche-posay|melab3 gel cleanser",
+   "name": "La Roche-Posay Melab3 Gel Cleanser",
+   "brand": "La Roche-Posay",
+   "category": "skincare",
+   "score": 2.35,
+   "trend_score": 3.45,
+   "mentions": 2,
+   "threads": 2,
+   "upvotes": 2,
+   "baseline": 0.0,
+   "change_pct": null,
+   "is_new": true,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W42",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W43",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W44",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W45",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W46",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W47",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W48",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W49",
+     "score": 2.35
+    }
+   ],
+   "keywords": {
+    "recommended_for": [
+     {
+      "label": "sun protection",
+      "count": 2,
+      "share": 1.0
+     }
+    ],
+    "people_like": [
+     {
+      "label": "results / it works",
+      "count": 2,
+      "share": 1.0
+     }
+    ],
+    "complaints": [],
+    "trending_alongside": [
+     {
+      "term": "vitamin azealic",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "triple peptide",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "trader joe",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "recovery spf",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "peptide cream",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "joe vitamin",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "altreno",
+      "count": 2,
+      "lift": 720.3
+     },
+     {
+      "term": "moisturizer cream",
+      "count": 2,
+      "lift": 540.2
+     },
+     {
+      "term": "cream moisturizer",
+      "count": 2,
+      "lift": 432.2
+     },
+     {
+      "term": "azealic acid",
+      "count": 2,
+      "lift": 432.2
+     }
+    ],
+    "search_terms": [
+     "la roche posay mela b3 gel cleanser",
+     "la roche posay mela b3 gel cleanser reviews",
+     "la roche posay mela b3 gel cleanser 200ml",
+     "la roche posay mela b3 gel cleanser clarifying micro peeling",
+     "la roche posay mela b3 gel cleanser how to use",
+     "la roche posay mela b3 gel cleanser reddit",
+     "la roche posay mela b3 gel cleanser ingredients",
+     "la roche posay mela b3 gel cleanser details",
+     "la roche posay mela b3 gel cleanser before and after",
+     "la roche posay mela b3 gel cleanser amazon",
+     "la roche posay mela b3 gel cleanser with melasyl niacinamide",
+     "la roche posay mela b3 gel cleanser formulated with melasyl niacinamide pha"
+    ]
+   },
+   "sentiment": {
+    "positive": 1.0,
+    "neutral": 0.0,
+    "negative": 0.0,
+    "n": 2
+   },
+   "quotes": [
+    {
+     "text": "…), cerave moisturizer cream, elta md UV skin recovery spf 50 PM: La roche posay melab3 gel cleanser (started using this a month ago and think I really like it!), altreno (from derm), cerave moisturizer cream (In the past I was using skin fx triple peptide crea…",
+     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1y9e17e/hormonal_acne_scarring_antiagingdullness/",
+     "score": 1,
+     "sub": "SkincareAddicts",
+     "kind": "post"
+    },
+    {
+     "text": "…), cerave moisturizer cream, elta md UV skin recovery spf 50 PM: La roche posay melab3 gel cleanser (started using this a month ago and think I really like it!), altreno (from derm), cerave moisturizer cream (In the past I was using skin fx triple peptide crea…",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y9e54f/anti_aging_hormonal_acne_scarring/",
+     "score": 1,
+     "sub": "SkincareAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "SkincareAddicts": 1,
+    "SkincareAddiction": 1
+   }
+  }
+ ],
+ "makeup": [
+  {
+   "rank": 1,
+   "key": "maybelline|fit me concealer",
+   "name": "Maybelline Fit Me Concealer",
+   "brand": "Maybelline",
+   "category": "makeup",
+   "score": 5.41,
+   "trend_score": 7.73,
+   "mentions": 3,
+   "threads": 3,
+   "upvotes": 186,
+   "baseline": 2.29,
+   "change_pct": 137,
+   "is_new": false,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 8.09
+    },
+    {
+     "week": "2026-W42",
+     "score": 25.49
+    },
+    {
+     "week": "2026-W43",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W44",
+     "score": 24.84
+    },
+    {
+     "week": "2026-W45",
+     "score": 32.46
+    },
+    {
+     "week": "2026-W46",
+     "score": 15.93
+    },
+    {
+     "week": "2026-W47",
+     "score": 15.64
+    },
+    {
+     "week": "2026-W48",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W49",
+     "score": 5.41
+    }
+   ],
+   "keywords": {
+    "recommended_for": [
+     {
+      "label": "oily skin",
+      "count": 1,
+      "share": 0.333
+     }
+    ],
+    "people_like": [
+     {
+      "label": "matte finish",
+      "count": 1,
+      "share": 0.333
+     },
+     {
+      "label": "blendable",
+      "count": 1,
+      "share": 0.333
+     }
+    ],
+    "complaints": [],
+    "trending_alongside": [
+     {
+      "term": "fit",
+      "count": 2,
+      "lift": 180.1
+     },
+     {
+      "term": "powder",
+      "count": 2,
+      "lift": 37.9
+     }
+    ],
+    "search_terms": [
+     "maybelline fit me concealer shades",
+     "maybelline fit me concealer water or silicone based",
+     "maybelline fit me concealer ingredients",
+     "maybelline fit me concealer swatches",
+     "maybelline fit me concealer vs nyx bare with me",
+     "maybelline fit me concealer ingredients list",
+     "maybelline fit me concealer shade finder",
+     "maybelline fit me concealer reviews",
+     "maybelline fit me concealer vs age rewind",
+     "maybelline fit me concealer for medium skin tone",
+     "maybelline fit me concealer for warm undertone",
+     "maybelline fit me concealer for neutral undertone"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.0,
+    "neutral": 1.0,
+    "negative": 0.0,
+    "n": 3
+   },
+   "quotes": [
+    {
+     "text": "Beginner here! Practicing my soft glam look — which one looks better? 💗 Still new to makeup and practicing my soft glam look! I still can’t decide which one I like better. Which one do you think looks best on me? Help me choose! 💗 **Products Used:** **Foundati…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y98ayk/beginner_here_practicing_my_soft_glam_look_which/",
+     "score": 151,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "My daily face Prep: advanced clinicals collagen serum Cerave skin renewing eye cream Equate brand gentle skin lotion cetaphil dupe Cetaphil dermacontrol oil absorbing 30spf Essence jelly grip undereye primer Maybelline grippy serum Maybelline instant age rewin…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y97e4v/my_daily_face/",
+     "score": 33,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "Nars soft matte pot concealer shade match help pls I have only used drugstore products and but I heard that NARS Pot Concealer is really good for covering acne and hyperpigmentation. I am trying to order it online but not sure which shade is for me. My closest…",
+     "url": "https://www.reddit.com/r/Sephora/comments/1y8wfpw/nars_soft_matte_pot_concealer_shade_match_help_pls/",
+     "score": 2,
+     "sub": "Sephora",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "MakeupAddiction": 2,
+    "Sephora": 1
+   }
+  },
+  {
+   "rank": 2,
+   "key": "e.l.f.|camo",
+   "name": "e.l.f. Camo",
+   "brand": "e.l.f.",
+   "category": "makeup",
+   "score": 4.23,
+   "trend_score": 6.62,
+   "mentions": 3,
+   "threads": 3,
+   "upvotes": 35,
+   "baseline": 0.9,
+   "change_pct": 371,
+   "is_new": false,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 6.3
+    },
+    {
+     "week": "2026-W42",
+     "score": 5.88
+    },
+    {
+     "week": "2026-W43",
+     "score": 7.69
+    },
+    {
+     "week": "2026-W44",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W45",
+     "score": 11.31
+    },
+    {
+     "week": "2026-W46",
+     "score": 5.01
+    },
+    {
+     "week": "2026-W47",
+     "score": 2.52
+    },
+    {
+     "week": "2026-W48",
+     "score": 6.32
+    },
+    {
+     "week": "2026-W49",
+     "score": 4.23
+    }
+   ],
+   "keywords": {
+    "recommended_for": [
+     {
+      "label": "texture",
+      "count": 1,
+      "share": 0.333
+     },
+     {
+      "label": "dark circles",
+      "count": 1,
+      "share": 0.333
+     }
+    ],
+    "people_like": [
+     {
+      "label": "hydrating",
+      "count": 1,
+      "share": 0.333
+     },
+     {
+      "label": "results / it works",
+      "count": 1,
+      "share": 0.333
+     }
+    ],
+    "complaints": [
+     {
+      "label": "creases",
+      "count": 1,
+      "share": 0.333
+     }
+    ],
+    "trending_alongside": [
+     {
+      "term": "layers",
+      "count": 2,
+      "lift": 144.1
+     }
+    ],
+    "search_terms": [
+     "e.l.f. camo liquid blush",
+     "e.l.f. camo color corrector",
+     "e.l.f. camo color corrector peach",
+     "e.l.f. camo liquid blush dusty rose",
+     "e.l.f. camo concealer shades",
+     "e.l.f. camo liquid bronzer & contour",
+     "e.l.f. camo powder foundation",
+     "e.l.f. camo concealer",
+     "e.l.f. camo cc cream",
+     "e.l.f. camo liquid blush suave mauve"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.0,
+    "neutral": 1.0,
+    "negative": 0.0,
+    "n": 3
+   },
+   "quotes": [
+    {
+     "text": "…e jelly grip refreshing aloe spray between liquid layers and to melt powder Elf camo liquid bronzer and contour in 1 fair Milani cheek kiss in nude kiss desaturated with contour shade Maybelline fit me loose finishing powder in 10 fair light Elf stay all night…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y97e4v/my_daily_face/",
+     "score": 33,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "I’ve used both, and definitely favored the NARS. However, I’m now using the elf camo hydrating concealer and it’s a mile better than both of these.",
+     "url": "https://www.reddit.com/r/Sephora/comments/1y9dnow/which_concealer_is_better_tower_28_or_nars_also/19tfi8u2fzqdd/",
+     "score": 1,
+     "sub": "Sephora",
+     "kind": "comment"
+    },
+    {
+     "text": "…actical difference between these two is how much you can thin them out. The elf camo is the thicker, higher-coverage one, which means it covers with a small amount but shows texture if you apply it full strength, especially on dry under eyes; the L'Oreal is cr…",
+     "url": "https://www.reddit.com/r/drugstoreMUA/comments/1y7ipyt/need_help_choosing_a_concealer/19tesf79jcvb4/",
+     "score": 1,
+     "sub": "drugstoreMUA",
+     "kind": "comment"
+    }
+   ],
+   "subreddits": {
+    "Sephora": 1,
+    "MakeupAddiction": 1,
+    "drugstoreMUA": 1
+   }
+  },
+  {
+   "rank": 3,
+   "key": "l'oréal|true match nude",
+   "name": "L'Oréal True Match Nude",
+   "brand": "L'Oréal",
+   "category": "makeup",
+   "score": 4.09,
+   "trend_score": 5.28,
+   "mentions": 4,
+   "threads": 3,
+   "upvotes": 4,
+   "baseline": 2.04,
+   "change_pct": 101,
+   "is_new": false,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 4.0
+    },
+    {
+     "week": "2026-W42",
+     "score": 20.73
+    },
+    {
+     "week": "2026-W43",
+     "score": 23.55
+    },
+    {
+     "week": "2026-W44",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W45",
+     "score": 17.66
+    },
+    {
+     "week": "2026-W46",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W47",
+     "score": 21.7
+    },
+    {
+     "week": "2026-W48",
+     "score": 17.75
+    },
+    {
+     "week": "2026-W49",
+     "score": 4.09
+    }
+   ],
+   "keywords": {
+    "recommended_for": [
+     {
+      "label": "dry skin",
+      "count": 1,
+      "share": 0.25
+     },
+     {
+      "label": "oily skin",
+      "count": 1,
+      "share": 0.25
+     }
+    ],
+    "people_like": [
+     {
+      "label": "pigmented",
+      "count": 1,
+      "share": 0.25
+     },
+     {
+      "label": "affordable",
+      "count": 1,
+      "share": 0.25
+     }
+    ],
+    "complaints": [
+     {
+      "label": "cakey / patchy",
+      "count": 1,
+      "share": 0.25
+     }
+    ],
+    "trending_alongside": [
+     {
+      "term": "tinted",
+      "count": 2,
+      "lift": 98.2
+     },
+     {
+      "term": "finish",
+      "count": 2,
+      "lift": 41.6
+     },
+     {
+      "term": "light",
+      "count": 2,
+      "lift": 24.0
+     },
+     {
+      "term": "serum",
+      "count": 2,
+      "lift": 10.8
+     },
+     {
+      "term": "foundation",
+      "count": 2,
+      "lift": 8.7
+     }
+    ],
+    "search_terms": [
+     "l'oréal true match nude hyaluronic tinted serum",
+     "l'oréal true match nude tinted serum",
+     "l'oréal true match nude plumping tinted serum",
+     "l'oréal true match nude serum",
+     "l'oréal true match nude serum foundation",
+     "l oréal true match nude plumping serum",
+     "l oréal true match nude hyaluronic tinted serum",
+     "l oréal true match nude plumping tinted serum",
+     "l oréal true match nude tinted serum",
+     "l oréal true match nude serum",
+     "l oréal true match nude serum foundation"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.5,
+    "neutral": 0.5,
+    "negative": 0.0,
+    "n": 4
+   },
+   "quotes": [
+    {
+     "text": "i think the L'Oréal Paris True Match Nude Hyaluronic Tinted Serum Foundation is worth checking out!",
+     "url": "https://www.reddit.com/r/drugstoreMUA/comments/1y8pqnv/typology_tinted_serum_dupes/19temfa7n1lmo/",
+     "score": 1,
+     "sub": "drugstoreMUA",
+     "kind": "comment"
+    },
+    {
+     "text": "…at works and what doesn’t. I used a green color correcting BB cream and L’Oréal True Match for the longest time but have been using the NARS light reflecting foundation for the last year. I remember liking the finish upon first application, but lately I’ve bee…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y903z6/am_i_the_only_makeup_wearer_that_didnt_know_this/",
+     "score": 1,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "…ndation as a starting point. 1 - Wet & Wild Photofocus in Porcelain 2 - L'Oreal True Match in Light Neutral (N2) 3 - Wet & Wild Tinted Hydrator in Fair 4 - Elf Soft Glam Satin in Light Cool My veins are a mix of blue/green and purple. I prefer silver jewelry,…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y98lpd/help_choosing_a_foundation_shade/",
+     "score": 1,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "drugstoreMUA": 2,
+    "MakeupAddiction": 2
+   }
+  },
+  {
+   "rank": 4,
+   "key": "anastasia beverly hills|genesis palette",
+   "name": "Anastasia Beverly Hills Genesis Palette",
+   "brand": "Anastasia Beverly Hills",
+   "category": "makeup",
+   "score": 5.39,
+   "trend_score": 10.67,
+   "mentions": 5,
+   "threads": 2,
+   "upvotes": 41,
+   "baseline": 0.25,
+   "change_pct": 2062,
+   "is_new": false,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W42",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W43",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W44",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W45",
+     "score": 2.9
+    },
+    {
+     "week": "2026-W46",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W47",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W48",
+     "score": 4.08
+    },
+    {
+     "week": "2026-W49",
+     "score": 5.39
+    }
+   ],
+   "keywords": {
+    "recommended_for": [
+     {
+      "label": "olive / undertone match",
+      "count": 2,
+      "share": 0.4
+     },
+     {
+      "label": "fair skin",
+      "count": 1,
+      "share": 0.2
+     }
+    ],
+    "people_like": [
+     {
+      "label": "pigmented",
+      "count": 1,
+      "share": 0.2
+     }
+    ],
+    "complaints": [
+     {
+      "label": "irritation / stinging",
+      "count": 1,
+      "share": 0.2
+     }
+    ],
+    "trending_alongside": [
+     {
+      "term": "powder duo",
+      "count": 2,
+      "lift": 288.1
+     },
+     {
+      "term": "duo blush",
+      "count": 2,
+      "lift": 288.1
+     },
+     {
+      "term": "seductive",
+      "count": 2,
+      "lift": 216.1
+     },
+     {
+      "term": "absolutely",
+      "count": 2,
+      "lift": 50.8
+     },
+     {
+      "term": "either",
+      "count": 2,
+      "lift": 32.0
+     },
+     {
+      "term": "cream",
+      "count": 2,
+      "lift": 9.8
+     }
+    ],
+    "search_terms": [
+     "anastasia beverly hills genesis palette review",
+     "anastasia beverly hills genesis eyeshadow palette",
+     "anastasia beverly hills genesis eyeshadow palette adore beauty",
+     "anastasia beverly hills genesis eyeshadow palette review",
+     "anastasia beverly hills genesis eye palette",
+     "anastasia beverly hills genesis eyeshadow palette swatches",
+     "anastasia beverly hills genesis rich pigment neutral eyeshadow palette",
+     "anastasia beverly hills palettes in order",
+     "anastasia beverly hills palette review"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.6,
+    "neutral": 0.4,
+    "negative": 0.0,
+    "n": 5
+   },
+   "quotes": [
+    {
+     "text": "…not be the most 'true-to-life'. But hopefully it helps! The colours on the ABH Genesis palette are absolutely stunning. As a light-medium warm olive girly, the palette isn't too big or small. Each shade has enough variety from one another that they look disti…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y9bq2a/sephora_black_friday_purchases/",
+     "score": 23,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "…ith rosy undertones (won't pull gray/muddy)—thoughts on Makeup By Mario vs. ABH Genesis? Hi everyone! I’m looking to pick up a new everyday neutral eyeshadow palette and could use some help deciding between two options, or hearing if you have a better recommen…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y9d2l2/looking_for_a_neutral_eyeshadow_palette_for_fair/",
+     "score": 10,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "MakeupAddiction": 5
+   }
+  },
+  {
+   "rank": 5,
+   "key": "nyx|professional",
+   "name": "NYX Professional",
+   "brand": "NYX",
+   "category": "makeup",
+   "score": 3.08,
+   "trend_score": 4.72,
+   "mentions": 2,
+   "threads": 2,
+   "upvotes": 37,
+   "baseline": 0.27,
+   "change_pct": 1051,
+   "is_new": false,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 10.39
+    },
+    {
+     "week": "2026-W42",
+     "score": 6.03
+    },
+    {
+     "week": "2026-W43",
+     "score": 3.53
+    },
+    {
+     "week": "2026-W44",
+     "score": 3.88
+    },
+    {
+     "week": "2026-W45",
+     "score": 3.49
+    },
+    {
+     "week": "2026-W46",
+     "score": 4.0
+    },
+    {
+     "week": "2026-W47",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W48",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W49",
+     "score": 3.08
+    }
+   ],
+   "keywords": {
+    "recommended_for": [],
+    "people_like": [],
+    "complaints": [],
+    "trending_alongside": [],
+    "search_terms": [
+     "nyx professional makeup",
+     "nyx professional makeup epic ink liner",
+     "nyx professional makeup epic wear liner stick how to sharpen",
+     "nyx professional makeup micro brow pencil",
+     "nyx professional makeup bare with me concealer serum",
+     "nyx professional makeup lip iv hydrating gloss stain",
+     "nyx professional makeup butter gloss",
+     "nyx professional makeup lip liner",
+     "nyx professional eyeliner",
+     "nyx professional makeup buttermelt blush for the butta",
+     "nyx most popular products",
+     "nyx promo code"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.0,
+    "neutral": 1.0,
+    "negative": 0.0,
+    "n": 2
+   },
+   "quotes": [
+    {
+     "text": "…decay primer potion **Golden Rose Infinity Lash Mascara Volume And Length** Nyx professional jumbo eye pencil (milk)",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y8ut4i/tried_blueeee_eyeshadow_for_the_first_time_in/",
+     "score": 36,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "…e \\- Wet & Wild PhotoFocus Setting Powder \\- Hello Kitty Miniso eyeliner \\- NYX Professional Makeup Buttermelt Blush, Rubor. Shade: Butta With Me \\- NYX GLOW SHOTS LIQUID SHIMMERY EYESHADOW \\- NAKED2 urban decay palette. Shade: undone \\- Minimalist Mate lipsti…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y9fblg/my_everyday_makeup/",
+     "score": 1,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "MakeupAddiction": 2
+   }
+  }
+ ],
+ "trending_keywords": [
+  {
+   "label": "glowy / dewy",
+   "count": 69,
+   "expected": 48.7,
+   "change_pct": 42,
+   "group": "people_like"
+  },
+  {
+   "label": "dullness / glow",
+   "count": 26,
+   "expected": 18.4,
+   "change_pct": 41,
+   "group": "recommended_for"
+  },
+  {
+   "label": "beginners",
+   "count": 10,
+   "expected": 5.7,
+   "change_pct": 74,
+   "group": "recommended_for"
+  },
+  {
+   "label": "fine lines & wrinkles",
+   "count": 29,
+   "expected": 24.0,
+   "change_pct": 21,
+   "group": "recommended_for"
+  },
+  {
+   "label": "cakey / patchy",
+   "count": 16,
+   "expected": 12.6,
+   "change_pct": 27,
+   "group": "complaints"
+  },
+  {
+   "label": "hyperpigmentation",
+   "count": 34,
+   "expected": 29.4,
+   "change_pct": 16,
+   "group": "recommended_for"
+  },
+  {
+   "label": "no-makeup look",
+   "count": 8,
+   "expected": 5.9,
+   "change_pct": 35,
+   "group": "recommended_for"
+  },
+  {
+   "label": "texture",
+   "count": 37,
+   "expected": 32.7,
+   "change_pct": 13,
+   "group": "recommended_for"
+  },
+  {
+   "label": "pigmented",
+   "count": 25,
+   "expected": 22.4,
+   "change_pct": 12,
+   "group": "people_like"
+  },
+  {
+   "label": "great dupe",
+   "count": 18,
+   "expected": 16.2,
+   "change_pct": 11,
+   "group": "people_like"
+  },
+  {
+   "label": "cold weather",
+   "count": 21,
+   "expected": 19.4,
+   "change_pct": 8,
+   "group": "recommended_for"
+  },
+  {
+   "label": "dark circles",
+   "count": 35,
+   "expected": 33.1,
+   "change_pct": 6,
+   "group": "recommended_for"
+  },
+  {
+   "label": "overhyped",
+   "count": 9,
+   "expected": 8.1,
+   "change_pct": 10,
+   "group": "complaints"
+  },
+  {
+   "label": "sheer / light coverage",
+   "count": 11,
+   "expected": 10.2,
+   "change_pct": 8,
+   "group": "people_like"
+  }
+ ],
+ "emerging_terms": [
+  {
+   "label": "paidlink amazonaffiliate",
+   "count": 67,
+   "expected": 0.7,
+   "change_pct": 9977
+  },
+  {
+   "label": "travelbeauty paidlink",
+   "count": 25,
+   "expected": 0.5,
+   "change_pct": 4685
+  },
+  {
+   "label": "selfcare travelbeauty",
+   "count": 25,
+   "expected": 0.5,
+   "change_pct": 4685
+  },
+  {
+   "label": "essential travels",
+   "count": 12,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "travels beautifully",
+   "count": 12,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "klarna afterpay",
+   "count": 9,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "heritage foundation",
+   "count": 23,
+   "expected": 5.0,
+   "change_pct": 362
+  },
+  {
+   "label": "next usa",
+   "count": 7,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "travel smarter",
+   "count": 7,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "next adventure",
+   "count": 7,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "historic landmarks",
+   "count": 7,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "forget pack",
+   "count": 7,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "visiting historic",
+   "count": 7,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "purified eyebrow",
+   "count": 7,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "librow purified",
+   "count": 7,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "making blush",
+   "count": 7,
+   "expected": 0.0,
+   "change_pct": null
+  }
+ ],
+ "keyword_counts": {
+  "recommended_for": {
+   "sensitive skin": 26,
+   "acne": 103,
+   "redness / rosacea": 33,
+   "texture": 37,
+   "hormonal acne": 11,
+   "large pores": 25,
+   "dullness / glow": 26,
+   "sun protection": 31,
+   "dry skin": 33,
+   "hyperpigmentation": 34,
+   "damaged barrier": 23,
+   "lips": 4,
+   "dark circles": 35,
+   "fine lines & wrinkles": 29,
+   "dehydrated skin": 5,
+   "oily skin": 27,
+   "cold weather": 21,
+   "no-makeup look": 8,
+   "beginners": 10,
+   "eczema": 7,
+   "hot / humid weather": 29,
+   "deep skin tones": 2,
+   "under makeup": 1,
+   "fair skin": 7,
+   "olive / undertone match": 18,
+   "combination skin": 10,
+   "blackheads": 2,
+   "mature skin": 4,
+   "fungal acne": 2,
+   "hooded eyes": 3,
+   "events / weddings": 2
+  },
+  "people_like": {
+   "results / it works": 56,
+   "glowy / dewy": 69,
+   "gentle": 26,
+   "hydrating": 46,
+   "holy grail": 9,
+   "pigmented": 25,
+   "affordable": 20,
+   "smudge / water-proof": 7,
+   "lightweight": 4,
+   "no white cast": 1,
+   "worth the hype": 11,
+   "fragrance-free": 8,
+   "matte finish": 28,
+   "sheer / light coverage": 11,
+   "great dupe": 18,
+   "packaging": 23,
+   "repurchase": 6,
+   "buildable": 4,
+   "blendable": 13,
+   "long-lasting": 14,
+   "fast-absorbing": 2,
+   "full coverage": 2,
+   "smells nice": 3,
+   "natural / skin-like": 3
+  },
+  "complaints": {
+   "irritation / stinging": 28,
+   "broke me out": 18,
+   "too expensive": 7,
+   "overhyped": 9,
+   "pilling": 2,
+   "drying": 7,
+   "fragrance": 10,
+   "cakey / patchy": 16,
+   "greasy / sticky": 7,
+   "oxidizes": 3,
+   "creases": 6,
+   "shade range": 4,
+   "formula change": 1,
+   "fades fast": 2,
+   "white cast": 4
+  }
+ },
+ "term_counts": {
+  "paidlink amazonaffiliate": 67,
+  "travelbeauty paidlink": 25,
+  "selfcare travelbeauty": 25,
+  "heritage foundation": 23,
+  "azelaic acid": 18,
+  "dark circles": 15,
+  "current routine": 13,
+  "care routine": 13,
+  "customer service": 13,
+  "cyber monday": 12,
+  "essential travels": 12,
+  "travels beautifully": 12,
+  "around mouth": 11,
+  "benzoyl peroxide": 11,
+  "product request": 10,
+  "gentle cleanser": 10,
+  "eye cream": 10,
+  "setting spray": 10,
+  "shade match": 10,
+  "fine lines": 9,
+  "klarna afterpay": 9,
+  "hormonal acne": 8,
+  "anti aging": 8,
+  "acne marks": 8,
+  "toner pads": 8,
+  "hyaluronic acid": 8,
+  "acne prone": 7,
+  "acne scars": 7,
+  "lactic acid": 7,
+  "milky toner": 7,
+  "powder blush": 7,
+  "peptide serum": 7,
+  "eye shadow": 7,
+  "body oil": 7,
+  "next usa": 7,
+  "travel smarter": 7,
+  "next adventure": 7,
+  "historic landmarks": 7,
+  "forget pack": 7,
+  "visiting historic": 7,
+  "purified eyebrow": 7,
+  "librow purified": 7,
+  "making blush": 7,
+  "take care": 6,
+  "gel cream": 6,
+  "wear sunscreen": 6,
+  "cleanser moisturizer": 6,
+  "dark spots": 6,
+  "micellar water": 6,
+  "cool toned": 6,
+  "jiyu toner": 6,
+  "pads korean": 6,
+  "sites take": 6,
+  "historic sites": 6,
+  "exploring america": 6,
+  "oil moisturizer": 6,
+  "america historic": 6,
+  "youth-boost nad": 6,
+  "cloud pancake": 6,
+  "despite environmental": 6,
+  "experts warning": 6,
+  "toxic cloud": 6,
+  "environmental experts": 6,
+  "americans shrug": 6,
+  "create toxic": 6,
+  "controlled detonation": 6,
+  "detonation hegseth": 6,
+  "mascara stretching": 6,
+  "salicylic acid": 5,
+  "moisturizer sunscreen": 5,
+  "laser treatment": 5,
+  "extremely dry": 5,
+  "around nose": 5,
+  "smile line": 5,
+  "oil cleanser": 5,
+  "red light": 5,
+  "fragrance free": 5,
+  "crows feet": 5,
+  "glycolic acid": 5,
+  "rid acne": 5,
+  "please let": 5,
+  "credit card": 5,
+  "long lasting": 5,
+  "setting powder": 5,
+  "gift cards": 5,
+  "historic usa": 5,
+  "usa trip": 5,
+  "travelgear paidlink": 5,
+  "travelgear travelusa": 5,
+  "eyebrow serum": 5,
+  "travelusa paidlink": 5,
+  "wanderlust roadtrip": 5,
+  "qa-affiliate-blush vercel": 5,
+  "vercel app": 5,
+  "app item": 5,
+  "travelgear roadtrip": 5,
+  "bsky social": 5,
+  "american ascent": 5,
+  "texture removed": 4,
+  "closed comedones": 4,
+  "recently started": 4,
+  "acne scarring": 4,
+  "azealic acid": 4,
+  "dry lips": 4,
+  "dry patches": 4,
+  "cream moisturizer": 4,
+  "please suggest": 4,
+  "recently switched": 4,
+  "lighten knees": 4,
+  "vitamin serum": 4,
+  "barrier repair": 4,
+  "pls help": 4,
+  "able fade": 4,
+  "stubborn smile": 4,
+  "line hyperpigmentation": 4,
+  "hand cream": 4,
+  "white truffle": 4,
+  "worth checking": 4,
+  "big deal": 4,
+  "eyeshadow palette": 4,
+  "color corrector": 4,
+  "sale today": 4,
+  "light coverage": 4,
+  "cleansing oil": 4,
+  "botox dysport": 4,
+  "per unit": 4,
+  "double cleanse": 4,
+  "aha bha": 4,
+  "body wash": 4,
+  "sale prices": 4,
+  "holy grail": 4,
+  "reach diamond": 4,
+  "take photo": 4,
+  "true match": 4,
+  "cream blush": 4,
+  "youtube com": 4,
+  "travelusa wanderlust": 4,
+  "wanderlust travelgear": 4,
+  "clean slate": 4,
+  "barefaced clean": 4,
+  "travelusa travelgear": 4,
+  "stay camera-ready": 4,
+  "pick goop": 4,
+  "serum reduces": 4,
+  "reduces fine": 4,
+  "post-trip glow-up": 4,
+  "glow-up keep": 4,
+  "explore goop": 4,
+  "rescue serum": 4,
+  "com collections": 4,
+  "natashadenona com": 4,
+  "cold civil": 4,
+  "civil war": 4,
+  "cruelty free": 3,
+  "dry sensitive": 3,
+  "acne removed": 3,
+  "cream removed": 3,
+  "advice appreciated": 3,
+  "moisturizer cream": 3,
+  "anti-aging dullness": 3,
+  "gel cleanser": 3,
+  "scarring anti-aging": 3,
+  "hormonal cystic": 3,
+  "around eyes": 3,
+  "parsol shield": 3,
+  "shield sunscreens": 3,
+  "bemotrizinol parsol": 3,
+  "facial moisturizer": 3,
+  "request lighten": 3,
+  "fast removed": 3,
+  "routine wash": 3,
+  "far away": 3,
+  "cold weather": 3,
+  "visible pores": 3,
+  "oily acne": 3,
+  "hey everyone": 3,
+  "huge pores": 3,
+  "yesstyle code": 3,
+  "code combo": 3,
+  "hyperpigmentation removed": 3,
+  "anywhere else": 3,
+  "cleansing balm": 3,
+  "cell turnover": 3,
+  "acid serum": 3,
+  "self conscious": 3,
+  "social media": 3,
+  "signs aging": 3,
+  "care products": 3,
+  "concealer palette": 3,
+  "luna palette": 3,
+  "oily dry": 3,
+  "green color": 3,
+  "birth control": 3,
+  "manual extraction": 3,
+  "eye bags": 3,
+  "foam cleanser": 3,
+  "wait till": 3,
+  "oil based": 3,
+  "sleep back": 3,
+  "price varies": 3,
+  "seb derm": 3,
+  "highly recommend": 3,
+  "dark chocolate": 3,
+  "please share": 3,
+  "take advantage": 3,
+  "pls recommend": 3,
+  "centella serum": 3,
+  "moisturizing cream": 3,
+  "advice swapped": 3,
+  "back paypal": 3,
+  "take money": 3,
+  "called liar": 3,
+  "basically called": 3,
+  "medium coverage": 3,
+  "foundation stick": 3,
+  "full price": 3,
+  "hard find": 3,
+  "old school": 3,
+  "less concealer": 3,
+  "acne scar": 3,
+  "card linked": 3,
+  "linked paypal": 3,
+  "via paypal": 3,
+  "store credit": 3,
+  "sales tax": 3,
+  "inner corner": 3,
+  "foundation tint": 3,
+  "lipstick shade": 3,
+  "purple smoky": 3,
+  "smoky eye": 3,
+  "eye pre-shower": 3,
+  "thanks advance": 3,
+  "genesis palette": 3,
+  "foundation shade": 3,
+  "glam satin": 3,
+  "eyeshadow palettes": 3,
+  "naturally glowing": 3,
+  "shadow palette": 3,
+  "sun protection": 3,
+  "site abuddy": 3,
+  "invite code": 3,
+  "code abuddy-cb": 3,
+  "thin layer": 3,
+  "com shorts": 3,
+  "wanderlust paidlink": 3,
+  "three-step routine": 3,
+  "beautifully goop": 3,
+  "itinerary jiyu": 3,
+  "roadtrip travelusa": 3,
+  "darker fuller": 3,
+  "kakadu plum": 3,
+  "nad peptide": 3,
+  "peptide rich": 3,
+  "slate spritz": 3,
+  "item temu": 3,
+  "itinerary goop": 3,
+  "sunscreensexpert com": 3,
+  "sold qa-affiliate-blush": 3,
+  "find goop": 3,
+  "carry-on librow": 3,
+  "lines wrinkles": 3,
+  "turning point": 3,
+  "thurmanperryfoundation org": 3,
+  "led former": 3,
+  "chief staff": 3,
+  "former heritage": 3,
+  "resigned amid": 3,
+  "artist media": 3,
+  "media idolmaster": 3,
+  "media touhou": 3,
+  "touhou source": 3,
+  "mascara running": 3,
+  "mascarasinsider org": 3
+ },
+ "all_products": {
+  "maybelline|fit me concealer": [
+   5.41,
+   3,
+   "makeup",
+   "Maybelline Fit Me Concealer"
+  ],
+  "anastasia beverly hills|genesis palette": [
+   5.39,
+   2,
+   "makeup",
+   "Anastasia Beverly Hills Genesis Palette"
+  ],
+  "e.l.f.|camo": [
+   4.23,
+   3,
+   "makeup",
+   "e.l.f. Camo"
+  ],
+  "l'oréal|true match nude": [
+   4.09,
+   3,
+   "makeup",
+   "L'Oréal True Match Nude"
+  ],
+  "cetaphil|gentle": [
+   3.69,
+   3,
+   "skincare",
+   "Cetaphil Gentle"
+  ],
+  "cerave|moisturizer cream": [
+   3.62,
+   3,
+   "skincare",
+   "CeraVe Moisturizer Cream"
+  ],
+  "neutrogena|hydroboost gel cream": [
+   3.52,
+   3,
+   "skincare",
+   "Neutrogena Hydroboost Gel Cream"
+  ],
+  "nyx|professional": [
+   3.08,
+   2,
+   "makeup",
+   "NYX Professional"
+  ],
+  "e.l.f.|soft glam satin": [
+   3.05,
+   2,
+   "makeup",
+   "e.l.f. Soft Glam Satin"
+  ],
+  "patrick ta|blushes": [
+   2.97,
+   2,
+   "makeup",
+   "Patrick Ta Blushes"
+  ],
+  "nyx|epic": [
+   2.58,
+   2,
+   "makeup",
+   "NYX Epic"
+  ],
+  "cosrx|snail": [
+   2.45,
+   2,
+   "skincare",
+   "COSRX Snail"
+  ],
+  "cetaphil|moisturizing": [
+   2.45,
+   2,
+   "skincare",
+   "Cetaphil Moisturizing"
+  ],
+  "maybelline|superstay": [
+   2.4,
+   2,
+   "makeup",
+   "Maybelline Superstay"
+  ],
+  "eltamd|uv skin recovery spf 50": [
+   2.35,
+   2,
+   "skincare",
+   "EltaMD UV Skin Recovery SPF 50"
+  ],
+  "la roche-posay|melab3 gel cleanser": [
+   2.35,
+   2,
+   "skincare",
+   "La Roche-Posay Melab3 Gel Cleanser"
+  ],
+  "canmake|mermaid": [
+   2.35,
+   2,
+   "skincare",
+   "Canmake Mermaid"
+  ],
+  "la roche-posay|cicaplast": [
+   2.35,
+   2,
+   "skincare",
+   "La Roche-Posay Cicaplast"
+  ],
+  "isntree|hyaluronic": [
+   2.35,
+   2,
+   "skincare",
+   "Isntree Hyaluronic"
+  ],
+  "the ordinary|aha": [
+   2.35,
+   2,
+   "skincare",
+   "The Ordinary AHA"
+  ],
+  "e.l.f.|glow": [
+   2.35,
+   2,
+   "makeup",
+   "e.l.f. Glow"
+  ],
+  "estée lauder|double wear": [
+   2.35,
+   2,
+   "makeup",
+   "Estée Lauder Double Wear"
+  ],
+  "kiehl's|midnight recovery omega rich cloud cream": [
+   2.35,
+   2,
+   "skincare",
+   "Kiehl's Midnight Recovery Omega Rich Cloud Cream"
+  ],
+  "simple|routine": [
+   2.17,
+   2,
+   "skincare",
+   "Simple Routine"
+  ],
+  "d'alba|white truffle spray serum": [
+   2.17,
+   2,
+   "skincare",
+   "d'Alba White Truffle Spray Serum"
+  ],
+  "aquaphor|healing balm": [
+   2.17,
+   2,
+   "skincare",
+   "Aquaphor Healing Balm"
+  ],
+  "medicube|zero": [
+   2.17,
+   2,
+   "skincare",
+   "Medicube Zero"
+  ],
+  "byoma|milky toner 15": [
+   2.0,
+   2,
+   "skincare",
+   "Byoma Milky Toner 15"
+  ],
+  "biodance|collagen mist 21": [
+   2.0,
+   2,
+   "skincare",
+   "Biodance Collagen Mist 21"
+  ],
+  "biodance|overnight mask 23": [
+   2.0,
+   2,
+   "skincare",
+   "Biodance Overnight Mask 23"
+  ],
+  "d'alba|piedmont white truffle double serum": [
+   2.0,
+   2,
+   "skincare",
+   "d'Alba Piedmont White Truffle Double Serum"
+  ]
+ }
+}
