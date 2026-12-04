@@ -3,1003 +3,677 @@
  "start": "2026-11-30",
  "end": "2026-12-06",
  "partial": true,
- "generated_at": "2026-11-30T20:18:21+00:00",
+ "generated_at": "2026-12-04T06:46:45+00:00",
  "stats": {
-  "posts": 1047,
-  "comments": 1113,
+  "posts": 2831,
+  "comments": 5881,
   "subreddits": {
-   "Bluesky": 667,
-   "MakeupAddiction": 258,
-   "30PlusSkinCare": 237,
-   "SkincareAddiction": 236,
-   "Sephora": 230,
-   "SkincareAddicts": 208,
-   "Ulta": 176,
-   "AsianBeauty": 67,
-   "drugstoreMUA": 51,
-   "BeautyGuruChatter": 23,
-   "MakeupRehab": 7
+   "SkincareAddiction": 1085,
+   "MakeupAddiction": 1058,
+   "30PlusSkinCare": 1023,
+   "Bluesky": 1008,
+   "Ulta": 958,
+   "SkincareAddicts": 952,
+   "Sephora": 758,
+   "AsianBeauty": 669,
+   "drugstoreMUA": 654,
+   "BeautyGuruChatter": 391,
+   "MakeupRehab": 156
   },
   "sources": {
-   "reddit_archive": 1493,
+   "reddit_archive": 7704,
    "reddit": 0,
-   "bluesky": 694
+   "bluesky": 1028
   },
-  "products_found": 31,
+  "products_found": 264,
   "compared_weeks": [
    "2026-W45",
    "2026-W46",
    "2026-W47",
    "2026-W48"
   ],
-  "days_covered": 1.0
+  "days_covered": 4.3
  },
  "skincare": [
   {
    "rank": 1,
-   "key": "cerave|moisturizer cream",
-   "name": "CeraVe Moisturizer Cream",
+   "key": "cerave|moisturizing cream",
+   "name": "CeraVe Moisturizing Cream",
    "brand": "CeraVe",
    "category": "skincare",
-   "score": 3.62,
-   "trend_score": 6.24,
-   "mentions": 3,
-   "threads": 3,
-   "upvotes": 4,
-   "baseline": 0.0,
-   "change_pct": null,
-   "is_new": true,
-   "history": [
-    {
-     "week": "2026-W41",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W42",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W43",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W44",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W45",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W46",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W47",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W48",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W49",
-     "score": 3.62
-    }
-   ],
-   "keywords": {
-    "recommended_for": [
-     {
-      "label": "sun protection",
-      "count": 2,
-      "share": 0.667
-     }
-    ],
-    "people_like": [
-     {
-      "label": "results / it works",
-      "count": 2,
-      "share": 0.667
-     }
-    ],
-    "complaints": [],
-    "trending_alongside": [
-     {
-      "term": "wisdom trader",
-      "count": 2,
-      "lift": 480.2
-     },
-     {
-      "term": "vitamin azealic",
-      "count": 2,
-      "lift": 480.2
-     },
-     {
-      "term": "triple peptide",
-      "count": 2,
-      "lift": 480.2
-     },
-     {
-      "term": "trader joe",
-      "count": 2,
-      "lift": 480.2
-     },
-     {
-      "term": "recovery spf",
-      "count": 2,
-      "lift": 480.2
-     },
-     {
-      "term": "melab gel",
-      "count": 2,
-      "lift": 480.2
-     },
-     {
-      "term": "joe vitamin",
-      "count": 2,
-      "lift": 480.2
-     },
-     {
-      "term": "ideas plz",
-      "count": 2,
-      "lift": 480.2
-     },
-     {
-      "term": "friendly wisdom",
-      "count": 2,
-      "lift": 480.2
-     },
-     {
-      "term": "cleanser started",
-      "count": 2,
-      "lift": 480.2
-     }
-    ],
-    "search_terms": [
-     "cerave moisturizer cream for face",
-     "cerave moisturizer cream vs lotion",
-     "cerave moisturizer cream ingredients",
-     "cerave moisturizer cream for eczema",
-     "cerave moisturizer cream reddit",
-     "cerave moisturizer cream benefits",
-     "cerave moisturizer cream price in pakistan",
-     "cerave moisturizer cream for dry skin",
-     "cerave moisturizer cream price",
-     "cerave moisturizer cream for oily skin",
-     "cerave moisturizer cream for dry skin with ceramides & hyaluronic acid for barrier repair",
-     "cerave moisturizer cream for combination skin"
-    ]
-   },
-   "sentiment": {
-    "positive": 0.667,
-    "neutral": 0.333,
-    "negative": 0.0,
-    "n": 3
-   },
-   "quotes": [
-    {
-     "text": "Brittle skin I am 37 male (obviously), I use daily a CeraVe moisturiser and sunscreen (2 in one), I feel I have aged a lot in the last 3 years and want to know if I should start retinol as my skin is very brittle, very dry and started showing age. What would b…",
-     "url": "https://www.reddit.com/r/30PlusSkinCare/comments/1y960v0/brittle_skin/",
-     "score": 2,
-     "sub": "30PlusSkinCare",
-     "kind": "post"
-    },
-    {
-     "text": "…iendly wisdom🫶 AM: Trader Joe’s vitamin c, azealic acid 15% (from derm), cerave moisturizer cream, elta md UV skin recovery spf 50 PM: La roche posay melab3 gel cleanser (started using this a month ago and think I really like it!), altreno (from derm), cerave…",
-     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1y9e17e/hormonal_acne_scarring_antiagingdullness/",
-     "score": 1,
-     "sub": "SkincareAddicts",
-     "kind": "post"
-    },
-    {
-     "text": "…iendly wisdom🫶 AM: Trader Joe’s vitamin c, azealic acid 15% (from derm), cerave moisturizer cream, elta md UV skin recovery spf 50 PM: La roche posay melab3 gel cleanser (started using this a month ago and think I really like it!), altreno (from derm), cerave…",
-     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y9e54f/anti_aging_hormonal_acne_scarring/",
-     "score": 1,
-     "sub": "SkincareAddiction",
-     "kind": "post"
-    }
-   ],
-   "subreddits": {
-    "SkincareAddicts": 1,
-    "30PlusSkinCare": 1,
-    "SkincareAddiction": 1
-   }
-  },
-  {
-   "rank": 2,
-   "key": "neutrogena|hydroboost gel cream",
-   "name": "Neutrogena Hydroboost Gel Cream",
-   "brand": "Neutrogena",
-   "category": "skincare",
-   "score": 3.52,
-   "trend_score": 6.0,
-   "mentions": 3,
-   "threads": 3,
-   "upvotes": 3,
-   "baseline": 0.0,
-   "change_pct": null,
-   "is_new": true,
-   "history": [
-    {
-     "week": "2026-W41",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W42",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W43",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W44",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W45",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W46",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W47",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W48",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W49",
-     "score": 3.52
-    }
-   ],
-   "keywords": {
-    "recommended_for": [
-     {
-      "label": "cold weather",
-      "count": 1,
-      "share": 0.333
-     }
-    ],
-    "people_like": [
-     {
-      "label": "fragrance-free",
-      "count": 1,
-      "share": 0.333
-     }
-    ],
-    "complaints": [],
-    "trending_alongside": [],
-    "search_terms": [
-     "neutrogena hydroboost gel cream vs water cream",
-     "neutrogena hydroboost gel cream ingredients",
-     "neutrogena hydroboost gel cream review",
-     "neutrogena hydro boost gel cream fragrance free",
-     "neutrogena hydro boost gel cream extra dry",
-     "neutrogena hydro boost gel cream extra dry skin",
-     "neutrogena hydro boost gel cream 50ml",
-     "neutrogena hydro boost gel cream oil free",
-     "neutrogena hydro boost gel cream reddit",
-     "neutrogena hydro boost gel cream for extra dry skin",
-     "neutrogena hydro boost gel cream for oily skin",
-     "neutrogena hydro boost gel cream for dry skin"
-    ]
-   },
-   "sentiment": {
-    "positive": 0.0,
-    "neutral": 1.0,
-    "negative": 0.0,
-    "n": 3
-   },
-   "quotes": [
-    {
-     "text": "…ore moisture for winter If you want a new moisturizer suggestion try Neutrogena hydroboost body gel cream or Naturie hatomugi skin conditioning milk",
-     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y7tq6p/product_request_help_me_find_a_moisturizer/19tf4qriw8t2b/",
-     "score": 1,
-     "sub": "SkincareAddiction",
-     "kind": "comment"
-    },
-    {
-     "text": "Neutrogena Hydroboost gel cream Has anyone used the neutrogena hydroboost gel cream fragrance free??? i use tretinoin PM and azaleic AM and use this after both. I honestly feel like it helps with dryness but i am not sure if its breaking me out. also i struggl…",
-     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1y9ho25/neutrogena_hydroboost_gel_cream/",
-     "score": 1,
-     "sub": "SkincareAddicts",
-     "kind": "post"
-    },
-    {
-     "text": "Neutrogena Hydroboost Gel cream [removed]",
-     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y9hmlg/neutrogena_hydroboost_gel_cream/",
-     "score": 1,
-     "sub": "SkincareAddiction",
-     "kind": "post"
-    }
-   ],
-   "subreddits": {
-    "SkincareAddiction": 2,
-    "SkincareAddicts": 1
-   }
-  },
-  {
-   "rank": 3,
-   "key": "cetaphil|gentle",
-   "name": "Cetaphil Gentle",
-   "brand": "Cetaphil",
-   "category": "skincare",
-   "score": 3.69,
-   "trend_score": 5.67,
-   "mentions": 3,
-   "threads": 3,
-   "upvotes": 5,
-   "baseline": 0.66,
-   "change_pct": 461,
+   "score": 10.49,
+   "trend_score": 16.68,
+   "mentions": 8,
+   "threads": 8,
+   "upvotes": 24,
+   "baseline": 4.74,
+   "change_pct": 121,
    "is_new": false,
    "history": [
     {
      "week": "2026-W41",
-     "score": 4.52
+     "score": 21.9
     },
     {
      "week": "2026-W42",
-     "score": 7.04
+     "score": 14.41
     },
     {
      "week": "2026-W43",
-     "score": 7.49
+     "score": 9.14
     },
     {
      "week": "2026-W44",
-     "score": 6.27
+     "score": 5.07
     },
     {
      "week": "2026-W45",
-     "score": 4.68
+     "score": 13.06
     },
     {
      "week": "2026-W46",
-     "score": 3.52
+     "score": 3.35
     },
     {
      "week": "2026-W47",
-     "score": 7.49
+     "score": 3.75
     },
     {
      "week": "2026-W48",
-     "score": 2.72
+     "score": 10.83
     },
     {
      "week": "2026-W49",
-     "score": 3.69
-    }
-   ],
-   "keywords": {
-    "recommended_for": [
-     {
-      "label": "sensitive skin",
-      "count": 1,
-      "share": 0.333
-     }
-    ],
-    "people_like": [
-     {
-      "label": "hydrating",
-      "count": 2,
-      "share": 0.667
-     }
-    ],
-    "complaints": [],
-    "trending_alongside": [
-     {
-      "term": "cleanser",
-      "count": 3,
-      "lift": 40.8
-     },
-     {
-      "term": "wash",
-      "count": 2,
-      "lift": 34.3
-     }
-    ],
-    "search_terms": [
-     "cetaphil gentle skin cleanser",
-     "cetaphil gentle skin cleanser how to use",
-     "cetaphil gentle exfoliating sa cleanser",
-     "cetaphil gentle skin cleanser vs daily facial cleanser",
-     "cetaphil gentle cleanser",
-     "cetaphil gentle exfoliating sa cleanser vs cerave renewing sa cleanser",
-     "cetaphil gentle cleansing bar",
-     "cetaphil gentle foaming cleanser",
-     "cetaphil gentle skin cleanser vs cerave hydrating cleanser",
-     "cetaphil gentle clear mattifying acne moisturizer",
-     "cetaphil gentle foaming cleanser vs gentle skin cleanser",
-     "cetaphil gentle foaming cleanser pump not working"
-    ]
-   },
-   "sentiment": {
-    "positive": 0.0,
-    "neutral": 1.0,
-    "negative": 0.0,
-    "n": 3
-   },
-   "quotes": [
-    {
-     "text": "…ture of my cheek so you can see what I'm dealing with. I use Cleanser: Cetaphil Gentle Cleanser. Moisturizer: POND'S Super Light Gel. I don't currently use any other skincare products. I drink approximately 4 litres of water every day. I wash my face 3 times d…",
-     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y96n6i/routine_help_need_advice_for_oily_acne_mark_skin/",
-     "score": 3,
-     "sub": "SkincareAddiction",
-     "kind": "post"
-    },
-    {
-     "text": "Cetaphil Gentle Skin Hydrating Face Wash 236ml, Paraben Free, Sulphate-Free Gentle Skin Hydrating Cleanser with Niacinamide, Vitamin B5 for Dry to Normal, Sensitive Skin [removed]",
-     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1y9amwj/cetaphil_gentle_skin_hydrating_face_wash_236ml/",
-     "score": 1,
-     "sub": "SkincareAddicts",
-     "kind": "post"
-    },
-    {
-     "text": "…r * Moisturize with Cetaphil Moisturizing Lotion, recently switched to Cetaphil gentle exfoliating SA lotion Night: * If wearing making wash with same cleansers * Moisturize with the same moisturizers * Adapalena and Benzoyl Peroxide Topical Gel 0.1% / 2.5% w/…",
-     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1y9hady/redness_dry_skin_irritation/",
-     "score": 1,
-     "sub": "SkincareAddicts",
-     "kind": "post"
-    }
-   ],
-   "subreddits": {
-    "SkincareAddicts": 2,
-    "SkincareAddiction": 1
-   }
-  },
-  {
-   "rank": 4,
-   "key": "eltamd|uv skin recovery spf 50",
-   "name": "EltaMD UV Skin Recovery SPF 50",
-   "brand": "EltaMD",
-   "category": "skincare",
-   "score": 2.35,
-   "trend_score": 3.45,
-   "mentions": 2,
-   "threads": 2,
-   "upvotes": 2,
-   "baseline": 0.0,
-   "change_pct": null,
-   "is_new": true,
-   "history": [
-    {
-     "week": "2026-W41",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W42",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W43",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W44",
-     "score": 2.58
-    },
-    {
-     "week": "2026-W45",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W46",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W47",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W48",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W49",
-     "score": 2.35
-    }
-   ],
-   "keywords": {
-    "recommended_for": [],
-    "people_like": [],
-    "complaints": [],
-    "trending_alongside": [
-     {
-      "term": "wisdom trader",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "vitamin azealic",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "trader joe",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "melab gel",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "joe vitamin",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "ideas plz",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "friendly wisdom",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "cleanser started",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "altreno",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "moisturizer cream",
-      "count": 2,
-      "lift": 540.2
-     }
-    ],
-    "search_terms": [
-     "eltamd uv skin recovery spf 50 (green tint)",
-     "eltamd uv skin recovery spf 50 reviews",
-     "elta md uv skin recovery spf 50 red color correcting",
-     "eltamd uv skin recovery spf 50 canada",
-     "eltamd uv skin recovery spf 50 mineral",
-     "eltamd uv skin recovery spf 50 tinted",
-     "eltamd uv skin recovery spf 50 untinted",
-     "eltamd uv skin recovery spf 50 near me",
-     "eltamd uv skin recovery spf 50 ingredients",
-     "eltamd uv skin recovery spf 50 green tint"
-    ]
-   },
-   "sentiment": {
-    "positive": 1.0,
-    "neutral": 0.0,
-    "negative": 0.0,
-    "n": 2
-   },
-   "quotes": [
-    {
-     "text": "…oe’s vitamin c, azealic acid 15% (from derm), cerave moisturizer cream, elta md UV skin recovery spf 50 PM: La roche posay melab3 gel cleanser (started using this a month ago and think I really like it!), altreno (from derm), cerave moisturizer cream (In the p…",
-     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1y9e17e/hormonal_acne_scarring_antiagingdullness/",
-     "score": 1,
-     "sub": "SkincareAddicts",
-     "kind": "post"
-    },
-    {
-     "text": "…oe’s vitamin c, azealic acid 15% (from derm), cerave moisturizer cream, elta md UV skin recovery spf 50 PM: La roche posay melab3 gel cleanser (started using this a month ago and think I really like it!), altreno (from derm), cerave moisturizer cream (In the p…",
-     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y9e54f/anti_aging_hormonal_acne_scarring/",
-     "score": 1,
-     "sub": "SkincareAddiction",
-     "kind": "post"
-    }
-   ],
-   "subreddits": {
-    "SkincareAddicts": 1,
-    "SkincareAddiction": 1
-   }
-  },
-  {
-   "rank": 5,
-   "key": "la roche-posay|melab3 gel cleanser",
-   "name": "La Roche-Posay Melab3 Gel Cleanser",
-   "brand": "La Roche-Posay",
-   "category": "skincare",
-   "score": 2.35,
-   "trend_score": 3.45,
-   "mentions": 2,
-   "threads": 2,
-   "upvotes": 2,
-   "baseline": 0.0,
-   "change_pct": null,
-   "is_new": true,
-   "history": [
-    {
-     "week": "2026-W41",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W42",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W43",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W44",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W45",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W46",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W47",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W48",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W49",
-     "score": 2.35
-    }
-   ],
-   "keywords": {
-    "recommended_for": [
-     {
-      "label": "sun protection",
-      "count": 2,
-      "share": 1.0
-     }
-    ],
-    "people_like": [
-     {
-      "label": "results / it works",
-      "count": 2,
-      "share": 1.0
-     }
-    ],
-    "complaints": [],
-    "trending_alongside": [
-     {
-      "term": "vitamin azealic",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "triple peptide",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "trader joe",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "recovery spf",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "peptide cream",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "joe vitamin",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "altreno",
-      "count": 2,
-      "lift": 720.3
-     },
-     {
-      "term": "moisturizer cream",
-      "count": 2,
-      "lift": 540.2
-     },
-     {
-      "term": "cream moisturizer",
-      "count": 2,
-      "lift": 432.2
-     },
-     {
-      "term": "azealic acid",
-      "count": 2,
-      "lift": 432.2
-     }
-    ],
-    "search_terms": [
-     "la roche posay mela b3 gel cleanser",
-     "la roche posay mela b3 gel cleanser reviews",
-     "la roche posay mela b3 gel cleanser 200ml",
-     "la roche posay mela b3 gel cleanser clarifying micro peeling",
-     "la roche posay mela b3 gel cleanser how to use",
-     "la roche posay mela b3 gel cleanser reddit",
-     "la roche posay mela b3 gel cleanser ingredients",
-     "la roche posay mela b3 gel cleanser details",
-     "la roche posay mela b3 gel cleanser before and after",
-     "la roche posay mela b3 gel cleanser amazon",
-     "la roche posay mela b3 gel cleanser with melasyl niacinamide",
-     "la roche posay mela b3 gel cleanser formulated with melasyl niacinamide pha"
-    ]
-   },
-   "sentiment": {
-    "positive": 1.0,
-    "neutral": 0.0,
-    "negative": 0.0,
-    "n": 2
-   },
-   "quotes": [
-    {
-     "text": "…), cerave moisturizer cream, elta md UV skin recovery spf 50 PM: La roche posay melab3 gel cleanser (started using this a month ago and think I really like it!), altreno (from derm), cerave moisturizer cream (In the past I was using skin fx triple peptide crea…",
-     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1y9e17e/hormonal_acne_scarring_antiagingdullness/",
-     "score": 1,
-     "sub": "SkincareAddicts",
-     "kind": "post"
-    },
-    {
-     "text": "…), cerave moisturizer cream, elta md UV skin recovery spf 50 PM: La roche posay melab3 gel cleanser (started using this a month ago and think I really like it!), altreno (from derm), cerave moisturizer cream (In the past I was using skin fx triple peptide crea…",
-     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y9e54f/anti_aging_hormonal_acne_scarring/",
-     "score": 1,
-     "sub": "SkincareAddiction",
-     "kind": "post"
-    }
-   ],
-   "subreddits": {
-    "SkincareAddicts": 1,
-    "SkincareAddiction": 1
-   }
-  }
- ],
- "makeup": [
-  {
-   "rank": 1,
-   "key": "maybelline|fit me concealer",
-   "name": "Maybelline Fit Me Concealer",
-   "brand": "Maybelline",
-   "category": "makeup",
-   "score": 5.41,
-   "trend_score": 7.73,
-   "mentions": 3,
-   "threads": 3,
-   "upvotes": 186,
-   "baseline": 2.29,
-   "change_pct": 137,
-   "is_new": false,
-   "history": [
-    {
-     "week": "2026-W41",
-     "score": 8.09
-    },
-    {
-     "week": "2026-W42",
-     "score": 25.49
-    },
-    {
-     "week": "2026-W43",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W44",
-     "score": 24.84
-    },
-    {
-     "week": "2026-W45",
-     "score": 32.46
-    },
-    {
-     "week": "2026-W46",
-     "score": 15.93
-    },
-    {
-     "week": "2026-W47",
-     "score": 15.64
-    },
-    {
-     "week": "2026-W48",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W49",
-     "score": 5.41
-    }
-   ],
-   "keywords": {
-    "recommended_for": [
-     {
-      "label": "oily skin",
-      "count": 1,
-      "share": 0.333
-     }
-    ],
-    "people_like": [
-     {
-      "label": "matte finish",
-      "count": 1,
-      "share": 0.333
-     },
-     {
-      "label": "blendable",
-      "count": 1,
-      "share": 0.333
-     }
-    ],
-    "complaints": [],
-    "trending_alongside": [
-     {
-      "term": "fit",
-      "count": 2,
-      "lift": 180.1
-     },
-     {
-      "term": "powder",
-      "count": 2,
-      "lift": 37.9
-     }
-    ],
-    "search_terms": [
-     "maybelline fit me concealer shades",
-     "maybelline fit me concealer water or silicone based",
-     "maybelline fit me concealer ingredients",
-     "maybelline fit me concealer swatches",
-     "maybelline fit me concealer vs nyx bare with me",
-     "maybelline fit me concealer ingredients list",
-     "maybelline fit me concealer shade finder",
-     "maybelline fit me concealer reviews",
-     "maybelline fit me concealer vs age rewind",
-     "maybelline fit me concealer for medium skin tone",
-     "maybelline fit me concealer for warm undertone",
-     "maybelline fit me concealer for neutral undertone"
-    ]
-   },
-   "sentiment": {
-    "positive": 0.0,
-    "neutral": 1.0,
-    "negative": 0.0,
-    "n": 3
-   },
-   "quotes": [
-    {
-     "text": "Beginner here! Practicing my soft glam look — which one looks better? 💗 Still new to makeup and practicing my soft glam look! I still can’t decide which one I like better. Which one do you think looks best on me? Help me choose! 💗 **Products Used:** **Foundati…",
-     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y98ayk/beginner_here_practicing_my_soft_glam_look_which/",
-     "score": 151,
-     "sub": "MakeupAddiction",
-     "kind": "post"
-    },
-    {
-     "text": "My daily face Prep: advanced clinicals collagen serum Cerave skin renewing eye cream Equate brand gentle skin lotion cetaphil dupe Cetaphil dermacontrol oil absorbing 30spf Essence jelly grip undereye primer Maybelline grippy serum Maybelline instant age rewin…",
-     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y97e4v/my_daily_face/",
-     "score": 33,
-     "sub": "MakeupAddiction",
-     "kind": "post"
-    },
-    {
-     "text": "Nars soft matte pot concealer shade match help pls I have only used drugstore products and but I heard that NARS Pot Concealer is really good for covering acne and hyperpigmentation. I am trying to order it online but not sure which shade is for me. My closest…",
-     "url": "https://www.reddit.com/r/Sephora/comments/1y8wfpw/nars_soft_matte_pot_concealer_shade_match_help_pls/",
-     "score": 2,
-     "sub": "Sephora",
-     "kind": "post"
-    }
-   ],
-   "subreddits": {
-    "MakeupAddiction": 2,
-    "Sephora": 1
-   }
-  },
-  {
-   "rank": 2,
-   "key": "e.l.f.|camo",
-   "name": "e.l.f. Camo",
-   "brand": "e.l.f.",
-   "category": "makeup",
-   "score": 4.23,
-   "trend_score": 6.62,
-   "mentions": 3,
-   "threads": 3,
-   "upvotes": 35,
-   "baseline": 0.9,
-   "change_pct": 371,
-   "is_new": false,
-   "history": [
-    {
-     "week": "2026-W41",
-     "score": 6.3
-    },
-    {
-     "week": "2026-W42",
-     "score": 5.88
-    },
-    {
-     "week": "2026-W43",
-     "score": 7.69
-    },
-    {
-     "week": "2026-W44",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W45",
-     "score": 11.31
-    },
-    {
-     "week": "2026-W46",
-     "score": 5.01
-    },
-    {
-     "week": "2026-W47",
-     "score": 2.52
-    },
-    {
-     "week": "2026-W48",
-     "score": 6.32
-    },
-    {
-     "week": "2026-W49",
-     "score": 4.23
+     "score": 10.49
     }
    ],
    "keywords": {
     "recommended_for": [
      {
       "label": "texture",
-      "count": 1,
-      "share": 0.333
+      "count": 2,
+      "share": 0.25
      },
      {
-      "label": "dark circles",
-      "count": 1,
-      "share": 0.333
+      "label": "dry skin",
+      "count": 2,
+      "share": 0.25
      }
     ],
-    "people_like": [
-     {
-      "label": "hydrating",
-      "count": 1,
-      "share": 0.333
-     },
-     {
-      "label": "results / it works",
-      "count": 1,
-      "share": 0.333
-     }
-    ],
-    "complaints": [
-     {
-      "label": "creases",
-      "count": 1,
-      "share": 0.333
-     }
-    ],
+    "people_like": [],
+    "complaints": [],
     "trending_alongside": [
      {
-      "term": "layers",
+      "term": "facial",
       "count": 2,
-      "lift": 144.1
+      "lift": 20.9
+     },
+     {
+      "term": "texture",
+      "count": 2,
+      "lift": 14.4
+     },
+     {
+      "term": "wash",
+      "count": 2,
+      "lift": 13.8
+     },
+     {
+      "term": "cleanser",
+      "count": 2,
+      "lift": 11.2
+     },
+     {
+      "term": "moisturizer",
+      "count": 3,
+      "lift": 7.1
      }
     ],
     "search_terms": [
-     "e.l.f. camo liquid blush",
-     "e.l.f. camo color corrector",
-     "e.l.f. camo color corrector peach",
-     "e.l.f. camo liquid blush dusty rose",
-     "e.l.f. camo concealer shades",
-     "e.l.f. camo liquid bronzer & contour",
-     "e.l.f. camo powder foundation",
-     "e.l.f. camo concealer",
-     "e.l.f. camo cc cream",
-     "e.l.f. camo liquid blush suave mauve"
+     "cerave moisturizing cream for face",
+     "cerave moisturizing cream for oily skin",
+     "cerave moisturizing cream ingredients",
+     "cerave moisturizing cream vs lotion",
+     "cerave moisturizing cream costco",
+     "cerave moisturizing cream walmart",
+     "cerave moisturizing cream for dry skin",
+     "cerave moisturizing cream with spf",
+     "cerave moisturizing cream with pump",
+     "cerave moisturizing cream for tattoo",
+     "cerave moisturizing cream for eczema",
+     "cerave moisturizing cream for baby"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.25,
+    "neutral": 0.375,
+    "negative": 0.375,
+    "n": 8
+   },
+   "quotes": [
+    {
+     "text": "…prefer being able to get it from Ulta but that’s not a dealbreaker. The CeraVe moisturizing cream is okay, but the texture is thicker and it doesn’t absorb as fast. I don’t like VaniCream at all. I have a hand lotion that’s primarily avocado oil that I really…",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1ya8yvv/product_request_alternative_to_naturium_body/",
+     "score": 6,
+     "sub": "SkincareAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "…remove heavy makeup occasionally) Ulta Beauty Sensitive Facial Cleanser CeraVe Moisturizing Cream Tretinoin 0.05% Dr. Bronner's soap on body",
+     "url": "https://www.reddit.com/r/30PlusSkinCare/comments/1ybyyz4/lets_use_up_my_fsa/",
+     "score": 6,
+     "sub": "30PlusSkinCare",
+     "kind": "post"
+    },
+    {
+     "text": "…d felt claggy when it dried down. sat on top of my skin \\- The Ordinary Natural Moisturizing Factors + PhytoCeramides Moisturiser - texture felt closest, possibly more hydrating. Didn't love the shine it gave me, felt like it made my comodones worse sometimes.…",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1yagerk/product_request_alternatives_to_eucerin_dermopure/",
+     "score": 5,
+     "sub": "SkincareAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "SkincareAddiction": 4,
+    "30PlusSkinCare": 3,
+    "SkincareAddicts": 1
+   }
+  },
+  {
+   "rank": 2,
+   "key": "caudalie|vinoperfect serum",
+   "name": "Caudalie Vinoperfect Serum",
+   "brand": "Caudalie",
+   "category": "skincare",
+   "score": 7.14,
+   "trend_score": 14.67,
+   "mentions": 6,
+   "threads": 6,
+   "upvotes": 7,
+   "baseline": 0.91,
+   "change_pct": 687,
+   "is_new": false,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 2.45
+    },
+    {
+     "week": "2026-W42",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W43",
+     "score": 2.45
+    },
+    {
+     "week": "2026-W44",
+     "score": 6.04
+    },
+    {
+     "week": "2026-W45",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W46",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W47",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W48",
+     "score": 5.93
+    },
+    {
+     "week": "2026-W49",
+     "score": 7.14
+    }
+   ],
+   "keywords": {
+    "recommended_for": [],
+    "people_like": [],
+    "complaints": [],
+    "trending_alongside": [
+     {
+      "term": "magical removed",
+      "count": 3,
+      "lift": 1089.1
+     },
+     {
+      "term": "product review",
+      "count": 2,
+      "lift": 726.1
+     },
+     {
+      "term": "radiance",
+      "count": 2,
+      "lift": 223.4
+     }
+    ],
+    "search_terms": [
+     "caudalie vinoperfect serum dupe",
+     "caudalie vinoperfect serum review",
+     "caudalie vinoperfect serum ingredients",
+     "caudalie vinoperfect serum price in france",
+     "caudalie vinoperfect serum sale",
+     "caudalie vinoperfect serum how to use",
+     "caudalie vinoperfect serum before and after",
+     "caudalie vinoperfect serum mini",
+     "caudalie vinoperfect serum ulta",
+     "caudalie vinoperfect serum for acne prone skin",
+     "caudalie vinoperfect serum for melasma",
+     "caudalie vinoperfect serum for sensitive skin"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.167,
+    "neutral": 0.833,
+    "negative": 0.0,
+    "n": 6
+   },
+   "quotes": [
+    {
+     "text": "Caudalie Vinoperfect Radiance Serum My friends have been telling me about this serum for a long time now so I’m thinking about trying it now. What are your guys’ thoughts on this serum and is it really worth the price?? I have a lot of hyperpigmentation and da…",
+     "url": "https://www.reddit.com/r/SkincareAddicts/comments/1yar1i5/caudalie_vinoperfect_radiance_serum/",
+     "score": 2,
+     "sub": "SkincareAddicts",
+     "kind": "post"
+    },
+    {
+     "text": "[Review] The caudalie vinoperfect serum is magical!!! I have/had adult acne. Idk if I've kept it at bay with decent skincare or if it just significantly reduced with time. A lot of products still break me out or cause closed comedones. Now I get occasional acn…",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1yab8er/review_the_caudalie_vinoperfect_serum_is_magical/",
+     "score": 1,
+     "sub": "SkincareAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "[Product review] The caudalie vinoperfect serum is magical!!! [removed]",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1yab5xx/product_review_the_caudalie_vinoperfect_serum_is/",
+     "score": 1,
+     "sub": "SkincareAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "SkincareAddiction": 4,
+    "SkincareAddicts": 2
+   }
+  },
+  {
+   "rank": 3,
+   "key": "danessa myricks|prism fx moisturizer",
+   "name": "Danessa Myricks Prism Fx Moisturizer",
+   "brand": "Danessa Myricks",
+   "category": "skincare",
+   "score": 8.74,
+   "trend_score": 13.74,
+   "mentions": 4,
+   "threads": 4,
+   "upvotes": 546,
+   "baseline": 3.74,
+   "change_pct": 134,
+   "is_new": false,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W42",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W43",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W44",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W45",
+     "score": 2.81
+    },
+    {
+     "week": "2026-W46",
+     "score": 5.0
+    },
+    {
+     "week": "2026-W47",
+     "score": 6.35
+    },
+    {
+     "week": "2026-W48",
+     "score": 10.3
+    },
+    {
+     "week": "2026-W49",
+     "score": 8.74
+    }
+   ],
+   "keywords": {
+    "recommended_for": [],
+    "people_like": [],
+    "complaints": [],
+    "trending_alongside": [
+     {
+      "term": "ofra bronzer",
+      "count": 4,
+      "lift": 1742.6
+     },
+     {
+      "term": "bronzer americano",
+      "count": 4,
+      "lift": 1742.6
+     },
+     {
+      "term": "water powder",
+      "count": 4,
+      "lift": 1452.2
+     },
+     {
+      "term": "powder serum",
+      "count": 4,
+      "lift": 1452.2
+     },
+     {
+      "term": "foundation mixed",
+      "count": 4,
+      "lift": 1452.2
+     }
+    ],
+    "search_terms": [
+     "danessa myricks prism fx hydrating lotion",
+     "danessa myricks prism fx hydrating lotion peach"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.0,
+    "neutral": 1.0,
+    "negative": 0.0,
+    "n": 4
+   },
+   "quotes": [
+    {
+     "text": "…essa Myricks Water Powder Serum Haus Labs Foundation mixed with Danessa Myricks Prism FX Moisturizer in Peach Ofra Bronzer in Americano Pinklipps Contour Stick in Latte EM Cosmetics Color Drops Serum Blush shade Little Lilac Kaleidos Highlighter shade Gifted T…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y9qroh/felt_kinda_shifty_today/",
+     "score": 285,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "…essa Myricks Water Powder Serum Haus Labs Foundation mixed with Danessa Myricks Prism FX Moisturizer in Peach Ofra Bronzer in Americano Pinklipps Contour Stick in Latte EM Cosmetics Color Drops Serum Blush shade Little Lilac Fenty Beauty Diamond Bomb Highlight…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1ya9vl0/pink_lady/",
+     "score": 118,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "…essa Myricks Water Powder Serum Haus Labs Foundation mixed with Danessa Myricks Prism FX Moisturizer in Peach Ofra Bronzer in Americano Pinklipps Contour Stick in Latte EM Cosmetics Color Drops Serum Blush shade Little Lilac Fenty Beauty Diamond Bomb Highlight…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1ybyky6/this_is_what_i_threw_together_today/",
+     "score": 88,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "MakeupAddiction": 4
+   }
+  },
+  {
+   "rank": 4,
+   "key": "cosrx|snail mucin",
+   "name": "COSRX Snail Mucin",
+   "brand": "COSRX",
+   "category": "skincare",
+   "score": 8.26,
+   "trend_score": 11.15,
+   "mentions": 7,
+   "threads": 6,
+   "upvotes": 17,
+   "baseline": 4.82,
+   "change_pct": 71,
+   "is_new": false,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 14.7
+    },
+    {
+     "week": "2026-W42",
+     "score": 3.2
+    },
+    {
+     "week": "2026-W43",
+     "score": 2.69
+    },
+    {
+     "week": "2026-W44",
+     "score": 19.79
+    },
+    {
+     "week": "2026-W45",
+     "score": 14.32
+    },
+    {
+     "week": "2026-W46",
+     "score": 6.0
+    },
+    {
+     "week": "2026-W47",
+     "score": 8.84
+    },
+    {
+     "week": "2026-W48",
+     "score": 2.35
+    },
+    {
+     "week": "2026-W49",
+     "score": 8.26
+    }
+   ],
+   "keywords": {
+    "recommended_for": [
+     {
+      "label": "acne",
+      "count": 2,
+      "share": 0.286
+     }
+    ],
+    "people_like": [],
+    "complaints": [],
+    "trending_alongside": [
+     {
+      "term": "rice",
+      "count": 2,
+      "lift": 103.7
+     },
+     {
+      "term": "toner",
+      "count": 3,
+      "lift": 31.4
+     },
+     {
+      "term": "cream",
+      "count": 2,
+      "lift": 5.7
+     }
+    ],
+    "search_terms": [
+     "cosrx snail mucin essence",
+     "cosrx snail mucin cream",
+     "cosrx snail mucin mask",
+     "cosrx snail mucin moisturizer",
+     "cosrx snail mucin review",
+     "cosrx snail mucin cleanser",
+     "cosrx snail mucin all in one cream",
+     "cosrx snail mucin reddit",
+     "cosrx snail mucin gel cleanser",
+     "cosrx snail mucin for acne",
+     "cosrx snail mucin for acne prone skin",
+     "cosrx snail mucin for rosacea"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.0,
+    "neutral": 1.0,
+    "negative": 0.0,
+    "n": 7
+   },
+   "quotes": [
+    {
+     "text": "…ey Vitamin C Serum. **53x**/50x✅. 💜 Ren Bio Retinol Serum. **38**/30x✅. 🐌 Cosrx Snail Mucin All in One Cream. **68x**/60x✅ 🍫 Trader Joe's Chocolate Lip Mask. **95x**/90x✅ **Makeup :** 🎭 Basma Foundation Stick. **54**/50x✅ ☺️ Pixi On-the-Glow Blush (Juicy). **2…",
+     "url": "https://www.reddit.com/r/MakeupRehab/comments/1y90x4s/10_by_winter_update_5/19tekguonpp42/",
+     "score": 8,
+     "sub": "MakeupRehab",
+     "kind": "comment"
+    },
+    {
+     "text": "Did this a couple months, not even Halloween, just wanted to flex on my local dive bar. Skin- COSRX Snail Mucin Cerave NARS Natural Radiance Foundation- Oslo NARS Radiant Creamy Concealer- Vanilla Stila Black Liquid Liner (the black liner) Hourglass Ambient Li…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1ycccfr/sukuna_makeup/19tldkkfux54y/",
+     "score": 3,
+     "sub": "MakeupAddiction",
+     "kind": "comment"
+    },
+    {
+     "text": "TONYMOLY Wonder Rice Toner vs COSRX Snail 96 Mucin Essence – Which is better for dry, acne-prone skin? [removed]",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1y9f7at/tonymoly_wonder_rice_toner_vs_cosrx_snail_96/",
+     "score": 1,
+     "sub": "SkincareAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "MakeupRehab": 2,
+    "MakeupAddiction": 2,
+    "SkincareAddiction": 1,
+    "30PlusSkinCare": 1,
+    "SkincareAddicts": 1
+   }
+  },
+  {
+   "rank": 5,
+   "key": "nyx|fat oil",
+   "name": "NYX Fat Oil",
+   "brand": "NYX",
+   "category": "skincare",
+   "score": 5.16,
+   "trend_score": 10.49,
+   "mentions": 3,
+   "threads": 3,
+   "upvotes": 200,
+   "baseline": 0.0,
+   "change_pct": null,
+   "is_new": true,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W42",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W43",
+     "score": 2.62
+    },
+    {
+     "week": "2026-W44",
+     "score": 3.01
+    },
+    {
+     "week": "2026-W45",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W46",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W47",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W48",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W49",
+     "score": 5.16
+    }
+   ],
+   "keywords": {
+    "recommended_for": [],
+    "people_like": [],
+    "complaints": [],
+    "trending_alongside": [
+     {
+      "term": "vanilla lips",
+      "count": 2,
+      "lift": 1936.2
+     },
+     {
+      "term": "shade vanilla",
+      "count": 2,
+      "lift": 1936.2
+     },
+     {
+      "term": "shade missed",
+      "count": 2,
+      "lift": 1936.2
+     },
+     {
+      "term": "powder debby",
+      "count": 2,
+      "lift": 1936.2
+     },
+     {
+      "term": "missed call",
+      "count": 2,
+      "lift": 1936.2
+     },
+     {
+      "term": "mat fix",
+      "count": 2,
+      "lift": 1936.2
+     },
+     {
+      "term": "jumbo shade",
+      "count": 2,
+      "lift": 1936.2
+     },
+     {
+      "term": "fix shade",
+      "count": 2,
+      "lift": 1936.2
+     },
+     {
+      "term": "debby mat",
+      "count": 2,
+      "lift": 1936.2
+     },
+     {
+      "term": "call setting",
+      "count": 2,
+      "lift": 1936.2
+     }
+    ],
+    "search_terms": [
+     "nyx fat oil slick click",
+     "nyx fat oil body",
+     "nyx fat oil lip drip",
+     "nyx fat oil body butter",
+     "nyx fat oil stick",
+     "nyx fat oil lip gloss",
+     "nyx fat oil chillz",
+     "nyx fat oil swatches",
+     "nyx fat oil lip drip swatches",
+     "nyx fat oil for body",
+     "nyx fat oil for lips",
+     "nyx fat oil for brown skin"
     ]
    },
    "sentiment": {
@@ -1010,59 +684,402 @@
    },
    "quotes": [
     {
-     "text": "…e jelly grip refreshing aloe spray between liquid layers and to melt powder Elf camo liquid bronzer and contour in 1 fair Milani cheek kiss in nude kiss desaturated with contour shade Maybelline fit me loose finishing powder in 10 fair light Elf stay all night…",
-     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y97e4v/my_daily_face/",
-     "score": 33,
+     "text": "…a Lash Periwinkle (left side) Highlighter: Nyx Jumbo (shade: Vanilla) Lips: Nyx Fat Oil (shade: Missed Call) Setting powder: Debby Mat&Fix (shade: 02) Elf Halo Glow filter (shade: 1)",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1yaeouy/second_attempt_at_colorful_eyeshadow/",
+     "score": 185,
      "sub": "MakeupAddiction",
      "kind": "post"
     },
     {
-     "text": "I’ve used both, and definitely favored the NARS. However, I’m now using the elf camo hydrating concealer and it’s a mile better than both of these.",
-     "url": "https://www.reddit.com/r/Sephora/comments/1y9dnow/which_concealer_is_better_tower_28_or_nars_also/19tfi8u2fzqdd/",
+     "text": "…ing Spray: NYX The Face Glue spray Lips: NYX Suede lip liner in Club Hopper NYX Fat Oil clear mixed with BB Earthy Legend Mascara: •Wonder Lash Waterproof black",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y9atem/playing_with_blue_again/",
+     "score": 14,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "…a Lash Periwinkle (left side) Highlighter: Nyx Jumbo (shade: Vanilla) Lips: Nyx Fat Oil (shade: Missed Call) Setting powder: Debby Mat&Fix (shade: 02) Elf Halo Glow filter (shade: 1)",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1ya2eqj/second_attempt_at_colorful_eyeshadow_space_vibes/",
      "score": 1,
-     "sub": "Sephora",
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "MakeupAddiction": 3
+   }
+  }
+ ],
+ "makeup": [
+  {
+   "rank": 1,
+   "key": "l'oréal|lumi glotion",
+   "name": "L'Oréal Lumi Glotion",
+   "brand": "L'Oréal",
+   "category": "makeup",
+   "score": 10.44,
+   "trend_score": 22.4,
+   "mentions": 9,
+   "threads": 5,
+   "upvotes": 102,
+   "baseline": 2.2,
+   "change_pct": 375,
+   "is_new": false,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 6.27
+    },
+    {
+     "week": "2026-W42",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W43",
+     "score": 5.56
+    },
+    {
+     "week": "2026-W44",
+     "score": 4.45
+    },
+    {
+     "week": "2026-W45",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W46",
+     "score": 3.02
+    },
+    {
+     "week": "2026-W47",
+     "score": 5.37
+    },
+    {
+     "week": "2026-W48",
+     "score": 5.97
+    },
+    {
+     "week": "2026-W49",
+     "score": 10.44
+    }
+   ],
+   "keywords": {
+    "recommended_for": [],
+    "people_like": [
+     {
+      "label": "glowy / dewy",
+      "count": 2,
+      "share": 0.222
+     }
+    ],
+    "complaints": [],
+    "trending_alongside": [
+     {
+      "term": "toasted sky",
+      "count": 2,
+      "lift": 645.4
+     },
+     {
+      "term": "shade toasted",
+      "count": 2,
+      "lift": 645.4
+     },
+     {
+      "term": "serum primer",
+      "count": 2,
+      "lift": 645.4
+     },
+     {
+      "term": "mousse blush",
+      "count": 2,
+      "lift": 645.4
+     },
+     {
+      "term": "cloudtopia cheek",
+      "count": 2,
+      "lift": 645.4
+     },
+     {
+      "term": "grippy serum",
+      "count": 2,
+      "lift": 387.2
+     },
+     {
+      "term": "tint shade",
+      "count": 2,
+      "lift": 276.6
+     },
+     {
+      "term": "superstay",
+      "count": 2,
+      "lift": 107.6
+     },
+     {
+      "term": "stick",
+      "count": 3,
+      "lift": 24.4
+     },
+     {
+      "term": "base",
+      "count": 2,
+      "lift": 27.3
+     }
+    ],
+    "search_terms": [
+     "l'oréal lumi glotion 903",
+     "l'oréal lumi glotion 902",
+     "l'oréal lumi glotion shades",
+     "l'oréal lumi glotion review",
+     "l'oréal lumi glotion 904",
+     "l'oréal lumi glotion pakistan",
+     "l'oréal lumi glotion for indian skin",
+     "l'oréal lumi glotion shoppers",
+     "l'oréal lumi glotion egypt",
+     "l oréal lumi glotion in medium",
+     "l oreal lumi glotion price in india",
+     "l& oreal lumi glotion price in pakistan"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.333,
+    "neutral": 0.556,
+    "negative": 0.111,
+    "n": 9
+   },
+   "quotes": [
+    {
+     "text": "…lack. Base- Skincare first. Then it was Maybelline Grippy Serum Primer, L'Oreal Lumi Glotion in Shade 902, the Maybelline Superstay 24h Skin Tint in shade 118. I used Maybelline Cloudtopia Cheek and Lip Mousse as blush in the shade Toasted Sky. For highlighter…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1ycc9vw/makeup_look_today/",
+     "score": 65,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "Loreal Skin Tint I've always used high end foundation, but I was blow away by this formula. I also love the Loreal Lumi Glotion as a primer and the Loreal Eyeshadow Sticks. From Maybelline - I love the Sky High Mascara in True Brown. Just wish they made the tu…",
+     "url": "https://www.reddit.com/r/drugstoreMUA/comments/1ya064c/what_were_your_favorite_makeup_discoveries_in_2026/19th7m81hbgyp/",
+     "score": 19,
+     "sub": "drugstoreMUA",
      "kind": "comment"
     },
     {
-     "text": "…actical difference between these two is how much you can thin them out. The elf camo is the thicker, higher-coverage one, which means it covers with a small amount but shows texture if you apply it full strength, especially on dry under eyes; the L'Oreal is cr…",
-     "url": "https://www.reddit.com/r/drugstoreMUA/comments/1y7ipyt/need_help_choosing_a_concealer/19tesf79jcvb4/",
-     "score": 1,
+     "text": "And I LOVE the l’oréal lumi glossy pearl eclat highlighter stick! I use it on top of cheekbones above my blush. I don’t use this anywhere else. I don’t smear it all over my face or under makeup. it’s so easy to apply a tiny amount and tap into specific areas.",
+     "url": "https://www.reddit.com/r/drugstoreMUA/comments/1yahb10/products_you_tried_and_hated_in_2026/19thn0cey9py9/",
+     "score": 6,
      "sub": "drugstoreMUA",
      "kind": "comment"
     }
    ],
    "subreddits": {
-    "Sephora": 1,
-    "MakeupAddiction": 1,
+    "drugstoreMUA": 6,
+    "MakeupAddiction": 2,
+    "Sephora": 1
+   }
+  },
+  {
+   "rank": 2,
+   "key": "maybelline|grippy serum primer",
+   "name": "Maybelline Grippy Serum Primer",
+   "brand": "Maybelline",
+   "category": "makeup",
+   "score": 8.69,
+   "trend_score": 20.52,
+   "mentions": 5,
+   "threads": 4,
+   "upvotes": 574,
+   "baseline": 0.8,
+   "change_pct": 991,
+   "is_new": false,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 5.73
+    },
+    {
+     "week": "2026-W42",
+     "score": 2.72
+    },
+    {
+     "week": "2026-W43",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W44",
+     "score": 3.72
+    },
+    {
+     "week": "2026-W45",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W46",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W47",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W48",
+     "score": 5.21
+    },
+    {
+     "week": "2026-W49",
+     "score": 8.69
+    }
+   ],
+   "keywords": {
+    "recommended_for": [
+     {
+      "label": "sun protection",
+      "count": 1,
+      "share": 0.2
+     },
+     {
+      "label": "dark circles",
+      "count": 1,
+      "share": 0.2
+     }
+    ],
+    "people_like": [],
+    "complaints": [
+     {
+      "label": "pilling",
+      "count": 1,
+      "share": 0.2
+     },
+     {
+      "label": "greasy / sticky",
+      "count": 1,
+      "share": 0.2
+     }
+    ],
+    "trending_alongside": [
+     {
+      "term": "toasted sky",
+      "count": 2,
+      "lift": 1161.7
+     },
+     {
+      "term": "shade toasted",
+      "count": 2,
+      "lift": 1161.7
+     },
+     {
+      "term": "mousse blush",
+      "count": 2,
+      "lift": 1161.7
+     },
+     {
+      "term": "glotion shade",
+      "count": 2,
+      "lift": 1161.7
+     },
+     {
+      "term": "cloudtopia cheek",
+      "count": 2,
+      "lift": 1161.7
+     },
+     {
+      "term": "tint shade",
+      "count": 2,
+      "lift": 497.9
+     },
+     {
+      "term": "lumi glotion",
+      "count": 2,
+      "lift": 290.4
+     },
+     {
+      "term": "superstay",
+      "count": 2,
+      "lift": 193.6
+     },
+     {
+      "term": "grip",
+      "count": 2,
+      "lift": 183.4
+     },
+     {
+      "term": "base",
+      "count": 3,
+      "lift": 73.6
+     }
+    ],
+    "search_terms": [
+     "maybelline grippy serum primer reviews",
+     "maybelline grippy serum primer silicone or water based",
+     "maybelline grippy serum primer ingredients",
+     "maybelline grippy serum primer how to use",
+     "maybelline grippy serum primer vs poreless jelly",
+     "maybelline grippy serum primer price in bangladesh",
+     "maybelline grippy serum primer chemist warehouse",
+     "maybelline grippy serum primer india",
+     "maybelline grippy serum primer price",
+     "maybelline grippy serum primer for oily skin",
+     "maybelline grippy serum primer for dry skin",
+     "maybelline grippy serum primer in india"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.0,
+    "neutral": 0.8,
+    "negative": 0.2,
+    "n": 5
+   },
+   "quotes": [
+    {
+     "text": "…dermacontrol oil absorbing 30spf Essence jelly grip undereye primer Maybelline grippy serum Maybelline instant age rewind corrector in pink and yellow combined Elf soft glam satin concealer in 11 fair neutral Essence jelly grip refreshing aloe spray between l…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y97e4v/my_daily_face/",
+     "score": 350,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "…el like my features are too soft for very structured glam. Products: Maybelline grippy primer L.a. girl h2O loose powder L'Oreal skin tint Mac blush in desert rose Nyx fix stick L.a girl concealer in fawn Morphe Gilded Desert palette - dawn to dusb, feel the h…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y9t3jn/messing_around_with_soft_glam/",
+     "score": 155,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "…Thickening Brow Mascara in Black. Base- Skincare first. Then it was Maybelline Grippy Serum Primer, L'Oreal Lumi Glotion in Shade 902, the Maybelline Superstay 24h Skin Tint in shade 118. I used Maybelline Cloudtopia Cheek and Lip Mousse as blush in the shade…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1ycc9vw/makeup_look_today/",
+     "score": 65,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "MakeupAddiction": 4,
     "drugstoreMUA": 1
    }
   },
   {
    "rank": 3,
-   "key": "l'oréal|true match nude",
-   "name": "L'Oréal True Match Nude",
-   "brand": "L'Oréal",
+   "key": "e.l.f.|sheer",
+   "name": "e.l.f. Sheer",
+   "brand": "e.l.f.",
    "category": "makeup",
-   "score": 4.09,
-   "trend_score": 5.28,
-   "mentions": 4,
-   "threads": 3,
-   "upvotes": 4,
-   "baseline": 2.04,
-   "change_pct": 101,
-   "is_new": false,
+   "score": 7.62,
+   "trend_score": 19.23,
+   "mentions": 6,
+   "threads": 5,
+   "upvotes": 74,
+   "baseline": 0.0,
+   "change_pct": null,
+   "is_new": true,
    "history": [
     {
      "week": "2026-W41",
-     "score": 4.0
+     "score": 0.0
     },
     {
      "week": "2026-W42",
-     "score": 20.73
+     "score": 0.0
     },
     {
      "week": "2026-W43",
-     "score": 23.55
+     "score": 0.0
     },
     {
      "week": "2026-W44",
@@ -1070,7 +1087,7 @@
     },
     {
      "week": "2026-W45",
-     "score": 17.66
+     "score": 0.0
     },
     {
      "week": "2026-W46",
@@ -1078,311 +1095,145 @@
     },
     {
      "week": "2026-W47",
-     "score": 21.7
+     "score": 0.0
     },
     {
      "week": "2026-W48",
-     "score": 17.75
+     "score": 0.0
     },
     {
      "week": "2026-W49",
-     "score": 4.09
+     "score": 7.62
     }
    ],
    "keywords": {
-    "recommended_for": [
-     {
-      "label": "dry skin",
-      "count": 1,
-      "share": 0.25
-     },
-     {
-      "label": "oily skin",
-      "count": 1,
-      "share": 0.25
-     }
-    ],
-    "people_like": [
-     {
-      "label": "pigmented",
-      "count": 1,
-      "share": 0.25
-     },
-     {
-      "label": "affordable",
-      "count": 1,
-      "share": 0.25
-     }
-    ],
+    "recommended_for": [],
+    "people_like": [],
     "complaints": [
      {
       "label": "cakey / patchy",
-      "count": 1,
-      "share": 0.25
+      "count": 3,
+      "share": 0.5
      }
     ],
     "trending_alongside": [
      {
-      "term": "tinted",
+      "term": "cheek tint",
       "count": 2,
-      "lift": 98.2
+      "lift": 580.9
      },
      {
-      "term": "finish",
-      "count": 2,
-      "lift": 41.6
+      "term": "patchy",
+      "count": 3,
+      "lift": 145.2
      },
      {
-      "term": "light",
+      "term": "cherry",
       "count": 2,
-      "lift": 24.0
+      "lift": 111.7
      },
      {
-      "term": "serum",
-      "count": 2,
-      "lift": 10.8
+      "term": "gloss",
+      "count": 3,
+      "lift": 36.6
      },
      {
-      "term": "foundation",
+      "term": "lips",
+      "count": 3,
+      "lift": 28.7
+     },
+     {
+      "term": "blush",
       "count": 2,
-      "lift": 8.7
+      "lift": 9.3
      }
     ],
     "search_terms": [
-     "l'oréal true match nude hyaluronic tinted serum",
-     "l'oréal true match nude tinted serum",
-     "l'oréal true match nude plumping tinted serum",
-     "l'oréal true match nude serum",
-     "l'oréal true match nude serum foundation",
-     "l oréal true match nude plumping serum",
-     "l oréal true match nude hyaluronic tinted serum",
-     "l oréal true match nude plumping tinted serum",
-     "l oréal true match nude tinted serum",
-     "l oréal true match nude serum",
-     "l oréal true match nude serum foundation"
+     "e.l.f. sheer for it blush tint maple latte",
+     "e.l.f. sheer for it blush tint",
+     "e.l.f. sheer for it blush tint swatches",
+     "e.l.f. sheer for it bronzer tint",
+     "e.l.f. sheer for it blush tint cherry cola",
+     "e.l.f. sheer slick lipstick",
+     "e.l.f. sheer for it blush tint burgun-did that",
+     "e.l.f. sheer for it blush tint plums up",
+     "e.l.f. sheer for it blush tint pink positive",
+     "e.l.f. sheer for it blush tint left on red",
+     "e.l.f. sheer for it blush tint mauve actually"
     ]
    },
    "sentiment": {
-    "positive": 0.5,
-    "neutral": 0.5,
-    "negative": 0.0,
-    "n": 4
+    "positive": 0.333,
+    "neutral": 0.333,
+    "negative": 0.333,
+    "n": 6
    },
    "quotes": [
     {
-     "text": "i think the L'Oréal Paris True Match Nude Hyaluronic Tinted Serum Foundation is worth checking out!",
-     "url": "https://www.reddit.com/r/drugstoreMUA/comments/1y8pqnv/typology_tinted_serum_dupes/19temfa7n1lmo/",
-     "score": 1,
+     "text": "Subtle vamp This is my go to everyday lip look that helps me feel a tiny bit more put together Products used : \\- Elf Sheer For It Blush & Lip Tint in the shade Cherry Cola \\- Merzy Watery Dew Tint in WD15 \\- Random ass sheer black gloss that lost the writing…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1yb3gns/subtle_vamp/",
+     "score": 63,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "E.l.f. sheer for it cheek and lip tint. It goes on so patchy on my cheeks and dries my lips up so much then wears off unevenly. Very disappointing.",
+     "url": "https://www.reddit.com/r/drugstoreMUA/comments/1yahb10/products_you_tried_and_hated_in_2026/19thvgdfqk0io/",
+     "score": 6,
      "sub": "drugstoreMUA",
      "kind": "comment"
     },
     {
-     "text": "…at works and what doesn’t. I used a green color correcting BB cream and L’Oréal True Match for the longest time but have been using the NARS light reflecting foundation for the last year. I remember liking the finish upon first application, but lately I’ve bee…",
-     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y903z6/am_i_the_only_makeup_wearer_that_didnt_know_this/",
-     "score": 1,
-     "sub": "MakeupAddiction",
-     "kind": "post"
-    },
-    {
-     "text": "…ndation as a starting point. 1 - Wet & Wild Photofocus in Porcelain 2 - L'Oreal True Match in Light Neutral (N2) 3 - Wet & Wild Tinted Hydrator in Fair 4 - Elf Soft Glam Satin in Light Cool My veins are a mix of blue/green and purple. I prefer silver jewelry,…",
-     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y98lpd/help_choosing_a_foundation_shade/",
+     "text": "Looking for a lip and cheek tint Girls, can you recommend a lip and cheek tint similar to e.l.f. Sheer For It Blush Tint in the shade Left on Red? I love the colour, but I hate how it starts smelling weird and changes colour after a while. Looking for some goo…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1yas2tw/looking_for_a_lip_and_cheek_tint/",
      "score": 1,
      "sub": "MakeupAddiction",
      "kind": "post"
     }
    ],
    "subreddits": {
-    "drugstoreMUA": 2,
-    "MakeupAddiction": 2
+    "MakeupAddiction": 4,
+    "drugstoreMUA": 2
    }
   },
   {
    "rank": 4,
-   "key": "anastasia beverly hills|genesis palette",
-   "name": "Anastasia Beverly Hills Genesis Palette",
-   "brand": "Anastasia Beverly Hills",
-   "category": "makeup",
-   "score": 5.39,
-   "trend_score": 10.67,
-   "mentions": 5,
-   "threads": 2,
-   "upvotes": 41,
-   "baseline": 0.25,
-   "change_pct": 2062,
-   "is_new": false,
-   "history": [
-    {
-     "week": "2026-W41",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W42",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W43",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W44",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W45",
-     "score": 2.9
-    },
-    {
-     "week": "2026-W46",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W47",
-     "score": 0.0
-    },
-    {
-     "week": "2026-W48",
-     "score": 4.08
-    },
-    {
-     "week": "2026-W49",
-     "score": 5.39
-    }
-   ],
-   "keywords": {
-    "recommended_for": [
-     {
-      "label": "olive / undertone match",
-      "count": 2,
-      "share": 0.4
-     },
-     {
-      "label": "fair skin",
-      "count": 1,
-      "share": 0.2
-     }
-    ],
-    "people_like": [
-     {
-      "label": "pigmented",
-      "count": 1,
-      "share": 0.2
-     }
-    ],
-    "complaints": [
-     {
-      "label": "irritation / stinging",
-      "count": 1,
-      "share": 0.2
-     }
-    ],
-    "trending_alongside": [
-     {
-      "term": "powder duo",
-      "count": 2,
-      "lift": 288.1
-     },
-     {
-      "term": "duo blush",
-      "count": 2,
-      "lift": 288.1
-     },
-     {
-      "term": "seductive",
-      "count": 2,
-      "lift": 216.1
-     },
-     {
-      "term": "absolutely",
-      "count": 2,
-      "lift": 50.8
-     },
-     {
-      "term": "either",
-      "count": 2,
-      "lift": 32.0
-     },
-     {
-      "term": "cream",
-      "count": 2,
-      "lift": 9.8
-     }
-    ],
-    "search_terms": [
-     "anastasia beverly hills genesis palette review",
-     "anastasia beverly hills genesis eyeshadow palette",
-     "anastasia beverly hills genesis eyeshadow palette adore beauty",
-     "anastasia beverly hills genesis eyeshadow palette review",
-     "anastasia beverly hills genesis eye palette",
-     "anastasia beverly hills genesis eyeshadow palette swatches",
-     "anastasia beverly hills genesis rich pigment neutral eyeshadow palette",
-     "anastasia beverly hills palettes in order",
-     "anastasia beverly hills palette review"
-    ]
-   },
-   "sentiment": {
-    "positive": 0.6,
-    "neutral": 0.4,
-    "negative": 0.0,
-    "n": 5
-   },
-   "quotes": [
-    {
-     "text": "…not be the most 'true-to-life'. But hopefully it helps! The colours on the ABH Genesis palette are absolutely stunning. As a light-medium warm olive girly, the palette isn't too big or small. Each shade has enough variety from one another that they look disti…",
-     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y9bq2a/sephora_black_friday_purchases/",
-     "score": 23,
-     "sub": "MakeupAddiction",
-     "kind": "post"
-    },
-    {
-     "text": "…ith rosy undertones (won't pull gray/muddy)—thoughts on Makeup By Mario vs. ABH Genesis? Hi everyone! I’m looking to pick up a new everyday neutral eyeshadow palette and could use some help deciding between two options, or hearing if you have a better recommen…",
-     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y9d2l2/looking_for_a_neutral_eyeshadow_palette_for_fair/",
-     "score": 10,
-     "sub": "MakeupAddiction",
-     "kind": "post"
-    }
-   ],
-   "subreddits": {
-    "MakeupAddiction": 5
-   }
-  },
-  {
-   "rank": 5,
-   "key": "nyx|professional",
-   "name": "NYX Professional",
+   "key": "nyx|butter blush",
+   "name": "NYX Butter Blush",
    "brand": "NYX",
    "category": "makeup",
-   "score": 3.08,
-   "trend_score": 4.72,
-   "mentions": 2,
-   "threads": 2,
-   "upvotes": 37,
-   "baseline": 0.27,
-   "change_pct": 1051,
-   "is_new": false,
+   "score": 7.53,
+   "trend_score": 18.87,
+   "mentions": 6,
+   "threads": 6,
+   "upvotes": 13,
+   "baseline": 0.0,
+   "change_pct": null,
+   "is_new": true,
    "history": [
     {
      "week": "2026-W41",
-     "score": 10.39
+     "score": 0.0
     },
     {
      "week": "2026-W42",
-     "score": 6.03
+     "score": 0.0
     },
     {
      "week": "2026-W43",
-     "score": 3.53
+     "score": 0.0
     },
     {
      "week": "2026-W44",
-     "score": 3.88
+     "score": 0.0
     },
     {
      "week": "2026-W45",
-     "score": 3.49
+     "score": 0.0
     },
     {
      "week": "2026-W46",
-     "score": 4.0
+     "score": 0.0
     },
     {
      "week": "2026-W47",
@@ -1394,691 +1245,2646 @@
     },
     {
      "week": "2026-W49",
-     "score": 3.08
+     "score": 7.53
     }
    ],
    "keywords": {
     "recommended_for": [],
     "people_like": [],
     "complaints": [],
-    "trending_alongside": [],
+    "trending_alongside": [
+     {
+      "term": "highlighht",
+      "count": 2,
+      "lift": 968.1
+     },
+     {
+      "term": "eueshadow",
+      "count": 2,
+      "lift": 968.1
+     },
+     {
+      "term": "pink",
+      "count": 2,
+      "lift": 25.5
+     }
+    ],
     "search_terms": [
-     "nyx professional makeup",
-     "nyx professional makeup epic ink liner",
-     "nyx professional makeup epic wear liner stick how to sharpen",
-     "nyx professional makeup micro brow pencil",
-     "nyx professional makeup bare with me concealer serum",
-     "nyx professional makeup lip iv hydrating gloss stain",
-     "nyx professional makeup butter gloss",
-     "nyx professional makeup lip liner",
-     "nyx professional eyeliner",
-     "nyx professional makeup buttermelt blush for the butta",
-     "nyx most popular products",
-     "nyx promo code"
+     "nyx butter blush swatches",
+     "nyx butter blush shades",
+     "nyx butter blush back and butta",
+     "nyx butter blush brush",
+     "nyx butter blush review",
+     "nyx butter blush butta together",
+     "nyx butter blush price in pakistan",
+     "nyx butter blush feeling butta",
+     "nyx butter blush 02",
+     "nyx butter blush for the butta",
+     "nyx butter blush for brown skin",
+     "nyx butter blush with time"
     ]
    },
    "sentiment": {
-    "positive": 0.0,
-    "neutral": 1.0,
-    "negative": 0.0,
-    "n": 2
+    "positive": 0.167,
+    "neutral": 0.667,
+    "negative": 0.167,
+    "n": 6
    },
    "quotes": [
     {
-     "text": "…decay primer potion **Golden Rose Infinity Lash Mascara Volume And Length** Nyx professional jumbo eye pencil (milk)",
-     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y8ut4i/tried_blueeee_eyeshadow_for_the_first_time_in/",
-     "score": 36,
+     "text": "…his picture I’m wearing it all over my lips with a clear gloss (most likely NYX Butter Gloss in Clear) on top. I *think* it’s the shade Marnie but I’m not 100% certain. Thoughts?",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y9luew/shade_match_nars/",
+     "score": 6,
      "sub": "MakeupAddiction",
      "kind": "post"
     },
     {
-     "text": "…e \\- Wet & Wild PhotoFocus Setting Powder \\- Hello Kitty Miniso eyeliner \\- NYX Professional Makeup Buttermelt Blush, Rubor. Shade: Butta With Me \\- NYX GLOW SHOTS LIQUID SHIMMERY EYESHADOW \\- NAKED2 urban decay palette. Shade: undone \\- Minimalist Mate lipsti…",
-     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y9fblg/my_everyday_makeup/",
+     "text": "Idk why they add Shea butter and castor oil to things. My skin hates it. Most of my complexion products hate comes from bad ingredients. L'Oreal lumi le glass- greasy mess. L'Oreal lumi glotion - Broke me out. Essence foundation stick- greasy as hell and Broke…",
+     "url": "https://www.reddit.com/r/drugstoreMUA/comments/1yahb10/products_you_tried_and_hated_in_2026/19tiiok8l91nk/",
+     "score": 3,
+     "sub": "drugstoreMUA",
+     "kind": "comment"
+    },
+    {
+     "text": "…conclear in vinalla wlf halo glow nyx eyeliner wet n wild highlighter nyx pink butter highlighht nyx butter blush milani eueshadow wet n wild eyelinder sephora lip gloss blam rosy red shade wet n wild pink powder drunk elephant glow drops almay brow styler",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1yc595t/a_blue_eye_look/",
      "score": 1,
      "sub": "MakeupAddiction",
      "kind": "post"
     }
    ],
    "subreddits": {
-    "MakeupAddiction": 2
+    "MakeupAddiction": 4,
+    "drugstoreMUA": 2
+   }
+  },
+  {
+   "rank": 5,
+   "key": "danessa myricks|setting powder",
+   "name": "Danessa Myricks Setting Powder",
+   "brand": "Danessa Myricks",
+   "category": "makeup",
+   "score": 10.14,
+   "trend_score": 17.95,
+   "mentions": 5,
+   "threads": 5,
+   "upvotes": 550,
+   "baseline": 3.55,
+   "change_pct": 185,
+   "is_new": false,
+   "history": [
+    {
+     "week": "2026-W41",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W42",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W43",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W44",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W45",
+     "score": 0.0
+    },
+    {
+     "week": "2026-W46",
+     "score": 6.58
+    },
+    {
+     "week": "2026-W47",
+     "score": 6.35
+    },
+    {
+     "week": "2026-W48",
+     "score": 10.3
+    },
+    {
+     "week": "2026-W49",
+     "score": 10.14
+    }
+   ],
+   "keywords": {
+    "recommended_for": [],
+    "people_like": [],
+    "complaints": [],
+    "trending_alongside": [
+     {
+      "term": "eye primer",
+      "count": 4,
+      "lift": 497.9
+     },
+     {
+      "term": "pink",
+      "count": 4,
+      "lift": 61.1
+     }
+    ],
+    "search_terms": [
+     "danessa myricks setting powder review",
+     "danessa myricks setting powder reddit",
+     "danessa myricks setting powder pink",
+     "danessa myricks loose powder",
+     "danessa myricks translucent powder",
+     "danessa myricks loose powder reddit",
+     "danessa myricks loose powder review",
+     "danessa myricks.loose.powder.ingredients",
+     "danessa myricks setting spray",
+     "danessa myricks setting spray vs one size",
+     "danessa myricks setting spray vs charlotte tilbury",
+     "danessa myricks setting spray vs one size powder melt"
+    ]
+   },
+   "sentiment": {
+    "positive": 0.2,
+    "neutral": 0.8,
+    "negative": 0.0,
+    "n": 5
+   },
+   "quotes": [
+    {
+     "text": "…lighting to show shifts. . . . Products: About Face Eye Primer Danessa Myricks Setting Powder in Pink Half Magic Chromaddiction Eye Pain in shade Wild Caught Colourpop Mint to Be Palette shades Ice Cold and Get Fresh Blend Bunny Blends Palette shade Signs Unt…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1y9qroh/felt_kinda_shifty_today/",
+     "score": 285,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "…the shimmer is, unfortunately. Products: About Face Eye Primer Danessa Myricks Setting Powder in Pink About Face Eye Paint shades La Zona Rosa and On Pointe The Pastel Roses Pressed Pigment shade Ribbon Candy Danessa Myricks Linework Liquid Eyeliner Fenty Bea…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1ya9vl0/pink_lady/",
+     "score": 118,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    },
+    {
+     "text": "This is what i threw together today Products: About Face Eye Primer Danessa Myricks Setting Powder in Pink Colourpop Trouble Maker Palette shades Fri Nite, Zero Effs, Wild, and Cold Hearted Haus Labs Glam Room N°1 Palette shade Slipper Room Danessa Myricks Lig…",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1ybyky6/this_is_what_i_threw_together_today/",
+     "score": 88,
+     "sub": "MakeupAddiction",
+     "kind": "post"
+    }
+   ],
+   "subreddits": {
+    "MakeupAddiction": 4,
+    "Sephora": 1
    }
   }
  ],
  "trending_keywords": [
   {
-   "label": "glowy / dewy",
-   "count": 69,
-   "expected": 48.7,
-   "change_pct": 42,
+   "label": "buildable",
+   "count": 67,
+   "expected": 12.7,
+   "change_pct": 429,
    "group": "people_like"
   },
   {
    "label": "dullness / glow",
-   "count": 26,
-   "expected": 18.4,
-   "change_pct": 41,
+   "count": 130,
+   "expected": 74.3,
+   "change_pct": 75,
    "group": "recommended_for"
   },
   {
-   "label": "beginners",
-   "count": 10,
-   "expected": 5.7,
-   "change_pct": 74,
+   "label": "lightweight",
+   "count": 81,
+   "expected": 44.1,
+   "change_pct": 84,
+   "group": "people_like"
+  },
+  {
+   "label": "dark circles",
+   "count": 186,
+   "expected": 133.4,
+   "change_pct": 39,
    "group": "recommended_for"
   },
   {
-   "label": "fine lines & wrinkles",
-   "count": 29,
-   "expected": 24.0,
-   "change_pct": 21,
-   "group": "recommended_for"
+   "label": "matte finish",
+   "count": 197,
+   "expected": 149.0,
+   "change_pct": 32,
+   "group": "people_like"
   },
   {
-   "label": "cakey / patchy",
-   "count": 16,
-   "expected": 12.6,
-   "change_pct": 27,
-   "group": "complaints"
+   "label": "pigmented",
+   "count": 124,
+   "expected": 90.4,
+   "change_pct": 37,
+   "group": "people_like"
   },
   {
-   "label": "hyperpigmentation",
-   "count": 34,
-   "expected": 29.4,
-   "change_pct": 16,
-   "group": "recommended_for"
-  },
-  {
-   "label": "no-makeup look",
-   "count": 8,
-   "expected": 5.9,
-   "change_pct": 35,
+   "label": "under makeup",
+   "count": 22,
+   "expected": 11.6,
+   "change_pct": 90,
    "group": "recommended_for"
   },
   {
    "label": "texture",
-   "count": 37,
-   "expected": 32.7,
-   "change_pct": 13,
+   "count": 163,
+   "expected": 131.9,
+   "change_pct": 24,
    "group": "recommended_for"
   },
   {
-   "label": "pigmented",
-   "count": 25,
-   "expected": 22.4,
-   "change_pct": 12,
-   "group": "people_like"
-  },
-  {
-   "label": "great dupe",
-   "count": 18,
-   "expected": 16.2,
-   "change_pct": 11,
-   "group": "people_like"
-  },
-  {
-   "label": "cold weather",
-   "count": 21,
-   "expected": 19.4,
-   "change_pct": 8,
-   "group": "recommended_for"
-  },
-  {
-   "label": "dark circles",
-   "count": 35,
-   "expected": 33.1,
-   "change_pct": 6,
-   "group": "recommended_for"
-  },
-  {
-   "label": "overhyped",
-   "count": 9,
-   "expected": 8.1,
-   "change_pct": 10,
+   "label": "cakey / patchy",
+   "count": 70,
+   "expected": 50.9,
+   "change_pct": 37,
    "group": "complaints"
   },
   {
-   "label": "sheer / light coverage",
-   "count": 11,
-   "expected": 10.2,
-   "change_pct": 8,
+   "label": "creases",
+   "count": 28,
+   "expected": 18.2,
+   "change_pct": 54,
+   "group": "complaints"
+  },
+  {
+   "label": "hydrating",
+   "count": 318,
+   "expected": 282.4,
+   "change_pct": 13,
+   "group": "people_like"
+  },
+  {
+   "label": "large pores",
+   "count": 145,
+   "expected": 123.9,
+   "change_pct": 17,
+   "group": "recommended_for"
+  },
+  {
+   "label": "beginners",
+   "count": 32,
+   "expected": 23.2,
+   "change_pct": 38,
+   "group": "recommended_for"
+  },
+  {
+   "label": "great dupe",
+   "count": 79,
+   "expected": 65.3,
+   "change_pct": 21,
    "group": "people_like"
   }
  ],
  "emerging_terms": [
   {
-   "label": "paidlink amazonaffiliate",
-   "count": 67,
-   "expected": 0.7,
-   "change_pct": 9977
-  },
-  {
-   "label": "travelbeauty paidlink",
-   "count": 25,
-   "expected": 0.5,
-   "change_pct": 4685
-  },
-  {
-   "label": "selfcare travelbeauty",
-   "count": 25,
-   "expected": 0.5,
-   "change_pct": 4685
-  },
-  {
-   "label": "essential travels",
-   "count": 12,
+   "label": "hydrating concealer",
+   "count": 52,
    "expected": 0.0,
    "change_pct": null
   },
   {
-   "label": "travels beautifully",
-   "count": 12,
+   "label": "corrector light",
+   "count": 51,
    "expected": 0.0,
    "change_pct": null
   },
   {
-   "label": "klarna afterpay",
-   "count": 9,
+   "label": "amazon app",
+   "count": 51,
    "expected": 0.0,
    "change_pct": null
   },
   {
-   "label": "heritage foundation",
-   "count": 23,
-   "expected": 5.0,
-   "change_pct": 362
-  },
-  {
-   "label": "next usa",
-   "count": 7,
+   "label": "acid shea",
+   "count": 50,
    "expected": 0.0,
    "change_pct": null
   },
   {
-   "label": "travel smarter",
-   "count": 7,
+   "label": "circles color",
+   "count": 50,
    "expected": 0.0,
    "change_pct": null
   },
   {
-   "label": "next adventure",
-   "count": 7,
+   "label": "free download",
+   "count": 50,
    "expected": 0.0,
    "change_pct": null
   },
   {
-   "label": "historic landmarks",
-   "count": 7,
+   "label": "buildable hydrating",
+   "count": 50,
    "expected": 0.0,
    "change_pct": null
   },
   {
-   "label": "forget pack",
-   "count": 7,
+   "label": "brightener dark",
+   "count": 50,
    "expected": 0.0,
    "change_pct": null
   },
   {
-   "label": "visiting historic",
-   "count": 7,
+   "label": "lightweight buildable",
+   "count": 50,
    "expected": 0.0,
    "change_pct": null
   },
   {
-   "label": "purified eyebrow",
-   "count": 7,
+   "label": "light rose",
+   "count": 50,
    "expected": 0.0,
    "change_pct": null
   },
   {
-   "label": "librow purified",
-   "count": 7,
+   "label": "vegan cruelty",
+   "count": 50,
    "expected": 0.0,
    "change_pct": null
   },
   {
-   "label": "making blush",
-   "count": 7,
+   "label": "butter lightweight",
+   "count": 50,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "concealer vegan",
+   "count": 50,
+   "expected": 0.0,
+   "change_pct": null
+  },
+  {
+   "label": "eye brightener",
+   "count": 54,
+   "expected": 1.5,
+   "change_pct": 3424
+  },
+  {
+   "label": "cruelty free",
+   "count": 61,
+   "expected": 3.8,
+   "change_pct": 1507
+  },
+  {
+   "label": "dry cream",
+   "count": 18,
    "expected": 0.0,
    "change_pct": null
   }
  ],
  "keyword_counts": {
   "recommended_for": {
-   "sensitive skin": 26,
-   "acne": 103,
-   "redness / rosacea": 33,
-   "texture": 37,
-   "hormonal acne": 11,
-   "large pores": 25,
-   "dullness / glow": 26,
-   "sun protection": 31,
-   "dry skin": 33,
-   "hyperpigmentation": 34,
-   "damaged barrier": 23,
-   "lips": 4,
-   "dark circles": 35,
-   "fine lines & wrinkles": 29,
-   "dehydrated skin": 5,
-   "oily skin": 27,
-   "cold weather": 21,
-   "no-makeup look": 8,
-   "beginners": 10,
-   "eczema": 7,
-   "hot / humid weather": 29,
-   "deep skin tones": 2,
-   "under makeup": 1,
-   "fair skin": 7,
-   "olive / undertone match": 18,
-   "combination skin": 10,
-   "blackheads": 2,
-   "mature skin": 4,
-   "fungal acne": 2,
-   "hooded eyes": 3,
-   "events / weddings": 2
+   "sensitive skin": 150,
+   "hyperpigmentation": 122,
+   "eczema": 52,
+   "hot / humid weather": 126,
+   "acne": 411,
+   "redness / rosacea": 128,
+   "oily skin": 168,
+   "combination skin": 40,
+   "large pores": 145,
+   "blackheads": 30,
+   "damaged barrier": 128,
+   "sun protection": 165,
+   "dullness / glow": 130,
+   "cold weather": 77,
+   "fine lines & wrinkles": 100,
+   "dark circles": 186,
+   "dry skin": 133,
+   "fungal acne": 23,
+   "texture": 163,
+   "dehydrated skin": 46,
+   "hormonal acne": 53,
+   "lips": 18,
+   "olive / undertone match": 92,
+   "beginners": 32,
+   "events / weddings": 17,
+   "mature skin": 9,
+   "fair skin": 49,
+   "no-makeup look": 28,
+   "deep skin tones": 17,
+   "hooded eyes": 21,
+   "under makeup": 22,
+   "oily lids": 3
   },
   "people_like": {
-   "results / it works": 56,
-   "glowy / dewy": 69,
-   "gentle": 26,
-   "hydrating": 46,
-   "holy grail": 9,
-   "pigmented": 25,
-   "affordable": 20,
-   "smudge / water-proof": 7,
-   "lightweight": 4,
-   "no white cast": 1,
-   "worth the hype": 11,
-   "fragrance-free": 8,
-   "matte finish": 28,
-   "sheer / light coverage": 11,
-   "great dupe": 18,
-   "packaging": 23,
-   "repurchase": 6,
-   "buildable": 4,
-   "blendable": 13,
-   "long-lasting": 14,
+   "hydrating": 318,
+   "affordable": 201,
+   "lightweight": 81,
+   "gentle": 139,
+   "results / it works": 228,
+   "glowy / dewy": 217,
+   "pigmented": 124,
+   "buildable": 67,
+   "holy grail": 62,
+   "fragrance-free": 23,
+   "great dupe": 79,
+   "worth the hype": 48,
+   "doesn't pill": 7,
+   "non-greasy": 7,
+   "packaging": 100,
+   "matte finish": 197,
+   "blendable": 73,
+   "natural / skin-like": 12,
+   "long-lasting": 68,
+   "smells nice": 15,
    "fast-absorbing": 2,
-   "full coverage": 2,
-   "smells nice": 3,
-   "natural / skin-like": 3
+   "repurchase": 37,
+   "sheer / light coverage": 51,
+   "full coverage": 14,
+   "smudge / water-proof": 46,
+   "no white cast": 1
   },
   "complaints": {
-   "irritation / stinging": 28,
-   "broke me out": 18,
-   "too expensive": 7,
-   "overhyped": 9,
-   "pilling": 2,
-   "drying": 7,
-   "fragrance": 10,
-   "cakey / patchy": 16,
-   "greasy / sticky": 7,
-   "oxidizes": 3,
-   "creases": 6,
-   "shade range": 4,
-   "formula change": 1,
-   "fades fast": 2,
-   "white cast": 4
+   "drying": 49,
+   "irritation / stinging": 213,
+   "greasy / sticky": 61,
+   "broke me out": 69,
+   "fragrance": 54,
+   "too expensive": 24,
+   "pilling": 21,
+   "white cast": 12,
+   "formula change": 25,
+   "oxidizes": 11,
+   "cakey / patchy": 70,
+   "fades fast": 7,
+   "overhyped": 39,
+   "shade range": 29,
+   "creases": 28
   }
  },
  "term_counts": {
-  "paidlink amazonaffiliate": 67,
-  "travelbeauty paidlink": 25,
-  "selfcare travelbeauty": 25,
-  "heritage foundation": 23,
-  "azelaic acid": 18,
-  "dark circles": 15,
-  "current routine": 13,
-  "care routine": 13,
-  "customer service": 13,
-  "cyber monday": 12,
-  "essential travels": 12,
-  "travels beautifully": 12,
-  "around mouth": 11,
-  "benzoyl peroxide": 11,
-  "product request": 10,
-  "gentle cleanser": 10,
-  "eye cream": 10,
-  "setting spray": 10,
-  "shade match": 10,
-  "fine lines": 9,
-  "klarna afterpay": 9,
-  "hormonal acne": 8,
-  "anti aging": 8,
-  "acne marks": 8,
-  "toner pads": 8,
-  "hyaluronic acid": 8,
-  "acne prone": 7,
-  "acne scars": 7,
-  "lactic acid": 7,
-  "milky toner": 7,
-  "powder blush": 7,
-  "peptide serum": 7,
-  "eye shadow": 7,
-  "body oil": 7,
-  "next usa": 7,
-  "travel smarter": 7,
-  "next adventure": 7,
-  "historic landmarks": 7,
-  "forget pack": 7,
-  "visiting historic": 7,
-  "purified eyebrow": 7,
-  "librow purified": 7,
-  "making blush": 7,
-  "take care": 6,
-  "gel cream": 6,
-  "wear sunscreen": 6,
-  "cleanser moisturizer": 6,
-  "dark spots": 6,
-  "micellar water": 6,
-  "cool toned": 6,
-  "jiyu toner": 6,
-  "pads korean": 6,
-  "sites take": 6,
-  "historic sites": 6,
-  "exploring america": 6,
-  "oil moisturizer": 6,
-  "america historic": 6,
-  "youth-boost nad": 6,
-  "cloud pancake": 6,
-  "despite environmental": 6,
-  "experts warning": 6,
-  "toxic cloud": 6,
-  "environmental experts": 6,
-  "americans shrug": 6,
-  "create toxic": 6,
-  "controlled detonation": 6,
-  "detonation hegseth": 6,
-  "mascara stretching": 6,
-  "salicylic acid": 5,
-  "moisturizer sunscreen": 5,
-  "laser treatment": 5,
-  "extremely dry": 5,
-  "around nose": 5,
-  "smile line": 5,
-  "oil cleanser": 5,
-  "red light": 5,
-  "fragrance free": 5,
-  "crows feet": 5,
-  "glycolic acid": 5,
-  "rid acne": 5,
-  "please let": 5,
-  "credit card": 5,
-  "long lasting": 5,
-  "setting powder": 5,
-  "gift cards": 5,
-  "historic usa": 5,
-  "usa trip": 5,
-  "travelgear paidlink": 5,
-  "travelgear travelusa": 5,
-  "eyebrow serum": 5,
-  "travelusa paidlink": 5,
-  "wanderlust roadtrip": 5,
-  "qa-affiliate-blush vercel": 5,
-  "vercel app": 5,
-  "app item": 5,
-  "travelgear roadtrip": 5,
-  "bsky social": 5,
-  "american ascent": 5,
-  "texture removed": 4,
-  "closed comedones": 4,
-  "recently started": 4,
-  "acne scarring": 4,
-  "azealic acid": 4,
-  "dry lips": 4,
-  "dry patches": 4,
-  "cream moisturizer": 4,
-  "please suggest": 4,
-  "recently switched": 4,
-  "lighten knees": 4,
-  "vitamin serum": 4,
-  "barrier repair": 4,
-  "pls help": 4,
-  "able fade": 4,
-  "stubborn smile": 4,
-  "line hyperpigmentation": 4,
-  "hand cream": 4,
-  "white truffle": 4,
-  "worth checking": 4,
-  "big deal": 4,
-  "eyeshadow palette": 4,
-  "color corrector": 4,
-  "sale today": 4,
-  "light coverage": 4,
-  "cleansing oil": 4,
-  "botox dysport": 4,
-  "per unit": 4,
-  "double cleanse": 4,
-  "aha bha": 4,
-  "body wash": 4,
-  "sale prices": 4,
-  "holy grail": 4,
-  "reach diamond": 4,
-  "take photo": 4,
-  "true match": 4,
-  "cream blush": 4,
-  "youtube com": 4,
-  "travelusa wanderlust": 4,
-  "wanderlust travelgear": 4,
-  "clean slate": 4,
-  "barefaced clean": 4,
-  "travelusa travelgear": 4,
-  "stay camera-ready": 4,
-  "pick goop": 4,
-  "serum reduces": 4,
-  "reduces fine": 4,
-  "post-trip glow-up": 4,
-  "glow-up keep": 4,
-  "explore goop": 4,
-  "rescue serum": 4,
-  "com collections": 4,
-  "natashadenona com": 4,
-  "cold civil": 4,
-  "civil war": 4,
-  "cruelty free": 3,
-  "dry sensitive": 3,
-  "acne removed": 3,
-  "cream removed": 3,
-  "advice appreciated": 3,
-  "moisturizer cream": 3,
-  "anti-aging dullness": 3,
-  "gel cleanser": 3,
-  "scarring anti-aging": 3,
-  "hormonal cystic": 3,
-  "around eyes": 3,
-  "parsol shield": 3,
-  "shield sunscreens": 3,
-  "bemotrizinol parsol": 3,
-  "facial moisturizer": 3,
-  "request lighten": 3,
-  "fast removed": 3,
-  "routine wash": 3,
-  "far away": 3,
-  "cold weather": 3,
-  "visible pores": 3,
-  "oily acne": 3,
-  "hey everyone": 3,
-  "huge pores": 3,
-  "yesstyle code": 3,
-  "code combo": 3,
-  "hyperpigmentation removed": 3,
-  "anywhere else": 3,
-  "cleansing balm": 3,
-  "cell turnover": 3,
-  "acid serum": 3,
-  "self conscious": 3,
-  "social media": 3,
-  "signs aging": 3,
-  "care products": 3,
-  "concealer palette": 3,
-  "luna palette": 3,
-  "oily dry": 3,
-  "green color": 3,
-  "birth control": 3,
-  "manual extraction": 3,
-  "eye bags": 3,
-  "foam cleanser": 3,
-  "wait till": 3,
-  "oil based": 3,
-  "sleep back": 3,
-  "price varies": 3,
-  "seb derm": 3,
-  "highly recommend": 3,
-  "dark chocolate": 3,
-  "please share": 3,
-  "take advantage": 3,
-  "pls recommend": 3,
-  "centella serum": 3,
-  "moisturizing cream": 3,
-  "advice swapped": 3,
-  "back paypal": 3,
-  "take money": 3,
-  "called liar": 3,
-  "basically called": 3,
-  "medium coverage": 3,
-  "foundation stick": 3,
-  "full price": 3,
-  "hard find": 3,
-  "old school": 3,
-  "less concealer": 3,
-  "acne scar": 3,
-  "card linked": 3,
-  "linked paypal": 3,
-  "via paypal": 3,
-  "store credit": 3,
-  "sales tax": 3,
-  "inner corner": 3,
-  "foundation tint": 3,
-  "lipstick shade": 3,
-  "purple smoky": 3,
-  "smoky eye": 3,
-  "eye pre-shower": 3,
-  "thanks advance": 3,
-  "genesis palette": 3,
-  "foundation shade": 3,
-  "glam satin": 3,
-  "eyeshadow palettes": 3,
-  "naturally glowing": 3,
-  "shadow palette": 3,
-  "sun protection": 3,
-  "site abuddy": 3,
-  "invite code": 3,
-  "code abuddy-cb": 3,
-  "thin layer": 3,
-  "com shorts": 3,
-  "wanderlust paidlink": 3,
-  "three-step routine": 3,
-  "beautifully goop": 3,
-  "itinerary jiyu": 3,
-  "roadtrip travelusa": 3,
-  "darker fuller": 3,
-  "kakadu plum": 3,
-  "nad peptide": 3,
-  "peptide rich": 3,
-  "slate spritz": 3,
-  "item temu": 3,
-  "itinerary goop": 3,
-  "sunscreensexpert com": 3,
-  "sold qa-affiliate-blush": 3,
-  "find goop": 3,
-  "carry-on librow": 3,
-  "lines wrinkles": 3,
-  "turning point": 3,
-  "thurmanperryfoundation org": 3,
-  "led former": 3,
-  "chief staff": 3,
-  "former heritage": 3,
-  "resigned amid": 3,
-  "artist media": 3,
-  "media idolmaster": 3,
-  "media touhou": 3,
-  "touhou source": 3,
-  "mascara running": 3,
-  "mascarasinsider org": 3
+  "dark circles": 95,
+  "azelaic acid": 92,
+  "hyaluronic acid": 90,
+  "color corrector": 80,
+  "salicylic acid": 70,
+  "cruelty free": 61,
+  "shea butter": 58,
+  "eye brightener": 54,
+  "hydrating concealer": 52,
+  "corrector light": 51,
+  "amazon app": 51,
+  "setting spray": 50,
+  "acid shea": 50,
+  "circles color": 50,
+  "free download": 50,
+  "buildable hydrating": 50,
+  "brightener dark": 50,
+  "lightweight buildable": 50,
+  "light rose": 50,
+  "vegan cruelty": 50,
+  "butter lightweight": 50,
+  "concealer vegan": 50,
+  "setting powder": 47,
+  "customer service": 43,
+  "eye cream": 39,
+  "cream blush": 39,
+  "cyber monday": 37,
+  "dark spots": 36,
+  "hormonal acne": 36,
+  "holy grail": 34,
+  "gentle cleanser": 33,
+  "acne prone": 32,
+  "tubing mascara": 30,
+  "eyeshadow palette": 29,
+  "social media": 28,
+  "red light": 28,
+  "current routine": 27,
+  "product request": 26,
+  "fine lines": 26,
+  "cool toned": 26,
+  "glycolic acid": 25,
+  "cleanser moisturizer": 24,
+  "benzoyl peroxide": 24,
+  "large pores": 23,
+  "care routine": 23,
+  "moisturizing cream": 22,
+  "powder blush": 22,
+  "take care": 21,
+  "might help": 21,
+  "vitamin serum": 21,
+  "air dry": 21,
+  "oil cleanser": 20,
+  "fungal acne": 20,
+  "acne scars": 20,
+  "gel cream": 19,
+  "barrier repair": 19,
+  "come back": 19,
+  "hit pan": 19,
+  "closed comedones": 18,
+  "micellar water": 18,
+  "around nose": 18,
+  "dry cream": 18,
+  "around mouth": 17,
+  "milky toner": 17,
+  "full size": 17,
+  "hydrating toner": 16,
+  "eye bags": 16,
+  "long lasting": 16,
+  "cystic acne": 15,
+  "acne marks": 15,
+  "body wash": 15,
+  "nothing wrong": 15,
+  "sebaceous filaments": 15,
+  "sky high": 15,
+  "waterproof mascara": 15,
+  "facial moisturizer": 14,
+  "cleansing oil": 14,
+  "thanks advance": 14,
+  "highly recommend": 14,
+  "high school": 14,
+  "full price": 14,
+  "cream blushes": 14,
+  "full coverage": 14,
+  "high end": 14,
+  "acne removed": 13,
+  "oil control": 13,
+  "wear sunscreen": 13,
+  "small amount": 13,
+  "huge difference": 13,
+  "clogged pores": 13,
+  "tinted moisturizer": 13,
+  "shade match": 13,
+  "eye primer": 13,
+  "credit card": 13,
+  "liquid blush": 13,
+  "eye shadow": 13,
+  "placed order": 13,
+  "real techniques": 13,
+  "eyeshadow primer": 13,
+  "hey guys": 12,
+  "around eyes": 12,
+  "hand cream": 12,
+  "eye area": 12,
+  "hypochlorous acid": 12,
+  "green tea": 12,
+  "price point": 12,
+  "light therapy": 12,
+  "concealer brush": 12,
+  "thin layer": 12,
+  "please let": 12,
+  "dark spot": 12,
+  "gift card": 12,
+  "foundation concealer": 12,
+  "powder foundation": 12,
+  "gua sha": 12,
+  "pressed powder": 12,
+  "bsky social": 12,
+  "heritage foundation": 12,
+  "acne scarring": 11,
+  "hey everyone": 11,
+  "gel moisturizer": 11,
+  "acid serum": 11,
+  "dry sensitive": 11,
+  "anti aging": 11,
+  "dry patches": 11,
+  "repair cream": 11,
+  "mineral sunscreen": 11,
+  "side effects": 11,
+  "copper peptides": 11,
+  "sun damage": 11,
+  "blush stick": 11,
+  "aloe vera": 11,
+  "medium coverage": 11,
+  "staying power": 11,
+  "loose powder": 11,
+  "smile lines": 11,
+  "body lotion": 11,
+  "matte finish": 11,
+  "forehead lines": 11,
+  "game changer": 11,
+  "drug store": 11,
+  "liquid lipstick": 11,
+  "true match": 11,
+  "liquid eyeliner": 11,
+  "lumi glotion": 11,
+  "foaming cleanser": 10,
+  "althea cream": 10,
+  "texture removed": 10,
+  "snail mucin": 10,
+  "fragrance free": 10,
+  "chemical peels": 10,
+  "moisturizer night": 10,
+  "rid acne": 10,
+  "waste money": 10,
+  "eye wrinkles": 10,
+  "body butter": 10,
+  "whole life": 10,
+  "coming back": 10,
+  "keep mind": 10,
+  "eyeshadow palettes": 10,
+  "night cream": 10,
+  "red chamber": 10,
+  "well done": 10,
+  "hooded eyes": 10,
+  "weight loss": 10,
+  "airbrush flawless": 10,
+  "foundation shade": 10,
+  "inner corner": 10,
+  "blush shade": 10,
+  "dollar tree": 10,
+  "invite code": 10,
+  "code abuddy-cb": 10,
+  "site abuddy": 10,
+  "recently started": 9,
+  "help finding": 9,
+  "double cleansing": 9,
+  "please tell": 9,
+  "nothing seems": 9,
+  "jojoba oil": 9,
+  "sandwich method": 9,
+  "advent calendar": 9,
+  "laser treatments": 9,
+  "aha bha": 9,
+  "wearing sunscreen": 9,
+  "big difference": 9,
+  "chemical peel": 9,
+  "acid spray": 9,
+  "sunscreen daily": 9,
+  "taking care": 9,
+  "throw away": 9,
+  "lactic acid": 9,
+  "hair care": 9,
+  "help girl": 9,
+  "left side": 9,
+  "daily sunscreen": 9,
+  "color story": 9,
+  "olive young": 9,
+  "finishing powder": 9,
+  "extremely dry": 9,
+  "flower knows": 9,
+  "different brands": 9,
+  "rewards code": 9,
+  "nasolabial folds": 9,
+  "please suggest": 9,
+  "hard candy": 9,
+  "matte foundation": 9,
+  "hair type": 9,
+  "blowout milk": 9,
+  "blend bunny": 9,
+  "lash sensational": 9,
+  "paidlink amazonaffiliate": 9,
+  "red cross": 9,
+  "hours later": 8,
+  "trader joe": 8,
+  "niacinamide serum": 8,
+  "cleansing balm": 8,
+  "barrier cream": 8,
+  "tinted serum": 8,
+  "tinted sunscreen": 8,
+  "drink water": 8,
+  "white heads": 8,
+  "moisturizer sunscreen": 8,
+  "moisturizer spf": 8,
+  "micro needling": 8,
+  "acid cleanser": 8,
+  "double cleanse": 8,
+  "nothing else": 8,
+  "enough water": 8,
+  "may help": 8,
+  "sun exposure": 8,
+  "take photo": 8,
+  "body cream": 8,
+  "might work": 8,
+  "active ingredients": 8,
+  "care products": 8,
+  "bone structure": 8,
+  "real life": 8,
+  "old school": 8,
+  "color correctors": 8,
+  "shade range": 8,
+  "body care": 8,
+  "came across": 8,
+  "eye creams": 8,
+  "tiny amount": 8,
+  "post acne": 8,
+  "dry shampoo": 8,
+  "complexion products": 8,
+  "foundation stick": 8,
+  "birthday gift": 8,
+  "blush bronzer": 8,
+  "online order": 8,
+  "exact shade": 8,
+  "order today": 8,
+  "setting sprays": 8,
+  "blush please": 8,
+  "colorful eyeshadow": 8,
+  "lipstick shade": 8,
+  "contour stick": 8,
+  "project pan": 8,
+  "daily facial": 7,
+  "budget friendly": 7,
+  "thin layers": 7,
+  "spf sunscreen": 7,
+  "signs aging": 7,
+  "tiny bumps": 7,
+  "azealic acid": 7,
+  "cream removed": 7,
+  "laser treatment": 7,
+  "toner moisturizer": 7,
+  "dry lips": 7,
+  "cream moisturizer": 7,
+  "facial cleanser": 7,
+  "hard find": 7,
+  "might worth": 7,
+  "start taking": 7,
+  "cold weather": 7,
+  "second pic": 7,
+  "acne safe": 7,
+  "wrapping mask": 7,
+  "serum moisturizer": 7,
+  "main concern": 7,
+  "affordable products": 7,
+  "tips removed": 7,
+  "big deal": 7,
+  "different products": 7,
+  "totally fine": 7,
+  "especially around": 7,
+  "put moisturizer": 7,
+  "gel liner": 7,
+  "liquid cream": 7,
+  "put sunscreen": 7,
+  "blotting paper": 7,
+  "able find": 7,
+  "absolutely stunning": 7,
+  "without looking": 7,
+  "bring back": 7,
+  "blush brush": 7,
+  "eye patches": 7,
+  "crows feet": 7,
+  "might well": 7,
+  "stay away": 7,
+  "last couple": 7,
+  "liquid foundation": 7,
+  "pls help": 7,
+  "serum vitamin": 7,
+  "luxury brands": 7,
+  "concealer shade": 7,
+  "colour corrector": 7,
+  "rewards points": 7,
+  "ambient lighting": 7,
+  "travel size": 7,
+  "fine print": 7,
+  "inspo pic": 7,
+  "kiko milano": 7,
+  "black mascara": 7,
+  "matte poreless": 7,
+  "juvias place": 7,
+  "eye shadows": 7,
+  "shower gel": 7,
+  "goal finish": 7,
+  "library foundation": 7,
+  "sunscreen spf": 6,
+  "less noticeable": 6,
+  "certain areas": 6,
+  "lines removed": 6,
+  "plastic surgeon": 6,
+  "anywhere else": 6,
+  "repair moisturizer": 6,
+  "stretch marks": 6,
+  "sensitive acne": 6,
+  "relief cream": 6,
+  "routine cleanser": 6,
+  "rice toner": 6,
+  "vaseline top": 6,
+  "holy grails": 6,
+  "coconut oil": 6,
+  "birch juice": 6,
+  "tranexamic acid": 6,
+  "kojic acid": 6,
+  "sleeping mask": 6,
+  "chapped lips": 6,
+  "starting point": 6,
+  "long term": 6,
+  "completely normal": 6,
+  "spot treatment": 6,
+  "dark marks": 6,
+  "product recs": 6,
+  "birth control": 6,
+  "please give": 6,
+  "morning wash": 6,
+  "redness around": 6,
+  "working well": 6,
+  "type oily": 6,
+  "under-eye lines": 6,
+  "moisturizer recommendations": 6,
+  "black rice": 6,
+  "foam cleanser": 6,
+  "under-eye concealer": 6,
+  "water based": 6,
+  "eyes water": 6,
+  "monday deal": 6,
+  "lash line": 6,
+  "oil free": 6,
+  "without making": 6,
+  "facial hair": 6,
+  "hydrating cleanser": 6,
+  "acid toner": 6,
+  "putting moisturizer": 6,
+  "basic routine": 6,
+  "looking back": 6,
+  "retinol retinal": 6,
+  "tik tok": 6,
+  "full disclosure": 6,
+  "pull orange": 6,
+  "satin finish": 6,
+  "hitting pan": 6,
+  "foundation brush": 6,
+  "light coverage": 6,
+  "big fan": 6,
+  "yesstyle rewards": 6,
+  "sheet mask": 6,
+  "peptide serum": 6,
+  "everyone else": 6,
+  "cream powder": 6,
+  "free gift": 6,
+  "noticeable difference": 6,
+  "limited edition": 6,
+  "concealer powder": 6,
+  "light reflecting": 6,
+  "let dry": 6,
+  "life changing": 6,
+  "mental health": 6,
+  "sun spots": 6,
+  "facial fat": 6,
+  "comes close": 6,
+  "thank god": 6,
+  "absolutely nothing": 6,
+  "sun protection": 6,
+  "hair mask": 6,
+  "please share": 6,
+  "hair oil": 6,
+  "order online": 6,
+  "powder blushes": 6,
+  "powder melt": 6,
+  "size powder": 6,
+  "cream bronzer": 6,
+  "wavy hair": 6,
+  "curly hair": 6,
+  "return policy": 6,
+  "find anywhere": 6,
+  "light medium": 6,
+  "store credit": 6,
+  "loose setting": 6,
+  "cherry cola": 6,
+  "gift cards": 6,
+  "money back": 6,
+  "diamond member": 6,
+  "high mascara": 6,
+  "palette shade": 6,
+  "epic ink": 6,
+  "tint shade": 6,
+  "fit matte": 6,
+  "age rewind": 6,
+  "brow pencil": 6,
+  "last longer": 6,
+  "eyeliner mascara": 6,
+  "eye pencil": 6,
+  "serum foundation": 6,
+  "flawless setting": 6,
+  "mascara black": 6,
+  "clean girl": 6,
+  "liner stain": 6,
+  "matte ink": 6,
+  "putty primer": 6,
+  "eyeshadow stick": 6,
+  "goal uses": 6,
+  "coast sciences": 6,
+  "total package": 6,
+  "package serum": 6,
+  "sciences total": 6,
+  "sun coast": 6,
+  "trump library": 6,
+  "wait minutes": 5,
+  "adapalene gel": 5,
+  "bha toner": 5,
+  "extra dry": 5,
+  "everywhere else": 5,
+  "furuncle returning": 5,
+  "drain via": 5,
+  "puncture incision": 5,
+  "terrifying situation": 5,
+  "incision place": 5,
+  "old incision": 5,
+  "duac gel": 5,
+  "surgeon drain": 5,
+  "via puncture": 5,
+  "treat furuncle": 5,
+  "gel treat": 5,
+  "care removed": 5,
+  "enough sleep": 5,
+  "hydrating serum": 5,
+  "moisturizer cream": 5,
+  "essential oils": 5,
+  "oil production": 5,
+  "light moisturizer": 5,
+  "low dose": 5,
+  "started noticing": 5,
+  "mouth area": 5,
+  "changed life": 5,
+  "routine enough": 5,
+  "specific product": 5,
+  "cotton gloves": 5,
+  "drinking enough": 5,
+  "seeing dermatologist": 5,
+  "totally normal": 5,
+  "less likely": 5,
+  "switch micellar": 5,
+  "greatly appreciated": 5,
+  "making worse": 5,
+  "lash serum": 5,
+  "dry oily": 5,
+  "white cast": 5,
+  "come across": 5,
+  "hydrating moisturizer": 5,
+  "hydro boost": 5,
+  "fix redness": 5,
+  "eye circles": 5,
+  "cleansing foam": 5,
+  "vinoperfect serum": 5,
+  "ceramide ato": 5,
+  "retinol eye": 5,
+  "acid product": 5,
+  "pore size": 5,
+  "daily moisturizing": 5,
+  "dry dehydrated": 5,
+  "oily dry": 5,
+  "vera gel": 5,
+  "moisturizer recs": 5,
+  "enlarged pores": 5,
+  "based cleanser": 5,
+  "matte moisturizer": 5,
+  "top tier": 5,
+  "centella serum": 5,
+  "focus hydration": 5,
+  "pimple patches": 5,
+  "started applying": 5,
+  "stays put": 5,
+  "sensitive combination": 5,
+  "less irritating": 5,
+  "spend money": 5,
+  "firming cream": 5,
+  "olive undertone": 5,
+  "everyone different": 5,
+  "visible pores": 5,
+  "seemed help": 5,
+  "wash hands": 5,
+  "eye palette": 5,
+  "sale today": 5,
+  "luna concealer": 5,
+  "base products": 5,
+  "blurring balm": 5,
+  "shade names": 5,
+  "liquid concealer": 5,
+  "different moisturizers": 5,
+  "toilet paper": 5,
+  "contour powder": 5,
+  "single shadow": 5,
+  "via email": 5,
+  "matte version": 5,
+  "everyday wear": 5,
+  "nighttime moisturizer": 5,
+  "top notch": 5,
+  "smoky eye": 5,
+  "color stories": 5,
+  "mixed reviews": 5,
+  "lasting power": 5,
+  "couple hours": 5,
+  "north america": 5,
+  "amount product": 5,
+  "thoughts thanks": 5,
+  "lines around": 5,
+  "oil based": 5,
+  "light panel": 5,
+  "sun screen": 5,
+  "losing weight": 5,
+  "strength training": 5,
+  "volume loss": 5,
+  "sunscreen everyday": 5,
+  "tret night": 5,
+  "facial exercises": 5,
+  "three different": 5,
+  "thank youuu": 5,
+  "hand soap": 5,
+  "multiple orders": 5,
+  "last picture": 5,
+  "monday sale": 5,
+  "entire life": 5,
+  "beef tallow": 5,
+  "body oil": 5,
+  "hit miss": 5,
+  "klarna afterpay": 5,
+  "payment method": 5,
+  "dolce vita": 5,
+  "liquid blushes": 5,
+  "powder bronzer": 5,
+  "sale prices": 5,
+  "fit concealer": 5,
+  "sample bag": 5,
+  "happy birthday": 5,
+  "luminous silk": 5,
+  "lasts forever": 5,
+  "powder pink": 5,
+  "black women": 5,
+  "dennis gross": 5,
+  "fine hair": 5,
+  "free gifts": 5,
+  "regular price": 5,
+  "hair tools": 5,
+  "reward points": 5,
+  "fair light": 5,
+  "free shipping": 5,
+  "powder serum": 5,
+  "water powder": 5,
+  "brow gel": 5,
+  "fine thin": 5,
+  "missing items": 5,
+  "local store": 5,
+  "shine drops": 5,
+  "pink blush": 5,
+  "phone number": 5,
+  "juvia place": 5,
+  "dark purple": 5,
+  "shipped yet": 5,
+  "natural hair": 5,
+  "ulta gift": 5,
+  "final blush": 5,
+  "masters final": 5,
+  "spanish fly": 5,
+  "double wear": 5,
+  "black eyeliner": 5,
+  "neutral cool": 5,
+  "liquid liner": 5,
+  "gloss bomb": 5,
+  "matte lipsticks": 5,
+  "baby pink": 5,
+  "foundation mixed": 5,
+  "breakup proof": 5,
+  "liner black": 5,
+  "pink powder": 5,
+  "matte lipstick": 5,
+  "superstay matte": 5,
+  "cosmic brushes": 5,
+  "power grip": 5,
+  "eyelash curler": 5,
+  "wear contacts": 5,
+  "baked blushes": 5,
+  "setting mist": 5,
+  "nail polish": 5,
+  "usage goals": 5,
+  "moisturizing gel": 4,
+  "retinol serum": 4,
+  "sure exactly": 4,
+  "hydrating enough": 4,
+  "moisturizing lotion": 4,
+  "broad spectrum": 4,
+  "clean zero": 4,
+  "flare ups": 4,
+  "eczema flare": 4,
+  "old woman": 4,
+  "gentle routine": 4,
+  "cheeks area": 4,
+  "cicaplast baume": 4,
+  "yet find": 4,
+  "oat gel": 4,
+  "help build": 4,
+  "help fix": 4,
+  "advice terrifying": 4,
+  "incision removed": 4,
+  "spots removed": 4,
+  "stay hydrated": 4,
+  "clogging pores": 4,
+  "shaving cream": 4,
+  "tca peel": 4,
+  "took accutane": 4,
+  "type dry": 4,
+  "althea relief": 4,
+  "cleanser vit": 4,
+  "vit moisturizer": 4,
+  "butt acne": 4,
+  "nasolabial lines": 4,
+  "add tret": 4,
+  "advice appreciated": 4,
+  "willing spend": 4,
+  "peptide cream": 4,
+  "gel cleanser": 4,
+  "neck area": 4,
+  "olive oil": 4,
+  "long run": 4,
+  "easy find": 4,
+  "cleanser night": 4,
+  "light layer": 4,
+  "least couple": 4,
+  "free moisturizer": 4,
+  "tinted spf": 4,
+  "moisturizer cleanser": 4,
+  "big part": 4,
+  "lower cheeks": 4,
+  "last resort": 4,
+  "natural looking": 4,
+  "vitamin oil": 4,
+  "save money": 4,
+  "zinc oxide": 4,
+  "removed moderator": 4,
+  "moderator removed": 4,
+  "bad enough": 4,
+  "adult acne": 4,
+  "clinic owner": 4,
+  "products available": 4,
+  "moisturizer removed": 4,
+  "sure whether": 4,
+  "tear trough": 4,
+  "azalaic acid": 4,
+  "serum magical": 4,
+  "old niece": 4,
+  "prescription tretinoin": 4,
+  "facial oil": 4,
+  "oil serum": 4,
+  "repair serum": 4,
+  "third party": 4,
+  "huge problem": 4,
+  "focus keeping": 4,
+  "perfectly normal": 4,
+  "holiday sales": 4,
+  "caffeine eye": 4,
+  "making sure": 4,
+  "acid niacinamide": 4,
+  "hard tell": 4,
+  "sides nose": 4,
+  "routine wash": 4,
+  "proper care": 4,
+  "lifestyle factors": 4,
+  "madagascar centella": 4,
+  "wits end": 4,
+  "timeless vitamin": 4,
+  "long story": 4,
+  "dry cakey": 4,
+  "products ingredients": 4,
+  "found holy": 4,
+  "especially cheeks": 4,
+  "similar experience": 4,
+  "contact dermatitis": 4,
+  "fair skinned": 4,
+  "acne wash": 4,
+  "brightening serum": 4,
+  "hair dryer": 4,
+  "daily routine": 4,
+  "ultra matte": 4,
+  "korean brands": 4,
+  "perioral dermatitis": 4,
+  "rose water": 4,
+  "lack sleep": 4,
+  "retinal night": 4,
+  "less oily": 4,
+  "crystal retinal": 4,
+  "type acne": 4,
+  "spf daily": 4,
+  "start slow": 4,
+  "notice difference": 4,
+  "geek gorgeous": 4,
+  "non existent": 4,
+  "sheet masks": 4,
+  "spots nose": 4,
+  "sale price": 4,
+  "less expensive": 4,
+  "personal experience": 4,
+  "appreciate recommendations": 4,
+  "red spots": 4,
+  "help figure": 4,
+  "hair removal": 4,
+  "sudden deep": 4,
+  "deep under-eye": 4,
+  "rabbit hole": 4,
+  "survey removed": 4,
+  "main issue": 4,
+  "expensive products": 4,
+  "water resistant": 4,
+  "entire routine": 4,
+  "next step": 4,
+  "rice probiotics": 4,
+  "gentle moisturizer": 4,
+  "absolutely gorgeous": 4,
+  "prescription tret": 4,
+  "start tret": 4,
+  "far away": 4,
+  "might able": 4,
+  "google search": 4,
+  "yesstyle code": 4,
+  "seed oil": 4,
+  "single shadows": 4,
+  "aqua rich": 4,
+  "eye palettes": 4,
+  "high strength": 4,
+  "green color": 4,
+  "high coverage": 4,
+  "glitter eyeshadow": 4,
+  "pot concealer": 4,
+  "body mask": 4,
+  "several hours": 4,
+  "confirmation email": 4,
+  "shade light": 4,
+  "blotting papers": 4,
+  "bunch products": 4,
+  "another vote": 4,
+  "totally different": 4,
+  "graphic diameter": 4,
+  "natural finish": 4,
+  "indie brands": 4,
+  "highly doubt": 4,
+  "high quality": 4,
+  "pan progress": 4,
+  "real world": 4,
+  "smokey eye": 4,
+  "cream cheek": 4,
+  "lion pair": 4,
+  "thanks everyone": 4,
+  "hair growth": 4,
+  "another commenter": 4,
+  "dumb question": 4,
+  "ill check": 4,
+  "hand creams": 4,
+  "last order": 4,
+  "eye shape": 4,
+  "wear daily": 4,
+  "inner cheeks": 4,
+  "matte highlighters": 4,
+  "matte highlighter": 4,
+  "ended looking": 4,
+  "little bumps": 4,
+  "mandelic acid": 4,
+  "darker ones": 4
  },
  "all_products": {
+  "l'oréal|infallible": [
+   13.88,
+   9,
+   "makeup",
+   "L'Oréal Infallible"
+  ],
+  "nyx|epic ink liner": [
+   11.46,
+   6,
+   "makeup",
+   "NYX Epic Ink Liner"
+  ],
+  "cerave|moisturizing cream": [
+   10.49,
+   8,
+   "skincare",
+   "CeraVe Moisturizing Cream"
+  ],
+  "l'oréal|lumi glotion": [
+   10.44,
+   5,
+   "makeup",
+   "L'Oréal Lumi Glotion"
+  ],
+  "danessa myricks|setting powder": [
+   10.14,
+   5,
+   "makeup",
+   "Danessa Myricks Setting Powder"
+  ],
+  "l'oréal|true match": [
+   9.53,
+   7,
+   "makeup",
+   "L'Oréal True Match"
+  ],
+  "haus labs|foundation mixed": [
+   8.74,
+   4,
+   "makeup",
+   "Haus Labs Foundation Mixed"
+  ],
+  "about-face|eye primer": [
+   8.74,
+   4,
+   "makeup",
+   "About-Face Eye Primer"
+  ],
+  "danessa myricks|linework liquid eyeliner": [
+   8.74,
+   4,
+   "makeup",
+   "Danessa Myricks Linework Liquid Eyeliner"
+  ],
+  "fenty beauty|cuz": [
+   8.74,
+   4,
+   "makeup",
+   "Fenty Beauty Cuz"
+  ],
+  "danessa myricks|water powder serum": [
+   8.74,
+   4,
+   "makeup",
+   "Danessa Myricks Water Powder Serum"
+  ],
+  "danessa myricks|prism fx moisturizer": [
+   8.74,
+   4,
+   "skincare",
+   "Danessa Myricks Prism Fx Moisturizer"
+  ],
+  "maybelline|grippy serum primer": [
+   8.69,
+   4,
+   "makeup",
+   "Maybelline Grippy Serum Primer"
+  ],
+  "cosrx|snail mucin": [
+   8.26,
+   6,
+   "skincare",
+   "COSRX Snail Mucin"
+  ],
+  "e.l.f.|lip liner": [
+   7.83,
+   4,
+   "makeup",
+   "e.l.f. Lip Liner"
+  ],
   "maybelline|fit me concealer": [
-   5.41,
-   3,
+   7.7,
+   4,
    "makeup",
    "Maybelline Fit Me Concealer"
   ],
-  "anastasia beverly hills|genesis palette": [
-   5.39,
-   2,
+  "maybelline|fit me matte": [
+   7.64,
+   4,
    "makeup",
-   "Anastasia Beverly Hills Genesis Palette"
+   "Maybelline Fit Me Matte"
   ],
-  "e.l.f.|camo": [
-   4.23,
+  "e.l.f.|sheer": [
+   7.62,
+   5,
+   "makeup",
+   "e.l.f. Sheer"
+  ],
+  "nyx|butter blush": [
+   7.53,
+   6,
+   "makeup",
+   "NYX Butter Blush"
+  ],
+  "maybelline|instant age rewind": [
+   7.53,
+   5,
+   "makeup",
+   "Maybelline Instant Age Rewind"
+  ],
+  "maybelline|fit me loose finishing powder": [
+   7.46,
+   4,
+   "makeup",
+   "Maybelline Fit Me Loose Finishing Powder"
+  ],
+  "wet n wild|breakup proof": [
+   7.25,
+   4,
+   "makeup",
+   "wet n wild Breakup Proof"
+  ],
+  "caudalie|vinoperfect serum": [
+   7.14,
+   6,
+   "skincare",
+   "Caudalie Vinoperfect Serum"
+  ],
+  "dior|backstage face palette": [
+   6.78,
+   4,
+   "makeup",
+   "Dior Backstage Face Palette"
+  ],
+  "neutrogena|hydro boost": [
+   6.74,
+   5,
+   "skincare",
+   "Neutrogena Hydro Boost"
+  ],
+  "byoma|milky toner": [
+   6.54,
+   5,
+   "skincare",
+   "Byoma Milky Toner"
+  ],
+  "mac|studio radiance skin tint stick": [
+   6.53,
+   4,
+   "makeup",
+   "MAC Studio Radiance Skin Tint Stick"
+  ],
+  "nyx|soft matte lip cream": [
+   6.45,
+   5,
+   "makeup",
+   "NYX Soft Matte Lip Cream"
+  ],
+  "fenty beauty|diamond bomb highlighter": [
+   6.32,
    3,
    "makeup",
-   "e.l.f. Camo"
+   "Fenty Beauty Diamond Bomb Highlighter"
   ],
-  "l'oréal|true match nude": [
+  "nars|radiant creamy concealer vanilla": [
+   6.02,
+   4,
+   "makeup",
+   "NARS Radiant Creamy Concealer Vanilla"
+  ],
+  "round lab|birch juice moisturizing": [
+   5.94,
+   4,
+   "skincare",
+   "Round Lab Birch Juice Moisturizing"
+  ],
+  "missha|bb cream 21": [
+   5.94,
+   4,
+   "makeup",
+   "Missha BB Cream 21"
+  ],
+  "l'oréal|skin tint": [
+   5.88,
+   2,
+   "makeup",
+   "L'Oréal Skin Tint"
+  ],
+  "maybelline|superstay matte ink": [
+   5.8,
+   4,
+   "makeup",
+   "Maybelline Superstay Matte Ink"
+  ],
+  "danessa myricks|lightwork volume": [
+   5.74,
+   3,
+   "makeup",
+   "Danessa Myricks Lightwork Volume"
+  ],
+  "huda beauty|easy bake": [
+   5.72,
+   3,
+   "makeup",
+   "Huda Beauty Easy Bake"
+  ],
+  "canmake|mermaid skin gel": [
+   5.45,
+   4,
+   "skincare",
+   "Canmake Mermaid Skin Gel"
+  ],
+  "hourglass|veil": [
+   5.39,
+   3,
+   "makeup",
+   "Hourglass Veil"
+  ],
+  "urban decay|primer potion": [
+   5.32,
+   3,
+   "makeup",
+   "Urban Decay Primer Potion"
+  ],
+  "laura mercier|translucent setting powder": [
+   5.29,
+   3,
+   "makeup",
+   "Laura Mercier Translucent Setting Powder"
+  ],
+  "urban decay|moondust": [
+   5.25,
+   3,
+   "makeup",
+   "Urban Decay Moondust"
+  ],
+  "nyx|fat oil": [
+   5.16,
+   3,
+   "skincare",
+   "NYX Fat Oil"
+  ],
+  "the ordinary|glycolic acid 7%": [
+   5.14,
+   4,
+   "skincare",
+   "The Ordinary Glycolic Acid 7%"
+  ],
+  "illiyoon|ceramide ato concentrate cream": [
+   5.11,
+   4,
+   "skincare",
+   "Illiyoon Ceramide Ato Concentrate Cream"
+  ],
+  "anua|azelaic acid": [
+   5.09,
+   3,
+   "skincare",
+   "Anua Azelaic Acid"
+  ],
+  "anua|heartleaf cleanser": [
+   5.07,
+   4,
+   "skincare",
+   "Anua Heartleaf Cleanser"
+  ],
+  "maybelline|sky high mascara": [
+   5.07,
+   3,
+   "makeup",
+   "Maybelline Sky High Mascara"
+  ],
+  "essence|jelly grip eyeshadow primer": [
+   5.06,
+   3,
+   "makeup",
+   "essence Jelly Grip Eyeshadow Primer"
+  ],
+  "torriden|dive": [
+   5.02,
+   4,
+   "skincare",
+   "Torriden Dive"
+  ],
+  "nyx|lip lingerie lip liner stain": [
+   4.97,
+   3,
+   "makeup",
+   "NYX Lip Lingerie Lip Liner Stain"
+  ],
+  "nyx|lift": [
+   4.88,
+   2,
+   "makeup",
+   "NYX Lift"
+  ],
+  "covergirl|clean": [
+   4.88,
+   3,
+   "makeup",
+   "CoverGirl Clean"
+  ],
+  "cetaphil|gentle skin": [
+   4.87,
+   4,
+   "skincare",
+   "Cetaphil Gentle Skin"
+  ],
+  "fenty beauty|gloss bomb cream": [
+   4.87,
+   4,
+   "makeup",
+   "Fenty Beauty Gloss Bomb Cream"
+  ],
+  "estée lauder|double wear": [
+   4.85,
+   4,
+   "makeup",
+   "Estée Lauder Double Wear"
+  ],
+  "colourpop|eyeshadow": [
+   4.82,
+   3,
+   "makeup",
+   "ColourPop Eyeshadow"
+  ],
+  "charlotte tilbury|airbrush flawless setting spray": [
+   4.81,
+   3,
+   "makeup",
+   "Charlotte Tilbury Airbrush Flawless Setting Spray"
+  ],
+  "simple|routine": [
+   4.79,
+   4,
+   "skincare",
+   "Simple Routine"
+  ],
+  "cerave|foaming cleanser": [
+   4.75,
+   4,
+   "skincare",
+   "CeraVe Foaming Cleanser"
+  ],
+  "haruharu wonder|black rice probiotics barrier": [
+   4.71,
+   3,
+   "skincare",
+   "Haruharu Wonder Black Rice Probiotics Barrier"
+  ],
+  "nars|soft matte pot concealer": [
+   4.71,
+   3,
+   "makeup",
+   "NARS Soft Matte Pot Concealer"
+  ],
+  "nyx|jumbo": [
+   4.65,
+   3,
+   "makeup",
+   "NYX Jumbo"
+  ],
+  "nyx|micro": [
+   4.55,
+   2,
+   "makeup",
+   "NYX Micro"
+  ],
+  "too faced|hangover rx setting spray": [
+   4.54,
+   2,
+   "makeup",
+   "Too Faced Hangover Rx Setting Spray"
+  ],
+  "e.l.f.|camo liquid blush": [
+   4.52,
+   2,
+   "makeup",
+   "e.l.f. Camo Liquid Blush"
+  ],
+  "morphe|cloudlight": [
+   4.52,
+   3,
+   "makeup",
+   "Morphe Cloudlight"
+  ],
+  "nyx|buttermelt": [
+   4.51,
+   3,
+   "makeup",
+   "NYX Buttermelt"
+  ],
+  "bioré|uv aqua rich": [
+   4.46,
+   3,
+   "skincare",
+   "Bioré UV Aqua Rich"
+  ],
+  "maybelline|colossal bubble mascara": [
+   4.43,
+   2,
+   "makeup",
+   "Maybelline Colossal Bubble Mascara"
+  ],
+  "differin|adapalene gel": [
+   4.37,
+   3,
+   "skincare",
+   "Differin Adapalene Gel"
+  ],
+  "la roche-posay|double repair moisturizer": [
+   4.37,
+   3,
+   "skincare",
+   "La Roche-Posay Double Repair Moisturizer"
+  ],
+  "medicube|zero pore pads": [
+   4.35,
+   4,
+   "skincare",
+   "Medicube Zero Pore Pads"
+  ],
+  "nyx|bare": [
+   4.32,
+   3,
+   "makeup",
+   "NYX Bare"
+  ],
+  "haus labs|brow pencil": [
+   4.32,
+   2,
+   "makeup",
+   "Haus Labs Brow Pencil"
+  ],
+  "glossier|cloud paint gel cream blush": [
+   4.28,
+   3,
+   "makeup",
+   "Glossier Cloud Paint Gel Cream Blush"
+  ],
+  "fenty beauty|hydrating concealer": [
+   4.28,
+   2,
+   "makeup",
+   "Fenty Beauty Hydrating Concealer"
+  ],
+  "makeup by mario|master mattes eyeshadow palette": [
+   4.2,
+   3,
+   "makeup",
+   "Makeup by Mario Master Mattes Eyeshadow Palette"
+  ],
+  "medik8|crystal retinal": [
+   4.16,
+   3,
+   "skincare",
+   "Medik8 Crystal Retinal"
+  ],
+  "purito|oat gel": [
+   4.11,
+   3,
+   "skincare",
+   "Purito Oat Gel"
+  ],
+  "mac|cosmetics": [
    4.09,
    3,
    "makeup",
-   "L'Oréal True Match Nude"
+   "MAC Cosmetics"
   ],
-  "cetaphil|gentle": [
-   3.69,
+  "nyx|mauve": [
+   4.05,
+   2,
+   "makeup",
+   "NYX Mauve"
+  ],
+  "nyx|xxl": [
+   4.05,
+   3,
+   "makeup",
+   "NYX Xxl"
+  ],
+  "la roche-posay|cicaplast baume b5": [
+   4.04,
    3,
    "skincare",
-   "Cetaphil Gentle"
+   "La Roche-Posay Cicaplast Baume B5"
   ],
-  "cerave|moisturizer cream": [
+  "rhode|peptide lip": [
+   4.03,
+   2,
+   "makeup",
+   "Rhode Peptide Lip"
+  ],
+  "maybelline|lifter glaze": [
+   4.02,
+   2,
+   "skincare",
+   "Maybelline Lifter Glaze"
+  ],
+  "medicube|pore pads": [
+   3.98,
+   3,
+   "skincare",
+   "Medicube Pore Pads"
+  ],
+  "natasha denona|hy-glam concealer": [
+   3.98,
+   2,
+   "makeup",
+   "Natasha Denona Hy-Glam Concealer"
+  ],
+  "e.l.f.|makeup mist": [
+   3.95,
+   2,
+   "skincare",
+   "e.l.f. Makeup Mist"
+  ],
+  "ysl|loveshine plumping lip oil": [
+   3.91,
+   2,
+   "makeup",
+   "YSL Loveshine Plumping Lip Oil"
+  ],
+  "nyx|ultimate brights palette lavender": [
+   3.9,
+   2,
+   "makeup",
+   "NYX Ultimate Brights Palette Lavender"
+  ],
+  "colourpop|shimmer": [
+   3.9,
+   2,
+   "makeup",
+   "ColourPop Shimmer"
+  ],
+  "purito|wonder releaf centella serum unscented": [
+   3.87,
+   3,
+   "skincare",
+   "Purito Wonder Releaf Centella Serum Unscented"
+  ],
+  "cetaphil|moisturizing lotion": [
+   3.87,
+   3,
+   "skincare",
+   "Cetaphil Moisturizing Lotion"
+  ],
+  "la roche-posay|lipikar triple repair": [
+   3.87,
+   3,
+   "skincare",
+   "La Roche-Posay Lipikar Triple Repair"
+  ],
+  "covergirl|perfect point plus": [
+   3.86,
+   2,
+   "makeup",
+   "CoverGirl Perfect Point Plus"
+  ],
+  "essence|peptide lip": [
+   3.85,
+   2,
+   "makeup",
+   "essence Peptide Lip"
+  ],
+  "l'oréal|eyeshadow sticks": [
+   3.82,
+   2,
+   "makeup",
+   "L'Oréal Eyeshadow Sticks"
+  ],
+  "aveeno|calm": [
+   3.79,
+   3,
+   "skincare",
+   "Aveeno Calm"
+  ],
+  "mac|paint pot": [
+   3.79,
+   3,
+   "skincare",
+   "MAC Paint Pot"
+  ],
+  "rare beauty|soft pinch": [
+   3.79,
+   3,
+   "makeup",
+   "Rare Beauty Soft Pinch"
+  ],
+  "maybelline|cloudtopia cheek": [
+   3.79,
+   2,
+   "makeup",
+   "Maybelline Cloudtopia Cheek"
+  ],
+  "nyx|slim lip pencil mauve": [
+   3.75,
+   2,
+   "makeup",
+   "NYX Slim Lip Pencil Mauve"
+  ],
+  "nyx|lip iv": [
+   3.72,
+   3,
+   "makeup",
+   "NYX Lip Iv"
+  ],
+  "maybelline|dream": [
+   3.72,
+   2,
+   "makeup",
+   "Maybelline Dream"
+  ],
+  "fenty beauty|glow": [
+   3.69,
+   3,
+   "makeup",
+   "Fenty Beauty Glow"
+  ],
+  "laneige|cream skin": [
+   3.68,
+   2,
+   "skincare",
+   "Laneige Cream Skin"
+  ],
+  "rom&nd|glasting color gloss": [
+   3.65,
+   2,
+   "makeup",
+   "Rom&nd Glasting Color Gloss"
+  ],
+  "hourglass|ambient lighting powder": [
+   3.63,
+   2,
+   "makeup",
+   "Hourglass Ambient Lighting Powder"
+  ],
+  "isntree|hyaluronic acid": [
    3.62,
    3,
    "skincare",
-   "CeraVe Moisturizer Cream"
+   "Isntree Hyaluronic Acid"
   ],
-  "neutrogena|hydroboost gel cream": [
-   3.52,
+  "neutrogena|face sunscreen": [
+   3.62,
    3,
    "skincare",
-   "Neutrogena Hydroboost Gel Cream"
+   "Neutrogena Face Sunscreen"
   ],
-  "nyx|professional": [
-   3.08,
+  "mac|glow play": [
+   3.62,
+   3,
+   "skincare",
+   "MAC Glow Play"
+  ],
+  "clinique|moisture surge": [
+   3.62,
+   3,
+   "skincare",
+   "Clinique Moisture Surge"
+  ],
+  "the ordinary|aha": [
+   3.62,
+   3,
+   "skincare",
+   "The Ordinary AHA"
+  ],
+  "too faced|born this way drugstore": [
+   3.62,
+   3,
+   "makeup",
+   "Too Faced Born This Way Drugstore"
+  ],
+  "anastasia beverly hills|genesis": [
+   3.61,
    2,
    "makeup",
-   "NYX Professional"
+   "Anastasia Beverly Hills Genesis"
+  ],
+  "avène|cicalfate": [
+   3.58,
+   3,
+   "skincare",
+   "Avène Cicalfate"
+  ],
+  "nyx|professional makeup": [
+   3.57,
+   2,
+   "makeup",
+   "NYX Professional Makeup"
+  ],
+  "laneige|lip glowy balm": [
+   3.55,
+   2,
+   "makeup",
+   "Laneige Lip Glowy Balm"
+  ],
+  "about-face|eye paint": [
+   3.54,
+   2,
+   "makeup",
+   "About-Face Eye Paint"
+  ],
+  "milani|setting spray": [
+   3.53,
+   2,
+   "makeup",
+   "Milani Setting Spray"
+  ],
+  "l'oréal|telescopic mascara black": [
+   3.52,
+   3,
+   "makeup",
+   "L'Oréal Telescopic Mascara Black"
+  ],
+  "maybelline|serum lipstick": [
+   3.52,
+   3,
+   "makeup",
+   "Maybelline Serum Lipstick"
+  ],
+  "e.l.f.|halo glow filter": [
+   3.48,
+   2,
+   "makeup",
+   "e.l.f. Halo Glow Filter"
+  ],
+  "essence|volume booster lash primer": [
+   3.48,
+   2,
+   "makeup",
+   "essence Volume Booster Lash Primer"
+  ],
+  "embryolisse|multi": [
+   3.47,
+   2,
+   "skincare",
+   "Embryolisse Multi"
   ],
   "e.l.f.|soft glam satin": [
-   3.05,
+   3.47,
    2,
    "makeup",
    "e.l.f. Soft Glam Satin"
   ],
+  "cerave|skin renewing": [
+   3.47,
+   2,
+   "skincare",
+   "CeraVe Skin Renewing"
+  ],
+  "nyx|wonder snatch concealer": [
+   3.46,
+   2,
+   "makeup",
+   "NYX Wonder Snatch Concealer"
+  ],
+  "garnier|micellar": [
+   3.45,
+   3,
+   "skincare",
+   "Garnier Micellar"
+  ],
+  "rohto|melano cc": [
+   3.43,
+   2,
+   "makeup",
+   "Rohto Melano CC"
+  ],
+  "kiehl's|avocado eye cream": [
+   3.37,
+   2,
+   "skincare",
+   "Kiehl's Avocado Eye Cream"
+  ],
+  "kiehl's|oil free": [
+   3.35,
+   3,
+   "skincare",
+   "Kiehl's Oil Free"
+  ],
+  "westman atelier|vital skin care concealer": [
+   3.33,
+   2,
+   "makeup",
+   "Westman Atelier Vital Skin Care Concealer"
+  ],
+  "anastasia beverly hills|smooth blur contour": [
+   3.33,
+   2,
+   "makeup",
+   "Anastasia Beverly Hills Smooth Blur Contour"
+  ],
+  "e.l.f.|soft glam cream blush": [
+   3.33,
+   2,
+   "makeup",
+   "e.l.f. Soft Glam Cream Blush"
+  ],
+  "maybelline|tattoo": [
+   3.31,
+   2,
+   "makeup",
+   "Maybelline Tattoo"
+  ],
+  "cerave|tinted": [
+   3.27,
+   2,
+   "skincare",
+   "CeraVe Tinted"
+  ],
+  "dior|lip glow": [
+   3.27,
+   2,
+   "makeup",
+   "Dior Lip Glow"
+  ],
+  "ysl|candy": [
+   3.27,
+   2,
+   "makeup",
+   "YSL Candy"
+  ],
+  "covergirl|trublend skin enhancer": [
+   3.27,
+   2,
+   "makeup",
+   "CoverGirl Trublend Skin Enhancer"
+  ],
+  "essence|lash princess": [
+   3.23,
+   2,
+   "makeup",
+   "essence Lash Princess"
+  ],
+  "mac|plum": [
+   3.21,
+   2,
+   "makeup",
+   "MAC Plum"
+  ],
+  "nyx|liquid iv": [
+   3.21,
+   2,
+   "makeup",
+   "NYX Liquid Iv"
+  ],
+  "e.l.f.|powergrip": [
+   3.17,
+   2,
+   "makeup",
+   "e.l.f. Powergrip"
+  ],
+  "cerave|pm": [
+   3.1,
+   2,
+   "skincare",
+   "CeraVe PM"
+  ],
   "patrick ta|blushes": [
-   2.97,
+   3.1,
    2,
    "makeup",
    "Patrick Ta Blushes"
   ],
-  "nyx|epic": [
+  "la roche-posay|toleriane": [
+   3.08,
+   2,
+   "skincare",
+   "La Roche-Posay Toleriane"
+  ],
+  "the ordinary|vitamin": [
+   3.08,
+   2,
+   "skincare",
+   "The Ordinary Vitamin"
+  ],
+  "the ordinary|squalene cleanser": [
+   3.08,
+   2,
+   "skincare",
+   "The Ordinary Squalene Cleanser"
+  ],
+  "maybelline|fit": [
+   3.07,
+   2,
+   "makeup",
+   "Maybelline Fit"
+  ],
+  "the ordinary|niacinamide": [
+   3.06,
+   2,
+   "skincare",
+   "The Ordinary Niacinamide"
+  ],
+  "laneige|water": [
+   3.05,
+   2,
+   "skincare",
+   "Laneige Water"
+  ],
+  "cetaphil|hydrating": [
+   3.02,
+   2,
+   "skincare",
+   "Cetaphil Hydrating"
+  ],
+  "nyx|born": [
+   3.02,
+   2,
+   "makeup",
+   "NYX Born"
+  ],
+  "kiehl's|face scanner": [
+   3.0,
+   3,
+   "skincare",
+   "Kiehl's Face Scanner"
+  ],
+  "cerave|renewing sa": [
+   2.99,
+   2,
+   "skincare",
+   "CeraVe Renewing SA"
+  ],
+  "hourglass|airbrush primer": [
+   2.99,
+   2,
+   "makeup",
+   "Hourglass Airbrush Primer"
+  ],
+  "l'oréal|extensionist": [
+   2.99,
+   2,
+   "makeup",
+   "L'Oréal Extensionist"
+  ],
+  "peach & lily|copper": [
+   2.97,
+   2,
+   "skincare",
+   "Peach & Lily Copper"
+  ],
+  "nyx|suede": [
+   2.95,
+   2,
+   "makeup",
+   "NYX Suede"
+  ],
+  "dior|blush stick": [
+   2.92,
+   2,
+   "makeup",
+   "Dior Blush Stick"
+  ],
+  "fenty beauty|skin": [
+   2.92,
+   2,
+   "makeup",
+   "Fenty Beauty Skin"
+  ],
+  "natasha denona|corrector": [
+   2.87,
+   2,
+   "makeup",
+   "Natasha Denona Corrector"
+  ],
+  "l'oréal|elvive": [
+   2.82,
+   2,
+   "makeup",
+   "L'Oréal Elvive"
+  ],
+  "revlon|colorstay": [
+   2.82,
+   2,
+   "makeup",
+   "Revlon Colorstay"
+  ],
+  "hince|half moon cheek": [
+   2.79,
+   2,
+   "makeup",
+   "Hince Half Moon Cheek"
+  ],
+  "e.l.f.|mauve": [
+   2.77,
+   2,
+   "makeup",
+   "e.l.f. Mauve"
+  ],
+  "mac|warm": [
+   2.77,
+   2,
+   "makeup",
+   "MAC Warm"
+  ],
+  "maybelline|skin tint": [
+   2.77,
+   2,
+   "makeup",
+   "Maybelline Skin Tint"
+  ],
+  "naturium|body butter": [
+   2.76,
+   2,
+   "skincare",
+   "Naturium Body Butter"
+  ],
+  "nars|insatiable liquid blush": [
+   2.76,
+   2,
+   "makeup",
+   "NARS Insatiable Liquid Blush"
+  ],
+  "mac|foundation nw 25": [
+   2.76,
+   2,
+   "makeup",
+   "MAC Foundation Nw 25"
+  ],
+  "laka|bonding glow lipstick": [
+   2.75,
+   2,
+   "makeup",
+   "Laka Bonding Glow Lipstick"
+  ],
+  "tarte|shape tape": [
+   2.72,
+   2,
+   "makeup",
+   "Tarte Shape Tape"
+  ],
+  "e.l.f.|putty primer": [
+   2.72,
+   2,
+   "makeup",
+   "e.l.f. Putty Primer"
+  ],
+  "hince|raw": [
+   2.72,
+   2,
+   "makeup",
+   "Hince Raw"
+  ],
+  "aquaphor|healing": [
+   2.69,
+   2,
+   "skincare",
+   "Aquaphor Healing"
+  ],
+  "l'oréal|le": [
+   2.69,
+   2,
+   "makeup",
+   "L'Oréal Le"
+  ],
+  "maybelline|color sensational": [
+   2.69,
+   2,
+   "makeup",
+   "Maybelline Color Sensational"
+  ],
+  "catrice|melt": [
+   2.68,
+   2,
+   "makeup",
+   "Catrice Melt"
+  ],
+  "charlotte tilbury|airbrush flawless finish": [
+   2.66,
+   2,
+   "makeup",
+   "Charlotte Tilbury Airbrush Flawless Finish"
+  ],
+  "clinique|black honey": [
+   2.66,
+   2,
+   "makeup",
+   "Clinique Black Honey"
+  ],
+  "laura mercier|caviar": [
+   2.66,
+   2,
+   "makeup",
+   "Laura Mercier Caviar"
+  ],
+  "merit|blushes": [
+   2.62,
+   2,
+   "makeup",
+   "Merit Blushes"
+  ],
+  "huda beauty|loose": [
+   2.62,
+   2,
+   "makeup",
+   "Huda Beauty Loose"
+  ],
+  "rom&nd|glasting melting": [
+   2.62,
+   2,
+   "makeup",
+   "Rom&nd Glasting Melting"
+  ],
+  "it cosmetics|cc cream": [
+   2.62,
+   2,
+   "makeup",
+   "IT Cosmetics CC Cream"
+  ],
+  "good molecules|gentle": [
+   2.58,
+   2,
+   "skincare",
+   "Good Molecules Gentle"
+  ],
+  "mac|radiance": [
    2.58,
    2,
    "makeup",
-   "NYX Epic"
+   "MAC Radiance"
   ],
-  "cosrx|snail": [
+  "natasha denona|contour sculpting powder": [
+   2.58,
+   2,
+   "makeup",
+   "Natasha Denona Contour Sculpting Powder"
+  ],
+  "good molecules|hyaluronic acid": [
+   2.55,
+   2,
+   "skincare",
+   "Good Molecules Hyaluronic Acid"
+  ],
+  "cosrx|propolis": [
+   2.55,
+   2,
+   "skincare",
+   "COSRX Propolis"
+  ],
+  "vanicream|vitamin c": [
+   2.55,
+   2,
+   "skincare",
+   "Vanicream Vitamin C"
+  ],
+  "avène|tolerance control": [
+   2.52,
+   2,
+   "skincare",
+   "Avène Tolerance Control"
+  ],
+  "vanicream|facial": [
+   2.52,
+   2,
+   "skincare",
+   "Vanicream Facial"
+  ],
+  "charlotte tilbury|flawless": [
+   2.52,
+   2,
+   "makeup",
+   "Charlotte Tilbury Flawless"
+  ],
+  "hourglass|ambient lighting bronzer luminous bronze light": [
+   2.52,
+   2,
+   "makeup",
+   "Hourglass Ambient Lighting Bronzer Luminous Bronze Light"
+  ],
+  "clinique|happy": [
+   2.52,
+   2,
+   "makeup",
+   "Clinique Happy"
+  ],
+  "mac|studiofix": [
+   2.52,
+   2,
+   "makeup",
+   "MAC Studiofix"
+  ],
+  "maybelline|vinyl": [
+   2.52,
+   2,
+   "makeup",
+   "Maybelline Vinyl"
+  ],
+  "nars|natural radiance foundation oslo": [
+   2.52,
+   2,
+   "makeup",
+   "NARS Natural Radiance Foundation Oslo"
+  ],
+  "maybelline|full": [
+   2.52,
+   2,
+   "makeup",
+   "Maybelline Full"
+  ],
+  "anastasia beverly hills|lipstick palette": [
+   2.52,
+   2,
+   "makeup",
+   "Anastasia Beverly Hills Lipstick Palette"
+  ],
+  "maybelline|city": [
+   2.52,
+   2,
+   "makeup",
+   "Maybelline City"
+  ],
+  "nyx|plump": [
+   2.52,
+   2,
+   "makeup",
+   "NYX Plump"
+  ],
+  "l'oréal|setting spray": [
+   2.52,
+   2,
+   "makeup",
+   "L'Oréal Setting Spray"
+  ],
+  "clio|kill": [
+   2.52,
+   2,
+   "makeup",
+   "CLIO Kill"
+  ],
+  "westman atelier|baby cheeks blush stick": [
+   2.49,
+   2,
+   "makeup",
+   "Westman Atelier Baby Cheeks Blush Stick"
+  ],
+  "cerave|hydrating cleanser": [
    2.45,
    2,
    "skincare",
-   "COSRX Snail"
+   "CeraVe Hydrating Cleanser"
   ],
-  "cetaphil|moisturizing": [
+  "naturium|barrier bounce serum": [
    2.45,
    2,
    "skincare",
-   "Cetaphil Moisturizing"
+   "Naturium Barrier Bounce Serum"
   ],
-  "maybelline|superstay": [
+  "eltamd|uv clear": [
+   2.45,
+   2,
+   "skincare",
+   "EltaMD UV Clear"
+  ],
+  "vanicream|enhanced moisturizer": [
+   2.45,
+   2,
+   "skincare",
+   "Vanicream Enhanced Moisturizer"
+  ],
+  "bioderma|micellar water": [
+   2.45,
+   2,
+   "skincare",
+   "Bioderma Micellar Water"
+  ],
+  "medicube|pdrn": [
+   2.45,
+   2,
+   "skincare",
+   "Medicube Pdrn"
+  ],
+  "nars|light reflecting foundation": [
+   2.45,
+   2,
+   "makeup",
+   "NARS Light Reflecting Foundation"
+  ],
+  "beauty of joseon|revive eye serum": [
+   2.45,
+   2,
+   "skincare",
+   "Beauty of Joseon Revive Eye Serum"
+  ],
+  "la roche-posay|triple": [
+   2.45,
+   2,
+   "skincare",
+   "La Roche-Posay Triple"
+  ],
+  "supergoop!|unseen": [
+   2.45,
+   2,
+   "skincare",
+   "Supergoop! Unseen"
+  ],
+  "nars|pot": [
+   2.45,
+   2,
+   "makeup",
+   "NARS Pot"
+  ],
+  "dior|addict": [
+   2.45,
+   2,
+   "makeup",
+   "Dior Addict"
+  ],
+  "fenty beauty|eaze drop": [
+   2.45,
+   2,
+   "makeup",
+   "Fenty Beauty Eaze Drop"
+  ],
+  "wet n wild|hydrator": [
+   2.45,
+   2,
+   "makeup",
+   "wet n wild Hydrator"
+  ],
+  "maybelline|lash sensational sky high mascara": [
+   2.45,
+   2,
+   "makeup",
+   "Maybelline Lash Sensational Sky High Mascara"
+  ],
+  "maybelline|lifter plump": [
+   2.45,
+   2,
+   "makeup",
+   "Maybelline Lifter Plump"
+  ],
+  "mac|powder foundation": [
    2.4,
    2,
    "makeup",
-   "Maybelline Superstay"
+   "MAC Powder Foundation"
+  ],
+  "vanicream|moisturizing cream": [
+   2.35,
+   2,
+   "skincare",
+   "Vanicream Moisturizing Cream"
+  ],
+  "neutrogena|hydroboost gel cream": [
+   2.35,
+   2,
+   "skincare",
+   "Neutrogena Hydroboost Gel Cream"
+  ],
+  "cerave|moisturizer cream": [
+   2.35,
+   2,
+   "skincare",
+   "CeraVe Moisturizer Cream"
   ],
   "eltamd|uv skin recovery spf 50": [
    2.35,
@@ -2092,95 +3898,209 @@
    "skincare",
    "La Roche-Posay Melab3 Gel Cleanser"
   ],
-  "canmake|mermaid": [
+  "merit|shade slick": [
    2.35,
    2,
    "skincare",
-   "Canmake Mermaid"
+   "Merit Shade Slick"
   ],
-  "la roche-posay|cicaplast": [
+  "neutrogena|healthy skin firming cream": [
    2.35,
    2,
    "skincare",
-   "La Roche-Posay Cicaplast"
+   "Neutrogena Healthy Skin Firming Cream"
   ],
-  "isntree|hyaluronic": [
+  "peach & lily|pure beam luxe oil": [
    2.35,
    2,
    "skincare",
-   "Isntree Hyaluronic"
+   "Peach & Lily Pure Beam Luxe Oil"
   ],
-  "the ordinary|aha": [
+  "the ordinary|10%": [
    2.35,
    2,
    "skincare",
-   "The Ordinary AHA"
+   "The Ordinary 10%"
   ],
-  "e.l.f.|glow": [
+  "la roche-posay|sun screen": [
+   2.35,
+   2,
+   "skincare",
+   "La Roche-Posay Sun Screen"
+  ],
+  "l'oréal|hyaluronic tinted serum": [
+   2.35,
+   2,
+   "skincare",
+   "L'Oréal Hyaluronic Tinted Serum"
+  ],
+  "cerave|eye repair": [
+   2.35,
+   2,
+   "skincare",
+   "CeraVe Eye Repair"
+  ],
+  "cerave|healing ointment": [
+   2.35,
+   2,
+   "skincare",
+   "CeraVe Healing Ointment"
+  ],
+  "the ordinary|salicylic acid 2%": [
+   2.35,
+   2,
+   "skincare",
+   "The Ordinary Salicylic Acid 2%"
+  ],
+  "the inkey list|caffeine eye cream": [
+   2.35,
+   2,
+   "skincare",
+   "The INKEY List Caffeine Eye Cream"
+  ],
+  "the ordinary|caffeine solution 5%": [
+   2.35,
+   2,
+   "skincare",
+   "The Ordinary Caffeine Solution 5%"
+  ],
+  "tatcha|milky sunscreen": [
+   2.35,
+   2,
+   "skincare",
+   "Tatcha Milky Sunscreen"
+  ],
+  "smashbox|photo finish": [
    2.35,
    2,
    "makeup",
-   "e.l.f. Glow"
+   "Smashbox Photo Finish"
   ],
-  "estée lauder|double wear": [
+  "hourglass|ambient lighting finishing powders": [
    2.35,
    2,
    "makeup",
-   "Estée Lauder Double Wear"
+   "Hourglass Ambient Lighting Finishing Powders"
   ],
-  "kiehl's|midnight recovery omega rich cloud cream": [
+  "tarte|undereye": [
    2.35,
    2,
-   "skincare",
-   "Kiehl's Midnight Recovery Omega Rich Cloud Cream"
+   "makeup",
+   "Tarte Undereye"
   ],
-  "simple|routine": [
+  "covergirl|cheekers": [
+   2.35,
+   2,
+   "makeup",
+   "CoverGirl Cheekers"
+  ],
+  "nars|conclear": [
+   2.35,
+   2,
+   "makeup",
+   "NARS Conclear"
+  ],
+  "nyx|pink butter highlighht": [
+   2.35,
+   2,
+   "makeup",
+   "NYX Pink Butter Highlighht"
+  ],
+  "milani|eueshadow": [
+   2.35,
+   2,
+   "makeup",
+   "Milani Eueshadow"
+  ],
+  "wet n wild|eyelinder": [
+   2.35,
+   2,
+   "makeup",
+   "wet n wild Eyelinder"
+  ],
+  "wet n wild|pink powder": [
+   2.35,
+   2,
+   "makeup",
+   "wet n wild Pink Powder"
+  ],
+  "drunk elephant|glow drops": [
+   2.35,
+   2,
+   "makeup",
+   "Drunk Elephant Glow Drops"
+  ],
+  "maybelline|lumi matte foundation": [
+   2.35,
+   2,
+   "makeup",
+   "Maybelline Lumi Matte Foundation"
+  ],
+  "wet n wild|cashmere": [
+   2.35,
+   2,
+   "makeup",
+   "wet n wild Cashmere"
+  ],
+  "nyx|glitter glue": [
+   2.35,
+   2,
+   "makeup",
+   "NYX Glitter Glue"
+  ],
+  "la roche-posay|hydrating": [
    2.17,
    2,
    "skincare",
-   "Simple Routine"
+   "La Roche-Posay Hydrating"
   ],
-  "d'alba|white truffle spray serum": [
+  "the ordinary|factors": [
    2.17,
    2,
    "skincare",
-   "d'Alba White Truffle Spray Serum"
+   "The Ordinary Factors"
   ],
-  "aquaphor|healing balm": [
+  "la roche-posay|anthelios": [
    2.17,
    2,
    "skincare",
-   "Aquaphor Healing Balm"
+   "La Roche-Posay Anthelios"
   ],
-  "medicube|zero": [
+  "medicube|collagen": [
    2.17,
    2,
    "skincare",
-   "Medicube Zero"
+   "Medicube Collagen"
   ],
-  "byoma|milky toner 15": [
+  "catrice|true skin": [
+   2.17,
+   2,
+   "makeup",
+   "Catrice True Skin"
+  ],
+  "e.l.f.|power grip primer": [
+   2.02,
+   1,
+   "makeup",
+   "e.l.f. Power Grip Primer"
+  ],
+  "kiehl's|ai": [
    2.0,
    2,
    "skincare",
-   "Byoma Milky Toner 15"
+   "Kiehl's Ai"
   ],
-  "biodance|collagen mist 21": [
-   2.0,
-   2,
+  "anua|pdrn cleanser": [
+   1.85,
+   1,
    "skincare",
-   "Biodance Collagen Mist 21"
+   "Anua Pdrn Cleanser"
   ],
-  "biodance|overnight mask 23": [
-   2.0,
-   2,
+  "anua|pdrn moisturizer": [
+   1.85,
+   1,
    "skincare",
-   "Biodance Overnight Mask 23"
-  ],
-  "d'alba|piedmont white truffle double serum": [
-   2.0,
-   2,
-   "skincare",
-   "d'Alba Piedmont White Truffle Double Serum"
+   "Anua Pdrn Moisturizer"
   ]
  }
 }

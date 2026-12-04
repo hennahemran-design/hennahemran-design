@@ -1,28 +1,28 @@
 {
- "updated": "2026-11-30T20:27:03+00:00",
+ "updated": "2026-12-04T06:52:40+00:00",
  "weeks": [
   {
    "week": "2026-W49",
    "start": "2026-11-30",
    "end": "2026-12-06",
    "partial": true,
-   "generated_at": "2026-11-30T20:18:21+00:00",
-   "docs": 2160,
-   "days": 1.0,
+   "generated_at": "2026-12-04T06:46:45+00:00",
+   "docs": 8712,
+   "days": 4.3,
    "top": {
     "skincare": [
-     "CeraVe Moisturizer Cream",
-     "Neutrogena Hydroboost Gel Cream",
-     "Cetaphil Gentle",
-     "EltaMD UV Skin Recovery SPF 50",
-     "La Roche-Posay Melab3 Gel Cleanser"
+     "CeraVe Moisturizing Cream",
+     "Caudalie Vinoperfect Serum",
+     "Danessa Myricks Prism Fx Moisturizer",
+     "COSRX Snail Mucin",
+     "NYX Fat Oil"
     ],
     "makeup": [
-     "Maybelline Fit Me Concealer",
-     "e.l.f. Camo",
-     "L'Or\u00e9al True Match Nude",
-     "Anastasia Beverly Hills Genesis Palette",
-     "NYX Professional"
+     "L'Or\u00e9al Lumi Glotion",
+     "Maybelline Grippy Serum Primer",
+     "e.l.f. Sheer",
+     "NYX Butter Blush",
+     "Danessa Myricks Setting Powder"
     ]
    }
   },
